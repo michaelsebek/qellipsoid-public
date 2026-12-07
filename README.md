@@ -9,6 +9,10 @@ vectors or component structures. Stability uses the separately installed
 [public qstab package](https://github.com/michaelsebek/qstab-public).
 No private polynomial or quaternion classes are required.
 
+## Funding acknowledgement
+
+This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).
+
 ## Install and run
 
 Extract `qellipsoid_public` and install `qstab_public` beside it. In MATLAB,
@@ -117,3 +121,7 @@ The [concept DOI 10.5281/zenodo.24928123](https://doi.org/10.5281/zenodo.2492812
 identifies all versions of this software.
 
 Copyright 2026 Michael Šebek. Released under the [MIT license](LICENSE).
+
+Funding and documentation correction: **ROBOPROX-20261207.1**. See
+[the correction record](release/FUNDING_CORRECTION.md). The software version
+remains 0.1.1; the original published tag and native reports are preserved.

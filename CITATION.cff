@@ -21,6 +21,7 @@ abstract: >-
   Hurwitz robustness bounds and separately scoped canonical analytic
   certificates. Geometry and reconstruction use ordinary MATLAB data;
   stability calculations use the public qstab package. Namespace qellipsoid.
+  This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).
 keywords:
   - quaternionic polynomials
   - ellipsoidal uncertainty

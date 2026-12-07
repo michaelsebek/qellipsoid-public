@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.1 funding/documentation correction - 2026-12-07
+
+Correction identifier: ROBOPROX-20261207.1. Software version remains 0.1.1.
+
+- Add the exact ROBOPROX funding acknowledgement supplied by the author.
+- Update README, CFF abstract, Zenodo metadata, publication text and manual.
+- Provide a standalone ACKNOWLEDGMENTS.txt and a distinct corrected archive.
+- Preserve every MATLAB source and original native verification file.
+- Retain the original release tag and published assets as historical evidence.
+
 ## 0.1.1 - prepared 2026-12-07
 
 - Promote the accepted 0.1.1-rc.2 numerical implementation to final release.
