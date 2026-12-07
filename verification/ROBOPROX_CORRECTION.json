@@ -1,0 +1,156 @@
+{
+  "schema": "qellipsoid.funding-correction.1",
+  "correction": "ROBOPROX-20261207.1",
+  "preparedAtUtc": "2026-12-07T12:37:22.756987+00:00",
+  "softwareVersion": "0.1.1",
+  "fundingAcknowledgement": "This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).",
+  "baselineMainCommit": "6fc4f87082088638c0509e88a1c916148fd896b9",
+  "originalReleaseTagCommit": "b552a5dd1812a571bf1da0ada429606184eb1cfb",
+  "versionDoi": "10.5281/zenodo.24928124",
+  "matlabFilesCompared": 78,
+  "matlabFilesUnchanged": true,
+  "preExistingVerificationFilesCompared": 63,
+  "preExistingVerificationFilesUnchanged": true,
+  "licenseUnchanged": true,
+  "cffSchema": "1.2.0",
+  "cffSchemaValid": true,
+  "matlabHelpIndexUnchanged": true,
+  "newNativeExecutionClaimed": false,
+  "remoteChangesAppliedByThisPreparation": false,
+  "changedExistingFilesExcludingManifestAndThisReport": [
+    {
+      "path": ".zenodo.json",
+      "beforeSha256": "d8e8c984c9d4d7f4a13222e57ff8c3c91a8d02f21d2632190ff9e8bb1cd8951f",
+      "afterSha256": "4786cd8a7249a9c8a1bc4b8f5ebbf6cb1e24d5ed12fb1b273e223f3451e8e710"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "beforeSha256": "d5d189d9f85a09fc079b2b0f7cf64e7645998a55204b4860f5c25ac54dad0f5e",
+      "afterSha256": "a494d50b71148261dc61a4fa9c0a5c4de3d8f456254914d617e24db1f58c98de"
+    },
+    {
+      "path": "CITATION.cff",
+      "beforeSha256": "aa6274f1f03066efad5f41334c19348bfb398d79222b9aad1f8e74971e8d21b3",
+      "afterSha256": "31e145d92e526097a3c1c5cd2ae51d2994af134ad976eaba46d88f02d406c6f3"
+    },
+    {
+      "path": "README.md",
+      "beforeSha256": "456357b9f531b59c20f4f688c894d842d5cfdd6ba855385222c6998ab24b40a6",
+      "afterSha256": "3fba9152d7739616b5b8f1038264c5d6c70c0047c4dd1b28b94cc45ce784f6e4"
+    },
+    {
+      "path": "docs/DOCUMENTATION_AUDIT.md",
+      "beforeSha256": "8ad6b01c03e522d79145ae10013f957f54c9b6f515c61cce4a87aa413123b547",
+      "afterSha256": "1a83d585fcaee164b9e0bf6c547f1c27044eb5629dd9e005f3054151fa8fceb6"
+    },
+    {
+      "path": "docs/GUIDE.md",
+      "beforeSha256": "0c1900c37047191d549cd910dfb4217958640632a66dc2abb5e1d0c063edde5f",
+      "afterSha256": "343a9d0dc095387416a4f45392573b2f9df0d9047e6068e1475ca209798d3f7a"
+    },
+    {
+      "path": "docs/MANUAL.md",
+      "beforeSha256": "aba290279fbb845f4de9a27e544263467a5b5a51f9fc59569db47d5b749e721a",
+      "afterSha256": "3bf8dec831f029527ba78c6d39e17954edc59d5a09d92f3303e022253c72ff6d"
+    },
+    {
+      "path": "docs/documentation_validation.json",
+      "beforeSha256": "21ba08112588d07ce8033aa24c741fabe5b7c52663fb1316b7e3edb411cc1999",
+      "afterSha256": "f06f0510ebe20f6266e5447890516e7a4567c0bd846022491203a955c4a291b9"
+    },
+    {
+      "path": "docs/helptoc.xml",
+      "beforeSha256": "b3e1781e473f8960477ff0a8c1125e5756cbe4696ddf60e74e50db115aef1384",
+      "afterSha256": "a396821470f4b12a228ac9b9bc57ce450202374e3d5bd6b389e1bba6638c0a91"
+    },
+    {
+      "path": "docs/index.html",
+      "beforeSha256": "fb172ad4eaea015ae1f7ef4e91ca1dfa74b970b6556c74b600005fc9a05cf4ac",
+      "afterSha256": "d04a24e27efe9b3694f33ac2922808d6a561874b3565d63220a2d5e786d96ed0"
+    },
+    {
+      "path": "docs/qellipsoid_manual.pdf",
+      "beforeSha256": "5d3b551d3048b41fe1cb106a4684ce4b6eddd105587631a84c6413c927d9fde1",
+      "afterSha256": "067024b02fe668742e299e344eee3cad65e5824959634e2b1d9780b60a7a2ecd"
+    },
+    {
+      "path": "release/GITHUB_RELEASE_NOTES.md",
+      "beforeSha256": "410357237198d328b9a48fc4a6fb23705053edf9aef07915287b0f9c4329779e",
+      "afterSha256": "cb1d02a85b1ecbc78868a41d1c1994c3a067d7569cb06e255f9653cb1fdedad2"
+    },
+    {
+      "path": "release/SOURCES.md",
+      "beforeSha256": "b3a2f084da90f146ba9630153a5237e20b5e5596e289c5db6adea6b13cd8dd75",
+      "afterSha256": "7f1f53301f212b88498a26d8a4bb245e7442165e1346b52086d55d49df08347a"
+    },
+    {
+      "path": "release/ZENODO_DESCRIPTION.html",
+      "beforeSha256": "e97c4aeaabbda040c1202a7d6aeed45c69df8c43a38232017a9d431fdca67565",
+      "afterSha256": "7b8f51612ad0fd58bb6125a03626eb6f3de08a4ab9633358877fc75021f608d7"
+    },
+    {
+      "path": "release/ZENODO_DESCRIPTION.txt",
+      "beforeSha256": "a812974a156a16f599f2797c7488ae63fc5db1fc5088962e99713caa4ac782e3",
+      "afterSha256": "bc484e240b641ce93f885b2b04a3a82485169ac042f227c3d96cd3858f6afddc"
+    },
+    {
+      "path": "release/ZENODO_METADATA.txt",
+      "beforeSha256": "b76479fa15566f31f550929cccbacc8eec31e0c8c804284459d4d7b8fd9bdf43",
+      "afterSha256": "18a4a1b12ed01a61b3962f635107b293d7514be83ae0f4f8ed74179f765ca7af"
+    }
+  ],
+  "newFilesExcludingThisReport": [
+    {
+      "path": "ACKNOWLEDGMENTS.txt",
+      "sha256": "e12a9a46777865f63b703fba6972463dd16d953acbb7f876ab879d13deddc64c"
+    },
+    {
+      "path": "release/FUNDING_CORRECTION.md",
+      "sha256": "d06289529ac43433a7a0d32fb0467bbe882eedd6d7ec9e4b56704821e1c22f26"
+    },
+    {
+      "path": "release/GITHUB_RELEASE_NOTES.txt",
+      "sha256": "cb1d02a85b1ecbc78868a41d1c1994c3a067d7569cb06e255f9653cb1fdedad2"
+    }
+  ],
+  "manualCheck": {
+    "releaseVersion": "0.1.1",
+    "documentationCorrection": "ROBOPROX acknowledgement, 2026-12-07",
+    "helpEntries": 48,
+    "htmlLinks": 260,
+    "htmlAnchors": 387,
+    "linkIssues": [],
+    "pdfPages": 69,
+    "pdfBookmarks": 105,
+    "pdfBoundaryIssues": [],
+    "guideMATLABBlocks": 29,
+    "privateExecutableGuideCalls": 0,
+    "codeFontPt": 9,
+    "bodyFontPt": 11,
+    "pdfSHA256": "067024b02fe668742e299e344eee3cad65e5824959634e2b1d9780b60a7a2ecd",
+    "nativeNumericsRerun": false,
+    "fundingAcknowledgement": "This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).",
+    "fundingPDFPages": [
+      5
+    ],
+    "helpIndexUnchangedFromOriginalRelease": true,
+    "originalPDFSHA256": "5d3b551d3048b41fe1cb106a4684ce4b6eddd105587631a84c6413c927d9fde1",
+    "originalSoftwareFilesUnmodified": true,
+    "renderedPages": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "visualReviewPending": false,
+    "visualReviewPassed": true,
+    "changedPDFTextPagesFromOriginalRelease": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "visualReview": "Rendered pages1,2,3,5,6 inspected. Funding section and the complete navigation table fit on opening chapter page5 (printed page4); no broken table, clipping or overlap. Title and contents are legible."
+  }
+}
