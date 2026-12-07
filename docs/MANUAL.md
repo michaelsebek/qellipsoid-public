@@ -8,13 +8,17 @@ lang: en-US
 
 # How to use this manual
 
-This manual accompanies **qellipsoid public 0.1.1**. It is the complete user guide and callable reference for scalar continuous-time quaternion polynomial families with a joint ellipsoidal uncertainty budget. The package uses ordinary MATLAB arrays and structures. Its geometry and reconstruction routines do not require a personal quaternion class. Its stability analysis uses the public `qstab` interface.
+This is the complete guide and MATLAB reference for **qellipsoid public 0.1.1**: scalar continuous-time quaternion polynomial families with joint ellipsoidal uncertainty. Geometry and reconstruction use ordinary MATLAB arrays and structures; stability analysis uses public `qstab`. No personal quaternion class is needed.
 
-Read the installation chapter first, then run the first complete example. The family chapter explains the model before the solver chapters explain a conclusion. The reference reproduces the complete MATLAB help of every supported public namespace function and administrative entrypoint. Helpers under `+qellipsoid/+internal` are implementation details and are not an additional promised API.
+Begin with installation and the first example. The reference reproduces help for all supported public functions and administrative entrypoints. Helpers under `+qellipsoid/+internal` are implementation details, not an additional API.
 
-For the ten reproducible studies in the supplied ellipsoid article, use `run_qellipsoid_paper`. Each study has its own identifier, source mapping, numerical data and checks. The older `run_qellipsoid_article` remains a focused feedback-study runner used by the original acceptance workflow. The new macro does not claim that a numerical sample proves a theorem from the article.
+`run_qellipsoid_paper` reproduces ten article studies with identifiers, source mappings, data and checks. `run_qellipsoid_article` retains the focused feedback study used in acceptance. Numerical samples do not prove the article's theorems.
 
-The numerical implementation was accepted in native MATLAB R2024b Update 2 on Windows on 7 December 2026: the 0.1.1-rc.2 candidate passed all 44 regression cases and the separate E01-E10 article run passed 76 scalar checks, with plots and complete export. Final version 0.1.1 updates release metadata and public documentation. The original reports retain the exact candidate identity; their source comparison is recorded in the release status.
+On 7 December 2026, candidate `0.1.1-rc.2` passed 44 regression cases and a separate E01-E10 run with 76 scalar checks, plots and complete export in native MATLAB R2024b Update 2 on Windows. Version `0.1.1` updates release metadata and documentation. Reports retain the tested candidate identity; source comparisons accompany the release status.
+
+## Funding acknowledgement
+
+This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).
 
 ## Three useful routes
 
@@ -22,7 +26,7 @@ The numerical implementation was accepted in native MATLAB R2024b Update 2 on Wi
 - **Robustness analysis:** the model conventions, the stability chapter, report status and witness fields, then the analytic certificate templates.
 - **Identification:** the observation design, boundary-field recovery, physical realizability and bounded observation noise.
 
-The manual is available as this PDF, an offline HTML edition, and editable Markdown source. The function reference is generated from the same comments shown by `help`; it is not a separate invented interface.
+PDF, offline HTML and editable Markdown editions share the function reference generated from MATLAB `help`.
 
 ## Find the operation you need
 

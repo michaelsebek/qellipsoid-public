@@ -1,16 +1,22 @@
 {
   "releaseVersion": "0.1.1",
+  "documentationCorrection": "ROBOPROX acknowledgement, 2026-12-07",
   "helpEntries": 48,
-  "htmlLinks": 259,
-  "htmlAnchors": 385,
+  "htmlLinks": 260,
+  "htmlAnchors": 387,
   "linkIssues": [],
   "pdfPages": 69,
-  "pdfBookmarks": 104,
+  "pdfBookmarks": 105,
   "pdfBoundaryIssues": [],
   "guideMATLABBlocks": 29,
   "privateExecutableGuideCalls": 0,
   "codeFontPt": 9,
   "bodyFontPt": 11,
-  "pdfSHA256": "5d3b551d3048b41fe1cb106a4684ce4b6eddd105587631a84c6413c927d9fde1",
-  "nativeNumericsRerun": false
+  "pdfSHA256": "067024b02fe668742e299e344eee3cad65e5824959634e2b1d9780b60a7a2ecd",
+  "nativeNumericsRerun": false,
+  "fundingAcknowledgement": "This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).",
+  "fundingPDFPages": [
+    5
+  ],
+  "helpIndexUnchangedFromOriginalRelease": true
 }

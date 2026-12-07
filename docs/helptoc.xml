@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <toc version="2.0">
-  <tocitem target="index.html">qellipsoid public manual<tocitem target="index.html#how-to-use-this-manual">How to use this manual<tocitem target="index.html#three-useful-routes">Three useful routes</tocitem>
+  <tocitem target="index.html">qellipsoid public manual<tocitem target="index.html#how-to-use-this-manual">How to use this manual<tocitem target="index.html#funding-acknowledgement">Funding acknowledgement</tocitem>
+      <tocitem target="index.html#three-useful-routes">Three useful routes</tocitem>
       <tocitem target="index.html#find-the-operation-you-need">Find the operation you
 need</tocitem>
     </tocitem>

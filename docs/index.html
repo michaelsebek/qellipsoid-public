@@ -102,11 +102,14 @@ reference</p>
 id="toc-how-to-use-this-manual"><span
 class="toc-section-number">1</span> How to use this manual</a>
 <ul>
+<li><a href="#funding-acknowledgement"
+id="toc-funding-acknowledgement"><span
+class="toc-section-number">1.1</span> Funding acknowledgement</a></li>
 <li><a href="#three-useful-routes" id="toc-three-useful-routes"><span
-class="toc-section-number">1.1</span> Three useful routes</a></li>
+class="toc-section-number">1.2</span> Three useful routes</a></li>
 <li><a href="#find-the-operation-you-need"
 id="toc-find-the-operation-you-need"><span
-class="toc-section-number">1.2</span> Find the operation you
+class="toc-section-number">1.3</span> Find the operation you
 need</a></li>
 </ul></li>
 <li><a href="#installation-documentation-and-the-matlab-path"
@@ -441,35 +444,33 @@ class="toc-section-number">16.18</span> E10</a></li>
 </nav>
 <h1 data-number="1" id="how-to-use-this-manual"><span
 class="header-section-number">1</span> How to use this manual</h1>
-<p>This manual accompanies <strong>qellipsoid public 0.1.1</strong>. It
-is the complete user guide and callable reference for scalar
-continuous-time quaternion polynomial families with a joint ellipsoidal
-uncertainty budget. The package uses ordinary MATLAB arrays and
-structures. Its geometry and reconstruction routines do not require a
-personal quaternion class. Its stability analysis uses the public
-<code>qstab</code> interface.</p>
-<p>Read the installation chapter first, then run the first complete
-example. The family chapter explains the model before the solver
-chapters explain a conclusion. The reference reproduces the complete
-MATLAB help of every supported public namespace function and
-administrative entrypoint. Helpers under
-<code>+qellipsoid/+internal</code> are implementation details and are
-not an additional promised API.</p>
-<p>For the ten reproducible studies in the supplied ellipsoid article,
-use <code>run_qellipsoid_paper</code>. Each study has its own
-identifier, source mapping, numerical data and checks. The older
-<code>run_qellipsoid_article</code> remains a focused feedback-study
-runner used by the original acceptance workflow. The new macro does not
-claim that a numerical sample proves a theorem from the article.</p>
-<p>The numerical implementation was accepted in native MATLAB R2024b
-Update 2 on Windows on 7 December 2026: the 0.1.1-rc.2 candidate passed
-all 44 regression cases and the separate E01-E10 article run passed 76
-scalar checks, with plots and complete export. Final version 0.1.1
-updates release metadata and public documentation. The original reports
-retain the exact candidate identity; their source comparison is recorded
-in the release status.</p>
-<h2 data-number="1.1" id="three-useful-routes"><span
-class="header-section-number">1.1</span> Three useful routes</h2>
+<p>This is the complete guide and MATLAB reference for
+<strong>qellipsoid public 0.1.1</strong>: scalar continuous-time
+quaternion polynomial families with joint ellipsoidal uncertainty.
+Geometry and reconstruction use ordinary MATLAB arrays and structures;
+stability analysis uses public <code>qstab</code>. No personal
+quaternion class is needed.</p>
+<p>Begin with installation and the first example. The reference
+reproduces help for all supported public functions and administrative
+entrypoints. Helpers under <code>+qellipsoid/+internal</code> are
+implementation details, not an additional API.</p>
+<p><code>run_qellipsoid_paper</code> reproduces ten article studies with
+identifiers, source mappings, data and checks.
+<code>run_qellipsoid_article</code> retains the focused feedback study
+used in acceptance. Numerical samples do not prove the article’s
+theorems.</p>
+<p>On 7 December 2026, candidate <code>0.1.1-rc.2</code> passed 44
+regression cases and a separate E01-E10 run with 76 scalar checks, plots
+and complete export in native MATLAB R2024b Update 2 on Windows. Version
+<code>0.1.1</code> updates release metadata and documentation. Reports
+retain the tested candidate identity; source comparisons accompany the
+release status.</p>
+<h2 data-number="1.1" id="funding-acknowledgement"><span
+class="header-section-number">1.1</span> Funding acknowledgement</h2>
+<p>This work was co-funded by the European Union under the project
+ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).</p>
+<h2 data-number="1.2" id="three-useful-routes"><span
+class="header-section-number">1.2</span> Three useful routes</h2>
 <ul>
 <li><strong>First use:</strong> installation, the complete example,
 member construction, value ellipsoids and contacts.</li>
@@ -480,12 +481,10 @@ certificate templates.</li>
 boundary-field recovery, physical realizability and bounded observation
 noise.</li>
 </ul>
-<p>The manual is available as this PDF, an offline HTML edition, and
-editable Markdown source. The function reference is generated from the
-same comments shown by <code>help</code>; it is not a separate invented
-interface.</p>
-<h2 data-number="1.2" id="find-the-operation-you-need"><span
-class="header-section-number">1.2</span> Find the operation you
+<p>PDF, offline HTML and editable Markdown editions share the function
+reference generated from MATLAB <code>help</code>.</p>
+<h2 data-number="1.3" id="find-the-operation-you-need"><span
+class="header-section-number">1.3</span> Find the operation you
 need</h2>
 <table>
 <colgroup>
