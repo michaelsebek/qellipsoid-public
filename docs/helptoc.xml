@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<toc version="2.0">
+  <tocitem target="index.html">qellipsoid public manual<tocitem target="index.html#how-to-use-this-manual">How to use this manual<tocitem target="index.html#three-useful-routes">Three useful routes</tocitem>
+      <tocitem target="index.html#find-the-operation-you-need">Find the operation you
+need</tocitem>
+    </tocitem>
+    <tocitem target="index.html#installation-documentation-and-the-matlab-path">Installation, documentation and
+the MATLAB path<tocitem target="index.html#finding-help">Finding help</tocitem>
+      <tocitem target="index.html#diagnosing-a-selected-installation">Diagnosing a selected
+installation</tocitem>
+    </tocitem>
+    <tocitem target="index.html#a-complete-first-calculation">A complete first calculation<tocitem target="index.html#runnable-learning-examples">Runnable learning examples</tocitem>
+    </tocitem>
+    <tocitem target="index.html#coefficient-families-value-ellipsoids-and-contacts">Coefficient families, value
+ellipsoids and contacts<tocitem target="index.html#polynomial-input-and-order">Polynomial input and order</tocitem>
+      <tocitem target="index.html#three-ways-to-define-the-same-geometry">Three ways to define the same
+geometry</tocitem>
+      <tocitem target="index.html#radius-degrees-and-retained-definition">Radius, degrees and retained
+definition</tocitem>
+      <tocitem target="index.html#forming-one-member">Forming one member</tocitem>
+      <tocitem target="index.html#reproducible-parameter-sampling">Reproducible parameter
+sampling</tocitem>
+      <tocitem target="index.html#a-value-ellipsoid-at-one-boundary-point">A value ellipsoid at one
+boundary point</tocitem>
+      <tocitem target="index.html#minimum-contact-at-a-specified-point">Minimum contact at a specified
+point</tocitem>
+    </tocitem>
+    <tocitem target="index.html#reconstructing-the-quaternionic-value-ellipsoid-field">Reconstructing the quaternionic
+value-ellipsoid field<tocitem target="index.html#what-is-measured">What is measured</tocitem>
+      <tocitem target="index.html#public-functions">Public functions</tocitem>
+      <tocitem target="index.html#reconstruction-and-consistency">Reconstruction and
+consistency</tocitem>
+      <tocitem target="index.html#physical-realizability-and-witness-meaning">Physical realizability and
+witness meaning</tocitem>
+      <tocitem target="index.html#observation-error-and-radius-bounds">Observation error and radius
+bounds</tocitem>
+      <tocitem target="index.html#example-1-the-articles-five-supplied-matrices">Example 1: the article’s five
+supplied matrices</tocitem>
+      <tocitem target="index.html#example-2-conditional-noisy-radius-interval">Example 2: conditional noisy
+radius interval</tocitem>
+      <tocitem target="index.html#validation-scope">Validation scope</tocitem>
+    </tocitem>
+    <tocitem target="index.html#stability-radius-and-the-meaning-of-its-bounds">Stability radius and the meaning
+of its bounds<tocitem target="index.html#radius-convention-and-prerequisites">Radius convention and
+prerequisites</tocitem>
+      <tocitem target="index.html#boundary-search-and-upper-contacts">Boundary search and upper
+contacts</tocitem>
+      <tocitem target="index.html#where-a-global-lower-bound-comes-from">Where a global lower bound
+comes from</tocitem>
+      <tocitem target="index.html#reconstructed-shape-input">Reconstructed shape input</tocitem>
+      <tocitem target="index.html#operating-budget-decisions">Operating-budget decisions</tocitem>
+      <tocitem target="index.html#options-and-budgets">Options and budgets</tocitem>
+      <tocitem target="index.html#result-statuses">Result statuses</tocitem>
+      <tocitem target="index.html#the-explicit-article-certificates">The explicit article
+certificates</tocitem>
+    </tocitem>
+    <tocitem target="index.html#interpreting-coordinate-data">Interpreting coordinate data<tocitem target="index.html#the-same-physical-member-in-two-coordinate-systems">The same physical member in two
+coordinate systems</tocitem>
+      <tocitem target="index.html#six-projected-contacts-can-use-six-different-parameters">Six projected contacts can use
+six different parameters</tocitem>
+    </tocitem>
+    <tocitem target="index.html#article-reproduction-e01-e10">Article reproduction:
+E01-E10<tocitem target="index.html#run-the-public-article-catalogue">Run the public article
+catalogue</tocitem>
+      <tocitem target="index.html#coverage-map">Coverage map</tocitem>
+      <tocitem target="index.html#recover-article-export-without-another-numerical-run">Recover article export without
+another numerical run</tocitem>
+      <tocitem target="index.html#run-one-article-example-as-an-ordinary-script">Run one article example as an
+ordinary script</tocitem>
+    </tocitem>
+    <tocitem target="index.html#running-tests-preserving-results-and-recovering-export">Running tests, preserving results
+and recovering export<tocitem target="index.html#recorded-native-validation">Recorded native validation</tocitem>
+    </tocitem>
+    <tocitem target="index.html#assurance-and-practical-boundaries">Assurance and practical
+boundaries</tocitem>
+    <tocitem target="index.html#documentation-sources-and-maintenance">Documentation sources and
+maintenance</tocitem>
+    <tocitem target="index.html#json-report-format">JSON report format<tocitem target="index.html#reading-the-report">Reading the report</tocitem>
+      <tocitem target="index.html#numeric-arrays">Numeric arrays</tocitem>
+      <tocitem target="index.html#cells-and-struct-arrays">Cells and struct arrays</tocitem>
+      <tocitem target="index.html#historical-rc.1-json-and-recovery">Historical rc.1 JSON and
+recovery</tocitem>
+      <tocitem target="index.html#completed-native-export-validation">Completed native export
+validation</tocitem>
+    </tocitem>
+    <tocitem target="index.html#function-reference">Function reference<tocitem target="index.html#qellipsoid.about">qellipsoid.about</tocitem>
+      <tocitem target="index.html#qellipsoid.articlecertificate">qellipsoid.articlecertificate</tocitem>
+      <tocitem target="index.html#qellipsoid.contact">qellipsoid.contact</tocitem>
+      <tocitem target="index.html#qellipsoid.design">qellipsoid.design</tocitem>
+      <tocitem target="index.html#qellipsoid.example">qellipsoid.example</tocitem>
+      <tocitem target="index.html#qellipsoid.family">qellipsoid.family</tocitem>
+      <tocitem target="index.html#qellipsoid.member">qellipsoid.member</tocitem>
+      <tocitem target="index.html#qellipsoid.noisebounds">qellipsoid.noisebounds</tocitem>
+      <tocitem target="index.html#qellipsoid.observe">qellipsoid.observe</tocitem>
+      <tocitem target="index.html#qellipsoid.recover">qellipsoid.recover</tocitem>
+      <tocitem target="index.html#qellipsoid.robuststable">qellipsoid.robuststable</tocitem>
+      <tocitem target="index.html#qellipsoid.sample">qellipsoid.sample</tocitem>
+      <tocitem target="index.html#qellipsoid.shape">qellipsoid.shape</tocitem>
+      <tocitem target="index.html#qellipsoid.stabilityradius">qellipsoid.stabilityradius</tocitem>
+      <tocitem target="index.html#qellipsoid.valueellipsoid">qellipsoid.valueellipsoid</tocitem>
+    </tocitem>
+    <tocitem target="index.html#administrative-and-diagnostic-reference">Administrative and diagnostic
+reference<tocitem target="index.html#export_qellipsoid_paper_results">export_qellipsoid_paper_results</tocitem>
+      <tocitem target="index.html#export_qellipsoid_results">export_qellipsoid_results</tocitem>
+      <tocitem target="index.html#qellipsoid_check_installation">qellipsoid_check_installation</tocitem>
+      <tocitem target="index.html#qellipsoid_doc">qellipsoid_doc</tocitem>
+      <tocitem target="index.html#qellipsoid_setup">qellipsoid_setup</tocitem>
+      <tocitem target="index.html#run_qellipsoid_article">run_qellipsoid_article</tocitem>
+      <tocitem target="index.html#run_qellipsoid_paper">run_qellipsoid_paper</tocitem>
+      <tocitem target="index.html#run_qellipsoid_public">run_qellipsoid_public</tocitem>
+      <tocitem target="index.html#test_qellipsoid">test_qellipsoid</tocitem>
+      <tocitem target="index.html#test_qellipsoid_export">test_qellipsoid_export</tocitem>
+      <tocitem target="index.html#test_qellipsoid_json">test_qellipsoid_json</tocitem>
+      <tocitem target="index.html#test_reconstruction_details">test_reconstruction_details</tocitem>
+    </tocitem>
+    <tocitem target="index.html#example-function-reference">Example function reference<tocitem target="index.html#example_qellipsoid_feedback">example_qellipsoid_feedback</tocitem>
+      <tocitem target="index.html#example_qellipsoid_geometry">example_qellipsoid_geometry</tocitem>
+      <tocitem target="index.html#example_qellipsoid_reconstruction">example_qellipsoid_reconstruction</tocitem>
+    </tocitem>
+    <tocitem target="index.html#teaching-script-reference">Teaching script reference<tocitem target="index.html#p01">P01</tocitem>
+      <tocitem target="index.html#p02">P02</tocitem>
+      <tocitem target="index.html#p03">P03</tocitem>
+      <tocitem target="index.html#p04">P04</tocitem>
+      <tocitem target="index.html#p05">P05</tocitem>
+      <tocitem target="index.html#p06">P06</tocitem>
+      <tocitem target="index.html#p07">P07</tocitem>
+      <tocitem target="index.html#p08">P08</tocitem>
+      <tocitem target="index.html#e01">E01</tocitem>
+      <tocitem target="index.html#e02">E02</tocitem>
+      <tocitem target="index.html#e03">E03</tocitem>
+      <tocitem target="index.html#e04">E04</tocitem>
+      <tocitem target="index.html#e05">E05</tocitem>
+      <tocitem target="index.html#e06">E06</tocitem>
+      <tocitem target="index.html#e07">E07</tocitem>
+      <tocitem target="index.html#e08">E08</tocitem>
+      <tocitem target="index.html#e09">E09</tocitem>
+      <tocitem target="index.html#e10">E10</tocitem>
+    </tocitem>
+  </tocitem>
+  <tocitem target="qellipsoid_manual.pdf">PDF manual</tocitem>
+</toc>

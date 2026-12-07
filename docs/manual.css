@@ -1,0 +1,23 @@
+:root{--ink:#172e3e;--accent:#0f526e;--pale:#f1f6f9;--line:#cbdce5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65;max-width:1020px;margin:2.5rem auto;padding:0 2.2rem;font-size:17px}
+header{border-bottom:3px solid var(--accent);padding-bottom:1.3rem;margin-bottom:2rem}
+header h1.title{font-size:2.7rem;border:0;padding:0;margin:.2rem 0;font-weight:650}
+p.subtitle{font-size:1.25rem}p.author,p.date,p.subtitle{color:#4a6474;margin:.4rem 0}
+h1,h2,h3{line-height:1.25;color:#103e59;overflow-wrap:anywhere;scroll-margin-top:1.5rem}
+h1{font-size:1.8rem;border-top:2px solid var(--line);padding-top:1.3rem;margin-top:3rem}
+h2{font-size:1.35rem;margin-top:2rem}h3{font-size:1.1rem}
+a{color:#12638a;text-underline-offset:.14em}a:focus-visible{outline:2px solid #b96712;outline-offset:3px}
+code,pre{font-family:Consolas,"DejaVu Sans Mono",monospace;font-size:.88rem}
+code{overflow-wrap:anywhere}pre{background:var(--pale);border-left:3px solid #87afc4;padding:1rem 1.1rem;overflow:auto;line-height:1.5;border-radius:0 4px 4px 0}
+pre code{overflow-wrap:normal}table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto;margin:1.3rem 0;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}th{background:#e8f1f6}tbody tr:nth-child(even){background:#f8fafc}
+img{max-width:100%;height:auto}.caption{font-size:.92rem;color:#3f5867}
+#TOC{background:#f5f8fa;padding:1rem 1.5rem;border:1px solid var(--line);font-size:.93rem}
+#TOC ul{padding-left:1.15rem;list-style:none}#TOC>ul{padding:0}#TOC li{margin:.25rem 0}
+#TOC a{text-decoration:none}#TOC a:hover{text-decoration:underline}
+blockquote{border-left:3px solid #90b0c2;padding-left:1rem;color:#405765}
+math{font-size:1.05em}section.footnotes{font-size:.9rem}
+@media(min-width:1450px){body{margin-left:370px;margin-right:auto;max-width:1030px}#TOC{position:fixed;top:1rem;bottom:1rem;left:1rem;width:320px;overflow:auto;font-size:.82rem;padding:.8rem 1rem}#TOC ul ul{padding-left:.8rem}}
+@media(max-width:700px){body{padding:0 1rem;font-size:16px}header h1.title{font-size:2.1rem}pre{padding:.75rem}table{font-size:.88rem}}
+@media print{body{max-width:none;margin:0;padding:0;font-size:11pt}#TOC{position:static;width:auto;break-after:page}pre{white-space:pre-wrap;overflow:visible}pre code{white-space:pre-wrap}a{color:inherit;text-decoration:none}h1{break-before:page}table{display:table}}

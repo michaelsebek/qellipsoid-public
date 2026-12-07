@@ -1,0 +1,24 @@
+Prepared publication metadata - qellipsoid 0.1.1
+
+Title: qstab Ellipsoids: correlated quaternionic polynomial families and boundary reconstruction
+Version: 0.1.1
+Resource type: Software
+Creator: Šebek, Michael
+ORCID: 0000-0003-0927-2988
+Affiliation: Czech Technical University in Prague, Faculty of Electrical Engineering, Department of Control Engineering
+License: MIT
+Language: English
+Keywords: quaternionic polynomials; ellipsoidal uncertainty; robust stability; Hurwitz stability; stability radius; boundary reconstruction; value sets; MATLAB
+Related work: https://github.com/michaelsebek/qstab-public
+Relation: Requires
+
+Use the full description in ZENODO_DESCRIPTION.txt or ZENODO_DESCRIPTION.html.
+.zenodo.json and CITATION.cff contain synchronized machine-readable metadata.
+No qellipsoid DOI or repository URL has been assigned by this preparation.
+The proposed repository name is qellipsoid-public under the author's account;
+use its actual URL once it is created or confirmed. Use the actual publication
+date when the release becomes public. The qstab DOI belongs to the dependency.
+
+Native validation belongs to candidate 0.1.1-rc.2: 44/44 and separate
+E01-E10 / 76 checks on 7 December 2026. Final packaging changes metadata
+and documentation. The original numerical reports are preserved.

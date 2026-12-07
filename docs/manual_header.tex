@@ -1,0 +1,27 @@
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true,fontsize=\footnotesize,baselinestretch=1.05}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\footnotesize}
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{etoolbox}
+\usepackage{microtype}
+\usepackage{titlesec}
+\definecolor{qellblue}{HTML}{174C67}
+\definecolor{qellpale}{HTML}{F1F6F9}
+\setlength{\emergencystretch}{3em}
+\setlength{\headheight}{16pt}
+\setlength{\parskip}{0.45em}
+\titleformat{\chapter}[display]{\normalfont\Large\bfseries\color{qellblue}}{\large\chaptertitlename\ \thechapter}{6pt}{\LARGE}
+\titlespacing*{\chapter}{0pt}{4pt}{18pt}
+\titleformat{\section}{\normalfont\large\bfseries\color{qellblue}}{\thesection}{.65em}{}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily qellipsoid | User manual and reference}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\let\oldlongtable\longtable
+\let\endoldlongtable\endlongtable
+\renewenvironment{longtable}{\small\oldlongtable}{\endoldlongtable}
+\AtBeginEnvironment{Shaded}{\footnotesize}
+\AtBeginDocument{\hypersetup{colorlinks=true,linkcolor=qellblue,urlcolor=qellblue,bookmarksopen=false,pdfdisplaydoctitle=true}}

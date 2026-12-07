@@ -1,0 +1,83 @@
+{
+  "schema": "qellipsoid.paper-coverage.1",
+  "source": {
+    "name": "qB04_TAC_v4.tex",
+    "bytes": 60289,
+    "sha256": "2161a69813fece16d9fe35f32c352fcab1bcd606401d76723735c02f6e162450",
+    "title": "Robust Hurwitz Stability of Quaternionic Polynomial Families from Finitely Many Value Ellipsoids",
+    "author": "Michael Šebek"
+  },
+  "cases": [
+    {
+      "id": "E01",
+      "source_labels": "sec:notation; fig:polar",
+      "title": "Opposite polarizations",
+      "scope": "Left multiplication on the four channels; one-parameter segment versus unreachable point; range-sensitive contact.",
+      "script": "examples/paper/E01.m"
+    },
+    {
+      "id": "E02",
+      "source_labels": "sec:boundary; cor:iso",
+      "title": "Isotropic quadratic unit ball",
+      "scope": "r^2=1/3 at omega=1; leading loss costs 1. Independent analytic identity and separate numerical bracket.",
+      "script": "examples/paper/E02.m"
+    },
+    {
+      "id": "E03",
+      "source_labels": "sec:structure",
+      "title": "Invisible correlation",
+      "scope": "Sigma(tau)=[I,tau I;tau I,I] yields identical imaginary-boundary shapes and distinct shapes at a real argument.",
+      "script": "examples/paper/E03.m"
+    },
+    {
+      "id": "E04",
+      "source_labels": "sec:design; th:dim; th:design; cor:consistency; fig:tetra",
+      "title": "Tetrahedral observation design",
+      "scope": "Four directions, observable dimensions and ranks, the constant-degree exception, off-node and infinite values. Ten homogeneous supports recover a shape matrix.",
+      "script": "examples/paper/E04.m"
+    },
+    {
+      "id": "E05",
+      "source_labels": "sec:design / Bounding the radius from noisy observations",
+      "title": "Positive-floor noisy unit ball",
+      "scope": "e=1e-3, kappa=3/4, delta/kappa=11/1125; squared radius bounds are 375/1136 and 375/1114.",
+      "script": "examples/paper/E05.m"
+    },
+    {
+      "id": "E06",
+      "source_labels": "sec:design / Bounding the radius from noisy observations",
+      "title": "Cubic discontinuity",
+      "scope": "r(0)=1 and r(alpha)=24/(12-alpha) for 0<alpha<1. Singular shapes converge uniformly; the limiting first contact is a tangency.",
+      "script": "examples/paper/E06.m"
+    },
+    {
+      "id": "E07",
+      "source_labels": "sec:example; eq:servo; eq:five; tab:samples",
+      "title": "Feedback observations",
+      "scope": "Literal five rows of 4K, degree-one normalized recovery, independent forward evaluation and a checked supplied lift.",
+      "script": "examples/paper/E07.m"
+    },
+    {
+      "id": "E08",
+      "source_labels": "sec:example; fig:cost",
+      "title": "Critical gain and operating decision",
+      "scope": "omega*=cuberoot(2)-1 and r^2=8-6*cuberoot(2). Explicit physical gains fail at r=17/25, while the entire j-slice radius is 1/sqrt(2).",
+      "script": "examples/paper/E08.m"
+    },
+    {
+      "id": "E09",
+      "source_labels": "app:angle / Tetrahedral reconstruction; Error at a sampled direction",
+      "title": "Angular error factors",
+      "scope": "Explicit normalized observation errors attain nodal gain 3/2 and antipodal gain 2.",
+      "script": "examples/paper/E09.m"
+    },
+    {
+      "id": "E10",
+      "source_labels": "app:angle / Frequency interpolation",
+      "title": "Endpoint interpolation amplification",
+      "scope": "Positive coefficient lifts attain Lambda_m for degrees 1 through 4; comparison with B_m and the harmonic lower formula.",
+      "script": "examples/paper/E10.m"
+    }
+  ],
+  "qualification": "All concrete examples, all three figures and the literal table are covered. E09-E10 additionally demonstrate appendix identities. Numerical runs do not constitute a new proof of all theorems. Exact bounded-integer enclosures are restricted to the two articlecertificate templates. Other computations are floating-point diagnostics. No manuscript file is redistributed."
+}

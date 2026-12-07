@@ -1,0 +1,487 @@
+{
+  "schema": "qellipsoid.help-index.1",
+  "entryCount": 48,
+  "scope": "Supported file entrypoints, class methods/properties and example scripts; excludes implementation-only helpers.",
+  "entries": [
+    {
+      "name": "qellipsoid.about",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/about.m",
+      "sha256": "a289ca268f08b3cd6dc1a42c12cfe24dde8f642b79f00b6057b558819d16df37",
+      "helpSha256": "f88f2c5686ef22abb63baf3bfb18432f98767d64a6538cb8123843e80e9623c3",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.articlecertificate",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/articlecertificate.m",
+      "sha256": "edd21c9f592dd3a68e6c6690fcde9f4707fd0cbf5b7c506d269f5deb2265051e",
+      "helpSha256": "db58697680561d6a638856a3bb8d815aba3b65233f1030a8059e2db1041acbf6",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.contact",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/contact.m",
+      "sha256": "b70d147e7023c12dadc1da0ce68a68fa6e3c83d1a66ba2483b6785495fa54406",
+      "helpSha256": "1d289efa426eb6d1a46371cbb5470b1b561f62979379e728cd51642576d67238",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.design",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/design.m",
+      "sha256": "32c14d8bbcf5bf179b475e74abce6fafab2d157e4a2454b17864d97f5d421dfd",
+      "helpSha256": "c767a7e752da6effa053f37e3cf202ca180a40420921831a8d85f3ba2b5b7f91",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.example",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/example.m",
+      "sha256": "cc16fbb3d1c77b565814bcce1c75b5e39f47df9e960017f52983e5a1100112c3",
+      "helpSha256": "38331998c342cddee4b7efc645104d8acdf2418b0fcd16b00b16672528b29628",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.family",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/family.m",
+      "sha256": "5071a0933f13533d18564790571bfdab94511fb77c0b058047051bdd9729a5f1",
+      "helpSha256": "133f9dc33c5f42ed6e7342463822b091ddf90de8ae2c7a234c5b847033bdbb63",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.member",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/member.m",
+      "sha256": "3a1603c7fcfa3e2838e3d9cacd2eefc837d27b1f0c250245e3afbb2862ac0bca",
+      "helpSha256": "7829fb9e2289eeaa3ecdd339d78fb57cfeec73ea20fed191ed6d3d82cd88b99e",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.noisebounds",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/noisebounds.m",
+      "sha256": "0968a568fb4174e509adaaa45263bab022e3a3b8c55bf4bd25f1e7ab317fc5d4",
+      "helpSha256": "671c3b01f7160ab8548b355f24a99656324a2d1a518bdb66e7380a80507ca2de",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.observe",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/observe.m",
+      "sha256": "b49d7dd97495085908277a94ef05a799969a696e796902f3a5e3f09fbccf4283",
+      "helpSha256": "ef9b620fc8b289d862cdddf135a6e0461e256135052073b5c6083d4d007faff6",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.recover",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/recover.m",
+      "sha256": "59e329ba58c89a23c55e21b6c4fcbfec1805fc10271f3c97307dcf03bc396542",
+      "helpSha256": "295ee0d3cde21af2320c79857db070ca03c83162486b9de22113e776015f792f",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.robuststable",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/robuststable.m",
+      "sha256": "0a864c63935e4d5c57a9b070da8454d0a612d71d355d6fcccf96ba2fd34c0629",
+      "helpSha256": "afcdc7195da08c38ca8fce1179964bee8e9b3cdae9950307cd1441094e5c7a3f",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.sample",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/sample.m",
+      "sha256": "2acc6b0699c2c4dd95d4af3676683c26b87c669573ea4d2fb71998c0ae6e2f50",
+      "helpSha256": "c4044a1f5fef6637775756b440fc0a589b9e2c2ad0b15575125dfc4ae85785f3",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.shape",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/shape.m",
+      "sha256": "719f930e5667e243ced172f00af61a5f4534bdc32d008cedcd1d12fbdaa7bcd9",
+      "helpSha256": "16dd199717e01f45ec5afbfdb7bbb73d2db6886446e28023a53f86885f8f7e85",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.stabilityradius",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/stabilityradius.m",
+      "sha256": "5e4c1656f92cd15cfb77afee0094cd41bbad0db582519cdd6cb83acb4811ce16",
+      "helpSha256": "d2659d95aa2dad08600c9b7de5e8000e1276313bf0df91723d040df240a6e1cd",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid.valueellipsoid",
+      "kind": "function",
+      "group": "Public numerical namespace reference",
+      "source": "+qellipsoid/valueellipsoid.m",
+      "sha256": "a79e6868a44f9531bba1be054c2d1c1c9a1d09daeeaaccbc695f5585ea902aff",
+      "helpSha256": "c88c5423944b92bbd3892253179ae1bd9d4a6b459e50fb63c115e2977e125c2d",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "export_qellipsoid_paper_results",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "export_qellipsoid_paper_results.m",
+      "sha256": "2eae21a8a6593ede3da3eef6ab4488756a038f3be5868d429cf3546554047b36",
+      "helpSha256": "0863c429daa9c76c4c97d5e85cee03871fc721f1c7b9970c09139c2fa6f45c84",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "export_qellipsoid_results",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "export_qellipsoid_results.m",
+      "sha256": "a961efd591373f6d8e05534809cb67c926907be1702fc7a2d9b0b23079cb6cf1",
+      "helpSha256": "43af8580671927c808febdc55fde55d826158b6a59ff0c30782712189b1af1e9",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid_check_installation",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "qellipsoid_check_installation.m",
+      "sha256": "edd6d17ad5dfd767e5a7237aca9a1b9c30ad57ca77cbbf0f92abbfb10bb3372d",
+      "helpSha256": "8a459add82758735798a5cbae32de9272c0d3440a19be96417e81530a355b49f",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid_doc",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "qellipsoid_doc.m",
+      "sha256": "1550988675e82263e82ca7f897204745b6e7c6f75d9df3859e7987ebf681d45f",
+      "helpSha256": "6b5865af247fd0929a342e70b056cc46f692c568edaf35dee527e3e5822bc52f",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "qellipsoid_setup",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "qellipsoid_setup.m",
+      "sha256": "cb3dc5d1e7f7122321242c40a819a0381e9ba1b83bb8a8cfbe77a461cd18a4e2",
+      "helpSha256": "82dfe3f88bc675285162e7cde4b9745311ee4d713de0259c316efe0edaff9556",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "run_qellipsoid_article",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "run_qellipsoid_article.m",
+      "sha256": "4884787c72753e6b9ffdb7bf3c726abc8f26ed40ef48da6cb8313ff51e70f038",
+      "helpSha256": "ee66c13ce492c28993e416012ba38efe6f7216b973fd97d7496339c0b9be435f",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "run_qellipsoid_paper",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "run_qellipsoid_paper.m",
+      "sha256": "ec7ce528745972260f53cac3ea39d18197c59621eef9863080a5eb3c604666b9",
+      "helpSha256": "ab1d32f7e902f3723c72caf212f17c3bb23301b9f0ec3bf5d639d5227fd6dcd1",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "run_qellipsoid_public",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "run_qellipsoid_public.m",
+      "sha256": "d19143bc359f1c513163e619deec2fd49c0994f35b8dd6599e741729c8eebcb7",
+      "helpSha256": "def52ab90f437f2562a261ec4721610c4d84994ff1429d02f4ec83cc5ab693ae",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "test_qellipsoid",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "test_qellipsoid.m",
+      "sha256": "0647e2b5912f73ac0b96fca069dac264fc294405427385d975e009a8fd064cf3",
+      "helpSha256": "b86bf31e6ff99e0a7c40212affef65f8d190a6182dd97fe186c86f271b429cfe",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "test_qellipsoid_export",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "test_qellipsoid_export.m",
+      "sha256": "409a0b42b8fa4927b7e8daee802426acb27c9baf142bbdc0c5db3b63b1c1d5be",
+      "helpSha256": "d95133252638d37cc419c05d8b5e93eef3cc3ceec815206a7bb8b9c31c57c775",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "test_qellipsoid_json",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "test_qellipsoid_json.m",
+      "sha256": "2f9fc3ae56db8abb11bf48243c509a4556bfe48db59cf23a56ad1037c44fa506",
+      "helpSha256": "0d5bc622e9187c44e60ea64b99b8b8965ced29fceb94a0e72914addb568b8293",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "test_reconstruction_details",
+      "kind": "function",
+      "group": "Administrative and diagnostic reference",
+      "source": "tests/test_reconstruction_details.m",
+      "sha256": "567f4c31067eed8b150ed81285a9906004a78dceeeba8f01ec09c1d9e597d546",
+      "helpSha256": "e80990b02516370f866848acd697ba083d9b1381a581c18f56a9dd0c0d97585e",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "example_qellipsoid_feedback",
+      "kind": "function",
+      "group": "Example function reference",
+      "source": "examples/example_qellipsoid_feedback.m",
+      "sha256": "8381397f461da35d1f991ad01c949962170f560346d60f8c324b7b869c5b78c7",
+      "helpSha256": "9e6ee4a269dd38247a580ba1c8d47ddf5864564e24c7764df53f54b9c1d2f045",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "example_qellipsoid_geometry",
+      "kind": "function",
+      "group": "Example function reference",
+      "source": "examples/example_qellipsoid_geometry.m",
+      "sha256": "7ba19bc1d2ae3eb49736797e5090a539174482aab283b3534249033239391379",
+      "helpSha256": "288e233126b7a5e716960945fb298c64a74712564b39d77aa84daea988608e37",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "example_qellipsoid_reconstruction",
+      "kind": "function",
+      "group": "Example function reference",
+      "source": "examples/example_qellipsoid_reconstruction.m",
+      "sha256": "1f5c9a063020194b4e99901a45d43490151f43c57beac6c2f29df9f325a030e4",
+      "helpSha256": "3f199b108241fb43583f5e0905e1b3c964b0cf35e200ce1d1ad0c0490d936102",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P01",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P01.m",
+      "sha256": "ceee7ecbd81e4cfed4359089efec34fcc16b7425db6521694f3269e3015dfd37",
+      "helpSha256": "fbd4a6965a91e8ee55e8b2751cdfbc54c417dc58e0df80068fdc4f661619d5fd",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P02",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P02.m",
+      "sha256": "214e8022ac103a7a10aa73ec3f9efa421b5c99ba64a063b6a2b37236e34d7914",
+      "helpSha256": "4153b0f4f828be45bd241bcebb33f34c19fc9507ead27e2d88d7d6b6e1ad12d2",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P03",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P03.m",
+      "sha256": "41526aab70ad647a1c83a0d39f0e1e969d65fbcaa6967d2ba62e85e4c9324704",
+      "helpSha256": "6baacc4c1c2d28dd12717f54ef7438ab24aad165bb5db3c9ad250faa066f6e2f",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P04",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P04.m",
+      "sha256": "edd1bc89e7e299e5f94ff85e5efce10bcc023b1808e01b3c3d65f2f9cd6b6023",
+      "helpSha256": "874518edc22cc613e804df44cb9d0217e30d057683b381a1bb1f49a809081c98",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P05",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P05.m",
+      "sha256": "7b3cb02b97e46702b333eff1c30ec66db2a37895073ef1f6b66dd8f8683abaa7",
+      "helpSha256": "28cf9ff390496f397fd4610edf69f687af831874d8642b57457100a4755dfae5",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P06",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P06.m",
+      "sha256": "39715eb32d2aa698883dfc9e8d3c5e598134115b93459586a6abacd94af62514",
+      "helpSha256": "df01b99108937b891bec080d308401d15a79f5193a91be3b470fc6f29c0387e5",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P07",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P07.m",
+      "sha256": "6bf953e4a8d4e7037a55a9d65d428d425e6ba0d7074809bc887e1319beb90d96",
+      "helpSha256": "a9173c64a4ab63697440cddd5185e57fc9f02d043f0502a5a09730b8f8ca1bd9",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "P08",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "docs/examples/P08.m",
+      "sha256": "3a1a67dbdc9ea774f316a8c3caf0d72c60389c78f9f0c768e1d13f22f45aba6f",
+      "helpSha256": "db465f5f4d8808f93cc98e6219ac3d0a9366517e13701d25f6d8262d8f0192fe",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E01",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E01.m",
+      "sha256": "1f6be5250b2e998c8b42fbf5c70b809707654e6f056d05275e1eabb87d2b16e1",
+      "helpSha256": "2685026c10e04623e0ad3d39cee634712c5c826471566e0fa6994f304fd5934e",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E02",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E02.m",
+      "sha256": "de588df6552faf6e53ff27323d09cd6df4aec54e1d85ee53e88f4cd0dbeb321b",
+      "helpSha256": "e0902ff5d4394eca65311ed2949a3b18c8b7188f488b5f1362641e1e7026205c",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E03",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E03.m",
+      "sha256": "e03a6cededc58d9eaf88abc987260c6e3d33eb0787a1d21a7bd3cd720e5a1e4b",
+      "helpSha256": "dca596da7a0c1ea43abbd4d50de83f6aa54b4b8d8a8ff5080698e0c50e55f3cb",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E04",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E04.m",
+      "sha256": "d47f3980f3ebcaa1380825d51394019ef42aa690ec33d90e78fc0e706c50cc9a",
+      "helpSha256": "d8f25551e18c90c5c863322dc328efe5679e29b8fbc641bce33e70a8f47a603a",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E05",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E05.m",
+      "sha256": "fe5562cefdc0aeccaa3fb5e8d8bc31a041950094bb6d718205b9d6db6797f146",
+      "helpSha256": "73b48614d8d0009125765acc4a8f5977a8ca47623f8237bbbe32b30f22db6a11",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E06",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E06.m",
+      "sha256": "f044ca7624ea9cd4e54942239ad5cdb7d2a9591522691c88f8500fe1e01ac494",
+      "helpSha256": "1a160d51f0139304542c689c121aa627f73ed0014de4d4195a07a4a88a3e1a80",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E07",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E07.m",
+      "sha256": "2961964214a9c6ab41f840220f04b6a7472b01f1d09875d09970f1fe2950f5f4",
+      "helpSha256": "305241237a589f5d272e66cf4449c76c3266b72456c8a160e46f7ec9747188c9",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E08",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E08.m",
+      "sha256": "e4d692cfb3376b977977c223f43161c5afe83defeb3d4f47377be769de769bf8",
+      "helpSha256": "1252c7ce4786fb7f595486bc87b10b41422a6d3b08a329df140d534d3a6ca13b",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E09",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E09.m",
+      "sha256": "ca3bfd3212ad537619c897e6efc3334553e58ed25887230603a96c33525c3e11",
+      "helpSha256": "42f29acf62938d819b80712bfab055775eab8c36a08e02a13da8a899114f57c7",
+      "hasExample": true,
+      "hasSeeAlso": true
+    },
+    {
+      "name": "E10",
+      "kind": "script",
+      "group": "Teaching script reference",
+      "source": "examples/paper/E10.m",
+      "sha256": "4bbab5bc386ced0466eb19e3be8138b44dae80f31388645a0c2252a7e21009da",
+      "helpSha256": "f044396c3e351333aa0c8407b77a0f6d1b594eb19b1c744a29fbd76a5e676655",
+      "hasExample": true,
+      "hasSeeAlso": true
+    }
+  ]
+}
