@@ -8,6 +8,9 @@ authors:
     orcid: "https://orcid.org/0000-0003-0927-2988"
     affiliation: "Czech Technical University in Prague, Faculty of Electrical Engineering, Department of Control Engineering"
 version: "0.1.1"
+doi: "10.5281/zenodo.24928124"
+date-released: "2026-12-07"
+repository-code: "https://github.com/michaelsebek/qellipsoid-public"
 license: MIT
 abstract: >-
   Public MATLAB add-on for scalar continuous-time quaternionic polynomials

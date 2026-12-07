@@ -110,6 +110,10 @@ and discrete-time uncertainty remain outside this package.
 [CITATION.cff](CITATION.cff) describes this software. Cite the qellipsoid
 version actually used, the qstab version used for stability and the relevant
 mathematical manuscript separately. The qstab DOI identifies the dependency.
-Use the DOI of this software's own version when it is assigned.
+Version 0.1.1 is archived on Zenodo:
+[10.5281/zenodo.24928124](https://doi.org/10.5281/zenodo.24928124).
+Use this version DOI when citing calculations performed with version 0.1.1.
+The [concept DOI 10.5281/zenodo.24928123](https://doi.org/10.5281/zenodo.24928123)
+identifies all versions of this software.
 
 Copyright 2026 Michael Šebek. Released under the [MIT license](LICENSE).
