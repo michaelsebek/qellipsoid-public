@@ -3,6 +3,10 @@
 Public MATLAB package for correlated ellipsoidal uncertainty in scalar
 continuous-time quaternion polynomial families. Namespace: `qellipsoid`.
 
+## Funding acknowledgement
+
+This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).
+
 ## Features
 
 - Weighted shared real parameters, coefficient factors and singular PSD shapes.
@@ -29,6 +33,12 @@ Final 0.1.1 updates release metadata and public documentation. Numerical
 algorithms, test bodies and exporters are unchanged. Original reports and
 source comparisons are included in `verification/`.
 
+## Citation
+
+Version 0.1.1 DOI: [10.5281/zenodo.24928124](https://doi.org/10.5281/zenodo.24928124).
+All versions: [10.5281/zenodo.24928123](https://doi.org/10.5281/zenodo.24928123).
+Cite the qstab dependency and mathematical manuscript separately.
+
 ## Install
 
 Download the installable ZIP, extract `qellipsoid_public`, install public
@@ -37,3 +47,16 @@ qstab separately and run `qellipsoid_setup`. Open the manual with
 
 General numerical bounds are not outward-rounded proof intervals. Inspect
 the report status and assumptions. MIT license.
+
+
+## Funding and documentation correction — 7 December 2026
+
+The ROBOPROX funding acknowledgement was added to the README, citation and
+archive metadata, and the HTML/PDF manual. Numerical MATLAB files and native
+verification archives are unchanged. The software version remains 0.1.1.
+
+Use the supplementary **qellipsoid_public_0_1_1_ROBOPROX.zip** for the complete
+distribution with corrected funding documentation. Its manual is also supplied
+as **qellipsoid_manual_ROBOPROX.pdf**. **ACKNOWLEDGMENTS.txt** records the exact
+funding statement. The original release tag and original assets are retained
+for provenance. The funding correction is identified as ROBOPROX-20261207.1.

@@ -1,4 +1,5 @@
-Prepared publication metadata - qellipsoid 0.1.1
+Publication metadata - qellipsoid 0.1.1
+Funding/documentation correction: ROBOPROX-20261207.1 (7 December 2026)
 
 Title: qstab Ellipsoids: correlated quaternionic polynomial families and boundary reconstruction
 Version: 0.1.1
@@ -8,17 +9,24 @@ ORCID: 0000-0003-0927-2988
 Affiliation: Czech Technical University in Prague, Faculty of Electrical Engineering, Department of Control Engineering
 License: MIT
 Language: English
+Publication date: 2026-12-07
+Version DOI: 10.5281/zenodo.24928124
+Concept DOI: 10.5281/zenodo.24928123
+Code repository: https://github.com/michaelsebek/qellipsoid-public
 Keywords: quaternionic polynomials; ellipsoidal uncertainty; robust stability; Hurwitz stability; stability radius; boundary reconstruction; value sets; MATLAB
 Related work: https://github.com/michaelsebek/qstab-public
 Relation: Requires
 
+Funding acknowledgement:
+This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).
+
 Use the full description in ZENODO_DESCRIPTION.txt or ZENODO_DESCRIPTION.html.
-.zenodo.json and CITATION.cff contain synchronized machine-readable metadata.
-No qellipsoid DOI or repository URL has been assigned by this preparation.
-The proposed repository name is qellipsoid-public under the author's account;
-use its actual URL once it is created or confirmed. Use the actual publication
-date when the release becomes public. The qstab DOI belongs to the dependency.
+.zenodo.json and CITATION.cff carry the same funding statement. The CFF
+abstract is used because CFF 1.2.0 has no top-level funding field.
+
+No unverified Zenodo grant ID has been inserted. The ROBOPROX registration
+number above is the supplied project identifier, not an invented OpenAIRE ID.
 
 Native validation belongs to candidate 0.1.1-rc.2: 44/44 and separate
-E01-E10 / 76 checks on 7 December 2026. Final packaging changes metadata
-and documentation. The original numerical reports are preserved.
+E01-E10 / 76 checks on 7 December 2026. The funding correction changes
+documentation and metadata. Original MATLAB sources and reports are preserved.

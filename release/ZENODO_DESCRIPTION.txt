@@ -1,5 +1,9 @@
 qstab Ellipsoids is a public MATLAB package for correlated ellipsoidal uncertainty in scalar continuous-time quaternionic polynomial families. Its qellipsoid namespace accepts ordinary real or complex coefficient vectors and four-component structures. Geometry and boundary reconstruction require no private polynomial or quaternion classes; stability calculations use the separate public qstab package.
 
+Funding acknowledgement
+
+This work was co-funded by the European Union under the project ROBOPROX (reg. no. CZ.02.01.01/00/22_008/0004590).
+
 The package supports weighted shared real parameters, real coefficient factors and singular positive-semidefinite coefficient shapes; four-dimensional value ellipsoids; range-sensitive minimum contacts; member construction and reproducible sampling; finite boundary reconstruction and explicit conditional noise bounds. General stability bounds are numerical. Narrowly scoped analytic certificates are identified separately.
 
 Version 0.1.1 includes standard MATLAB help, eight learning scripts, the complete E01-E10 example catalogue for the companion manuscript Robust Hurwitz Stability of Quaternionic Polynomial Families from Finitely Many Value Ellipsoids (supplied source revision qB04 TAC v4), and complete offline HTML/PDF manuals.

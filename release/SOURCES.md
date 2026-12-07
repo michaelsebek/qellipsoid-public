@@ -7,8 +7,9 @@ the evidence for candidate 0.1.1-rc.2. No native run is inferred from prose.
 
 The actual final source comparison is verification/RELEASE_COMPARISON.json.
 The public qstab dependency and mathematical manuscript remain separate
-research objects. No unassigned qellipsoid DOI or repository URL is included
-in machine-readable metadata.
+research objects. Published qellipsoid version DOI: 10.5281/zenodo.24928124.
+Concept DOI: 10.5281/zenodo.24928123. Code repository:
+https://github.com/michaelsebek/qellipsoid-public.
 
 Primary platform documentation checked on 7 December 2026:
 
@@ -24,3 +25,21 @@ Primary platform documentation checked on 7 December 2026:
 Both CITATION.cff and .zenodo.json are synchronized; Zenodo uses the JSON
 metadata when both are present. Publication instructions propose a workflow
 and do not claim that a remote release or record has already been created.
+
+
+Funding correction, 7 December 2026: the exact acknowledgment was supplied
+by the author and is reproduced without alteration in ACKNOWLEDGMENTS.txt,
+README.md, the CFF abstract, the Zenodo description and the manual.
+
+Current official instructions for metadata edits and minor file corrections:
+
+- https://help.zenodo.org/docs/deposit/manage-records/
+- https://help.zenodo.org/docs/deposit/manage-files/
+
+The specific Manage files page allows minor file corrections within 30 days
+of publication and requires the correction draft to be published within
+45 days of the original publication. The actual owner interface must expose
+Edit published files. Metadata edits preserve the existing DOI. The original
+tag and archived GitHub source are retained; corrected supplementary files
+have distinct names. This record documents preparation, not a claim that
+remote metadata or files have already been changed.
