@@ -1,0 +1,14 @@
+{
+  "internal": {
+    "returncode": 0,
+    "stdout": "ASSEMBLED_INTERNAL_DOCUMENTATION_OK\n",
+    "stderr": "",
+    "scope": "Auxiliary version and documentation resolution; no native solver acceptance."
+  },
+  "public": {
+    "returncode": 0,
+    "stdout": "ASSEMBLED_PUBLIC_DOCUMENTATION_OK\n",
+    "stderr": "",
+    "scope": "Auxiliary version and documentation resolution; no native solver acceptance."
+  }
+}

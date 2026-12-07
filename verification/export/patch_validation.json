@@ -1,0 +1,40 @@
+{
+  "schema": "qellipsoid.export-patch-validation.1",
+  "version": "0.1.0-rc.2",
+  "date": "2026-12-05",
+  "nativeMainTests": {
+    "source": "user console transcript",
+    "package": "0.1.0-rc.1",
+    "qstab": "0.20.0-rc.2",
+    "passed": 44,
+    "failed": 0,
+    "skipped": 0,
+    "matlabRelease": "not supplied",
+    "articleStatus": "not yet inspected",
+    "completeExport": false
+  },
+  "auxiliaryExporterTests": {
+    "runtime": "GNU Octave 10.3.0",
+    "jsonChecks": 13,
+    "exportChecks": 9,
+    "passed": true,
+    "newNativeExecution": false
+  },
+  "unchangedOriginalMatlabSources": 45,
+  "changedOriginalMatlabSources": [
+    "+qellipsoid/about.m",
+    "run_qellipsoid_public.m"
+  ],
+  "mathematicalCoreUnchanged": true,
+  "mainNumericalSuiteUnchanged": true,
+  "referenceMatSHA256": "ca57637374a1c3d880ec376ec968a9950cb80d1167a55b2d3f41fb44a1cd9790",
+  "sourceHashes": {
+    "+qellipsoid/about.m": "4aab3eadd62afb3c25138263824bed978db0ca34460f743ab249da80e550576b",
+    "run_qellipsoid_public.m": "3d2ed3868fc57bc4ec204b986066a4fd1ffaabca279913cad9f25b08dce3e142",
+    "export_qellipsoid_results.m": "5b0c01a221521923422e11ae3bced614680a23c58a7704599623007ae1798758",
+    "test_qellipsoid_export.m": "8ad17fd6e3db7ad2ea67884b48f15c30eaaeed8c057f3bfde834e3c9a2ee0948",
+    "test_qellipsoid_json.m": "a4441fdd83049f7b0bfecd8eeff5769ee05479ca50af5ce13f01ccd6256c0e11",
+    "+qellipsoid/+internal/jsonSafe.m": "960451dae71efba0c60e3f408d298d51542b26479cc44c67bbe76381b14cf577",
+    "+qellipsoid/+internal/jsonRestore.m": "2fe9eea2141146c63f6d295e942547b45bc3e085d77f73d4e60daefda46563ad"
+  }
+}

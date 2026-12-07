@@ -1,0 +1,649 @@
+{
+  "schema": "qellipsoid.public-native-regression-audit.1",
+  "auditDate": "2026-12-07",
+  "archive": {
+    "name": "qellipsoid_test_results(2).zip",
+    "bytes": 143800,
+    "sha256": "949e6bd9e81c8db9103045ae2005a1bf2228dbc4601d923b4165d11a82d6acbb",
+    "entries": [
+      "qellipsoid_report.mat",
+      "article_contact_curves.csv",
+      "article_contact_curves.png",
+      "article_contact_curves.pdf",
+      "qellipsoid_report.json",
+      "qellipsoid_report.txt",
+      "qellipsoid_export.json"
+    ]
+  },
+  "candidate": {
+    "name": "qellipsoid_public_0_1_1_rc2.zip",
+    "bytes": 1406512,
+    "sha256": "cf34910fac33794ca6ae7ed03c1d3af900fe973a7c047c03b4f0d993c79995f5",
+    "version": "0.1.1-rc.2"
+  },
+  "run": {
+    "started": "20261207T101254",
+    "completedTests": "20261207T101257",
+    "exported": "20261207T101303",
+    "runtime": {
+      "version": "24.2.0.2773142 (R2024b) Update 2",
+      "computer": "PCWIN64",
+      "isOctave": false,
+      "isNativeMATLAB": true,
+      "name": "MATLAB"
+    },
+    "packageVersion": "0.1.1-rc.2",
+    "qstabVersion": "0.20.0-rc.2",
+    "status": "NATIVE_MATLAB_PUBLIC_OK",
+    "exportStatus": "EXPORTED_SAVED_RESULTS",
+    "totals": {
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0
+    },
+    "elapsed": 8.9710594,
+    "outputDirectory": "C:\\Users\\Michael\\Documents\\MATLAB\\PublicQuaternionSite\\qellipsoid_public_acceptance_20261207_101254\\qellipsoid_test_results"
+  },
+  "checks": {
+    "zipCRC": true,
+    "sevenUniqueFiles": true,
+    "exportEntriesMatchArchive": true,
+    "sourceMatSHA256MatchesReceipt": true,
+    "completeSuccessfulExport": true,
+    "exportDidNotRerunNumerics": true,
+    "all44CasesPassedNoSkips": true,
+    "nativeMATLABPublicStatus": true,
+    "cleanPublicEnvironment": true,
+    "qstabDependencyReady": true,
+    "allRecordedPackageVersionsMatchCandidate": true,
+    "newRunIdentified": true,
+    "allManifestSourceHashesMatchExactCandidate": true,
+    "manifestHasUniquePaths": true,
+    "onlyDocumentationExampleScriptsOutsideExecutableManifest": true,
+    "singleAuthoritativeMATVariableR": true,
+    "completeMATJSONEquivalence": true,
+    "focusedArticleNumericsAndPlotsPassed": true,
+    "CSVExactlyMatchesSavedCurve": true,
+    "PNGReadable": true,
+    "PDFReadableOnePage": true
+  },
+  "allChecksPassed": true,
+  "matJsonComparison": {
+    "counts": {
+      "nodes": 1479,
+      "scalar_struct": 220,
+      "strings": 649,
+      "ordinary_numeric": 339,
+      "numeric_values": 5587,
+      "cell": 7,
+      "struct_array": 2,
+      "tagged_numeric": 262,
+      "compact_storage_dtype_differences": 12,
+      "numeric_matlab_classes_checked": 262,
+      "mismatches": 0
+    },
+    "issues": [],
+    "note": "Exact tagged shapes, complex flags and values use the lossless default scipy loader; the separate mat_dtype=True pass verifies class metadata only. Ordinary JSON vectors do not preserve row/column orientation. No solver or MATLAB tests were rerun."
+  },
+  "sourceManifestCount": 70,
+  "shippedMATLABFileCount": 78,
+  "sourceComparison": [
+    {
+      "path": "+qellipsoid/+internal/angularRecover.m",
+      "bytes": 1298,
+      "sha256": "59099a73c00e2ba35ebf1d38e22d2cbc9dcb8f89273f0c68f999c6ca24adb524",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/angularValue.m",
+      "bytes": 1049,
+      "sha256": "d5dd8c55953e200540f309b9efe2b37e48a2bbf538a96042ebaaed764456ed3b",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/boundaryEvaluation.m",
+      "bytes": 3094,
+      "sha256": "c432627fad68db489c462aa60db243d7a3e84902c7933028c4dda5f4298e28d4",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/buildFamily.m",
+      "bytes": 6869,
+      "sha256": "cfd5702cca874a4dcefa58b1fe1b0d845ae3d3331468797586e8945d3fe05bb0",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/direction.m",
+      "bytes": 1466,
+      "sha256": "12c1554ef0d558b999796ff77f6ec368e7bbe9b2a54fd3a7c2840b05e37a7163",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/dirichletWeights.m",
+      "bytes": 1132,
+      "sha256": "51d062432fd192e43bcb6149c8494ebdd3043904a07e4614255d7f49efe493c3",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/jsonRestore.m",
+      "bytes": 7365,
+      "sha256": "6ecc5893da2bf57b8b36e0b34de3a96ef6ad208d1ebd33f91d89bb891d2f8028",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/jsonSafe.m",
+      "bytes": 5083,
+      "sha256": "ce937a2b9fd3466c5eba6e5de99c863ae620d917c2ed6cb147ede34857bab2d4",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/leftMatrix.m",
+      "bytes": 1006,
+      "sha256": "a3b65e0e39a335f3eac878c71d6df720771d8059314796284b3f68630c6174e7",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/minnorm.m",
+      "bytes": 3411,
+      "sha256": "6ab71bbd398cf6440b79885837e09986ff6ab07440d6f0e1dd16b103b3de81f8",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/observationMap.m",
+      "bytes": 2179,
+      "sha256": "24d282ca0b83e90d6a50f9f6746b9be3ff6edfa588d40e36306dc2de1a037834",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/options.m",
+      "bytes": 1610,
+      "sha256": "9e1b8354e080cd06cbbf79de1040a55e05796a8a022f05fe7595c33d1bcea789",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/polycomponents.m",
+      "bytes": 3278,
+      "sha256": "fe4282938548546d66875ae2768784580323b16f4ec0c6d30bbe563e99419207",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/qmul.m",
+      "bytes": 1592,
+      "sha256": "252762a141e350d5dd773075f2aa62bad754bc8d59a9869a66dad8ba1b7da765",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/recoverBuild.m",
+      "bytes": 6150,
+      "sha256": "76d6c27d73af46e90e923830f92a7f0044d329559c0e1932f29d7602af0f9436",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/rightMatrix.m",
+      "bytes": 1010,
+      "sha256": "1fa91457831e8579e38d0c04387fc72895393f2efd60cf45efe2f20b9a7f9208",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeAtPhi.m",
+      "bytes": 1418,
+      "sha256": "47f03b97e28cf8731a159e2afb1503f1919162cdbd0ecb08e903c998701e33cd",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeBasis.m",
+      "bytes": 1189,
+      "sha256": "665bfb1d75bfc5c629b0bc0ff622bf9901d6a175bbf18c810de3243b2809f156",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeConsistency.m",
+      "bytes": 2891,
+      "sha256": "2b415bda365694ba4d696d1e152730a3b0b7ce61cb50f4d83aad257b7b085d7d",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeCoordinates.m",
+      "bytes": 1000,
+      "sha256": "4981ecf0942b70e76b57f26573801ba5f6040a1010de7d1a4d4b5e78ea63f42e",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeEvalMatrix.m",
+      "bytes": 1288,
+      "sha256": "64a30ac494530021cac4a291e5c192f534bc60c13f230a54055148e65a7decf2",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeFromCoordinates.m",
+      "bytes": 1101,
+      "sha256": "28987c6e5aaea889b81a49e5fce01dcb44970b88655050d9129baf4e3305cfa6",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/toPolynomial.m",
+      "bytes": 914,
+      "sha256": "8b2b3065759b13f30885d6592730a46eae87715fc83c202dc163e3431e6274f3",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/validateDesign.m",
+      "bytes": 1394,
+      "sha256": "aaf6f852dc95986b5a79fb919da65122bb88d9b493f1ab7913620ddf97b662b2",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/validateFamily.m",
+      "bytes": 4252,
+      "sha256": "59314feb7848f429c69c7394c9099c08b941db58a9d232b26637ba85ff8b4982",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/+internal/validateShape.m",
+      "bytes": 3293,
+      "sha256": "c78034954fc01338f82ceba1ae72e505e1216fb1e27ae0ba1f75b9f2cd3fa16b",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/Contents.m",
+      "bytes": 1469,
+      "sha256": "4d0d03103c3113071aa32f1719f0714c22af626cede2317774cddec6d335d732",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/about.m",
+      "bytes": 2708,
+      "sha256": "9a4044f5e882c3fdd6463617ca2116ca498b0432f8388d2bb66f5e3a5a0d7561",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/articlecertificate.m",
+      "bytes": 7795,
+      "sha256": "edd21c9f592dd3a68e6c6690fcde9f4707fd0cbf5b7c506d269f5deb2265051e",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/contact.m",
+      "bytes": 4344,
+      "sha256": "b70d147e7023c12dadc1da0ce68a68fa6e3c83d1a66ba2483b6785495fa54406",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/design.m",
+      "bytes": 2510,
+      "sha256": "32c14d8bbcf5bf179b475e74abce6fafab2d157e4a2454b17864d97f5d421dfd",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/example.m",
+      "bytes": 4157,
+      "sha256": "cc16fbb3d1c77b565814bcce1c75b5e39f47df9e960017f52983e5a1100112c3",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/family.m",
+      "bytes": 6915,
+      "sha256": "5071a0933f13533d18564790571bfdab94511fb77c0b058047051bdd9729a5f1",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/member.m",
+      "bytes": 4663,
+      "sha256": "3a1603c7fcfa3e2838e3d9cacd2eefc837d27b1f0c250245e3afbb2862ac0bca",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/noisebounds.m",
+      "bytes": 5383,
+      "sha256": "0968a568fb4174e509adaaa45263bab022e3a3b8c55bf4bd25f1e7ab317fc5d4",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/observe.m",
+      "bytes": 1655,
+      "sha256": "b49d7dd97495085908277a94ef05a799969a696e796902f3a5e3f09fbccf4283",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/recover.m",
+      "bytes": 4941,
+      "sha256": "59e329ba58c89a23c55e21b6c4fcbfec1805fc10271f3c97307dcf03bc396542",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/robuststable.m",
+      "bytes": 3600,
+      "sha256": "0a864c63935e4d5c57a9b070da8454d0a612d71d355d6fcccf96ba2fd34c0629",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/sample.m",
+      "bytes": 3768,
+      "sha256": "2acc6b0699c2c4dd95d4af3676683c26b87c669573ea4d2fb71998c0ae6e2f50",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/shape.m",
+      "bytes": 4290,
+      "sha256": "719f930e5667e243ced172f00af61a5f4534bdc32d008cedcd1d12fbdaa7bcd9",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/stabilityradius.m",
+      "bytes": 29299,
+      "sha256": "5e4c1656f92cd15cfb77afee0094cd41bbad0db582519cdd6cb83acb4811ce16",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "+qellipsoid/valueellipsoid.m",
+      "bytes": 3636,
+      "sha256": "a79e6868a44f9531bba1be054c2d1c1c9a1d09daeeaaccbc695f5585ea902aff",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "Contents.m",
+      "bytes": 1321,
+      "sha256": "5a250ee06d1dbfbbff686fcdc43209ba2f01815a9656903e1d02d64e2aa089fc",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/example_qellipsoid_feedback.m",
+      "bytes": 1706,
+      "sha256": "8381397f461da35d1f991ad01c949962170f560346d60f8c324b7b869c5b78c7",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/example_qellipsoid_geometry.m",
+      "bytes": 3408,
+      "sha256": "7ba19bc1d2ae3eb49736797e5090a539174482aab283b3534249033239391379",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/example_qellipsoid_reconstruction.m",
+      "bytes": 1645,
+      "sha256": "1f5c9a063020194b4e99901a45d43490151f43c57beac6c2f29df9f325a030e4",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E01.m",
+      "bytes": 1264,
+      "sha256": "1f6be5250b2e998c8b42fbf5c70b809707654e6f056d05275e1eabb87d2b16e1",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E02.m",
+      "bytes": 1245,
+      "sha256": "de588df6552faf6e53ff27323d09cd6df4aec54e1d85ee53e88f4cd0dbeb321b",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E03.m",
+      "bytes": 1263,
+      "sha256": "e03a6cededc58d9eaf88abc987260c6e3d33eb0787a1d21a7bd3cd720e5a1e4b",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E04.m",
+      "bytes": 1272,
+      "sha256": "d47f3980f3ebcaa1380825d51394019ef42aa690ec33d90e78fc0e706c50cc9a",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E05.m",
+      "bytes": 1272,
+      "sha256": "fe5562cefdc0aeccaa3fb5e8d8bc31a041950094bb6d718205b9d6db6797f146",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E06.m",
+      "bytes": 1261,
+      "sha256": "f044ca7624ea9cd4e54942239ad5cdb7d2a9591522691c88f8500fe1e01ac494",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E07.m",
+      "bytes": 1263,
+      "sha256": "2961964214a9c6ab41f840220f04b6a7472b01f1d09875d09970f1fe2950f5f4",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E08.m",
+      "bytes": 1252,
+      "sha256": "e4d692cfb3376b977977c223f43161c5afe83defeb3d4f47377be769de769bf8",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E09.m",
+      "bytes": 1263,
+      "sha256": "ca3bfd3212ad537619c897e6efc3334553e58ed25887230603a96c33525c3e11",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "examples/paper/E10.m",
+      "bytes": 1278,
+      "sha256": "4bbab5bc386ced0466eb19e3be8138b44dae80f31388645a0c2252a7e21009da",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "export_qellipsoid_paper_results.m",
+      "bytes": 2631,
+      "sha256": "2eae21a8a6593ede3da3eef6ab4488756a038f3be5868d429cf3546554047b36",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "export_qellipsoid_results.m",
+      "bytes": 16041,
+      "sha256": "a961efd591373f6d8e05534809cb67c926907be1702fc7a2d9b0b23079cb6cf1",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "private/qellipsoid_paper_export.m",
+      "bytes": 9804,
+      "sha256": "bdc7534237ddfcdf2877e1245324d90e2fb911b8c4937259665358b139695f23",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "private/qellipsoid_paper_impl.m",
+      "bytes": 45351,
+      "sha256": "68b1ef635be796d49a4c04b271f47640dce6c465d655f754c4636da6f40adb4f",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "qellipsoid_check_installation.m",
+      "bytes": 3118,
+      "sha256": "edd6d17ad5dfd767e5a7237aca9a1b9c30ad57ca77cbbf0f92abbfb10bb3372d",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "qellipsoid_doc.m",
+      "bytes": 2084,
+      "sha256": "1550988675e82263e82ca7f897204745b6e7c6f75d9df3859e7987ebf681d45f",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "qellipsoid_setup.m",
+      "bytes": 2040,
+      "sha256": "cb3dc5d1e7f7122321242c40a819a0381e9ba1b83bb8a8cfbe77a461cd18a4e2",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "run_qellipsoid_article.m",
+      "bytes": 9539,
+      "sha256": "4884787c72753e6b9ffdb7bf3c726abc8f26ed40ef48da6cb8313ff51e70f038",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "run_qellipsoid_paper.m",
+      "bytes": 3968,
+      "sha256": "ec7ce528745972260f53cac3ea39d18197c59621eef9863080a5eb3c604666b9",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "run_qellipsoid_public.m",
+      "bytes": 8966,
+      "sha256": "d19143bc359f1c513163e619deec2fd49c0994f35b8dd6599e741729c8eebcb7",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "test_qellipsoid.m",
+      "bytes": 26785,
+      "sha256": "0647e2b5912f73ac0b96fca069dac264fc294405427385d975e009a8fd064cf3",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "test_qellipsoid_export.m",
+      "bytes": 8744,
+      "sha256": "409a0b42b8fa4927b7e8daee802426acb27c9baf142bbdc0c5db3b63b1c1d5be",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "test_qellipsoid_json.m",
+      "bytes": 11531,
+      "sha256": "2f9fc3ae56db8abb11bf48243c509a4556bfe48db59cf23a56ad1037c44fa506",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    },
+    {
+      "path": "tests/test_reconstruction_details.m",
+      "bytes": 6360,
+      "sha256": "567f4c31067eed8b150ed81285a9906004a78dceeeba8f01ec09c1d9e597d546",
+      "hashComputed": true,
+      "matchesShippedBytesAndHash": true
+    }
+  ],
+  "MATLABFilesOutsideRunnerManifest": [
+    "docs/examples/P01.m",
+    "docs/examples/P02.m",
+    "docs/examples/P03.m",
+    "docs/examples/P04.m",
+    "docs/examples/P05.m",
+    "docs/examples/P06.m",
+    "docs/examples/P07.m",
+    "docs/examples/P08.m"
+  ],
+  "article": {
+    "tableError": 6.837567885292915e-15,
+    "maxOffNodeNormalizedRelativeError": 1.1846961634309375e-15,
+    "curveMaxAbsoluteError": 2.220446049250313e-15,
+    "familyBounds": [
+      [
+        0.6354715774475673,
+        0.6636819273046093
+      ]
+    ],
+    "fieldBounds": [
+      [
+        0.0,
+        0.663681927304609
+      ]
+    ],
+    "analyticBounds": [
+      [
+        0.66367,
+        0.66369
+      ]
+    ],
+    "contactRadius": 0.6636819273046096,
+    "explicitGainBudget": 0.6636819273046095,
+    "explicitWitnessResidual": 2.220446049250313e-16,
+    "operatingRadius": 0.68,
+    "familyRadiusStatus": "bounded",
+    "familyRadiusIsCertificate": false,
+    "fieldRadiusStatus": "bounded",
+    "fieldRadiusIsCertificate": false,
+    "analyticCertificateIsCertificate": true,
+    "validationStatus": "NATIVE_MATLAB_ARTICLE_CHECK",
+    "curveRows": 121,
+    "curveColumns": [
+      "omega",
+      "Ji_computed",
+      "Jj_computed",
+      "Ji_formula",
+      "Jj_formula"
+    ]
+  },
+  "figure": {
+    "pngPixels": [
+      1440,
+      896
+    ],
+    "pngMode": "RGB",
+    "pdfPages": 1,
+    "pdfText": "0 0.1 0.2 0.3 0.4 0.5 0.6\nImaginary frequency \n0.4\n0.6\n0.8\n1\n1.2\n1.4\n1.6\n1.8\n2\n2.2Squared minimum parameter budget\nQuaternionic feedback example (native MATLAB run)\nu = i\nu = j\nOperating budget r = 0.68\nAnalytic optimum"
+  },
+  "provenanceLimits": [
+    "This archive is the new public 44-case regression run plus focused feedback article and production export, not the full E01-E10 article macro.",
+    "The sourceManifest identifies and matches shipped package sources; this archive does not contain independent before/after hashes of all qstab dependency sources.",
+    "qstab 0.20.0-rc.2 is the actual recorded native dependency, distinct from the separate auxiliary 0.20.0 source baseline.",
+    "General radius bounds are floating-point bounds and witness checks. The analytic named-template certificate has separately declared scope.",
+    "Any future stable-release metadata promotion is not a second native run and must preserve this rc.2 provenance."
+  ]
+}

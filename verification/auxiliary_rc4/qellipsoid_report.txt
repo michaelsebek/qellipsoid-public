@@ -1,0 +1,82 @@
+qstab Ellipsoids numerical source 0.1.1-rc.1
+AUXILIARY_OCTAVE_OK_NATIVE_MATLAB_PENDING
+Runtime: GNU Octave 10.3.0
+Native MATLAB: 0
+Public qstab: 0.20.0
+Tests: 43 passed, 0 failed, 1 skipped.
+Saved numerical elapsed: 29.58 seconds.
+
+PASSED  ordinary component and complex inputs
+PASSED  weighted correlated physical coordinates
+PASSED  singular covariance and factor equivalence
+PASSED  declared grade versus actual degree
+PASSED  invalid input rejection
+PASSED  mutated family cache rejection
+PASSED  independent right evaluation oracle
+PASSED  unit shape versus operating radius
+PASSED  normalization invariance
+PASSED  opposite quaternion directions remain distinct
+PASSED  rank-one reachable contact
+PASSED  unreachable and zero-factor contacts
+PASSED  small nonzero factor remains detectable
+PASSED  physical member coordinates
+PASSED  operating budget enforcement
+PASSED  reproducible sampling and RNG restoration
+PASSED  tetrahedral design and sample frequencies
+PASSED  degree-zero design
+PASSED  literal article observation table
+PASSED  article off-node reconstruction
+PASSED  infinite-frequency normalized endpoint
+PASSED  independent random degree-zero through four fields
+PASSED  normalized input equivalence
+PASSED  observation ranks and redundancies
+PASSED  inconsistent observations are diagnosed
+PASSED  sample PSD does not imply a physical family
+PASSED  validated coefficient lift
+PASSED  bounded normalized observation noise
+PASSED  conditional propagation of observation uncertainty
+PASSED  boundary-invisible coefficient covariance
+PASSED  no private qstab calls
+PASSED  full coefficient unit ball
+PASSED  anisotropic article feedback family
+PASSED  shape-only conditional radius
+PASSED  leading-coefficient cancellation
+PASSED  nonzero uncertainty with infinite radius
+PASSED  stable singleton
+PASSED  correlated isotropic covariance
+PASSED  admissible feedback counterexample
+PASSED  limited search has no invented lower bound
+PASSED  degree and nominal stability assumptions
+PASSED  noisy and inconsistent field assumptions
+PASSED  exact analytic template enclosures
+SKIPPED native MathWorks quaternion input
+  qellipsoid:test:Skipped: Native MathWorks quaternion is not installed in this runtime.
+
+ARTICLE FEEDBACK EXAMPLE
+Checks passed: 1
+Literal table error: 3.6418022968069345e-15
+Off-node normalized relative error: 1.1846961634309375e-15
+Analytic-curve error: 2.4424906541753444e-15
+Numerical family radius: [0.63547157744756733, 0.66368192730460918]
+Numerical field radius: [0, 0.66368192730460884]
+Analytic rational enclosure: [0.66366999999999998, 0.66369]
+Computed contact frequency: 0.25992105672857613
+Explicit physical witness residual: 2.2204460492503131e-16
+Plot status: created
+
+EXPORT
+EXPORTED_SAVED_RESULTS
+Exporter version: 0.1.1-rc.1
+Exporter runtime: 10.3.0
+Source MAT SHA-256: a22db4846c04448526f770755645ea2ae4f909231617e96a2cba64a188d4b8a8
+Numerical results were read from the saved MAT. No tests, stability searches, or model calculations were repeated by the exporter.
+The source MAT and its package/runtime/sourceManifest provenance are preserved.
+Complex values, nonfinite values, and typed numeric arrays use explicit tagged JSON. See docs/JSON_FORMAT.md.
+Export success does not replace the saved numerical status.
+
+ASSURANCE
+General radius bounds and witnesses use floating-point arithmetic.
+An observed search minimum is never reported as a global lower bound.
+Exact certificates apply only to the explicitly named canonical analytic templates.
+The MAT report is the authoritative original numerical record.
+The saved numerical results are auxiliary GNU Octave results.

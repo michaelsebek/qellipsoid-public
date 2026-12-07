@@ -1,0 +1,832 @@
+{
+  "schema": "qellipsoid.public-paper-native-audit.1",
+  "auditDate": "2026-12-07",
+  "archive": {
+    "name": "qellipsoid_paper_results.zip",
+    "bytes": 485484,
+    "sha256": "255f80b9e150d3a04afd6c1f912c9c88c3e7741dab14edc3ccdbff2ced6c402b",
+    "entries": 24
+  },
+  "candidate": {
+    "name": "qellipsoid_public_0_1_1_rc2.zip",
+    "sha256": "cf34910fac33794ca6ae7ed03c1d3af900fe973a7c047c03b4f0d993c79995f5"
+  },
+  "run": {
+    "startedAt": "20261207T101303",
+    "completedAt": "20261207T101310",
+    "runtime": {
+      "name": "24.2.0.2773142 (R2024b) Update 2",
+      "computer": "PCWIN64",
+      "isOctave": false,
+      "isNativeMATLAB": true
+    },
+    "status": "NATIVE_MATLAB_PAPER_OK",
+    "packageVersion": "0.1.1-rc.2",
+    "mode": "public"
+  },
+  "counts": {
+    "cases": 10,
+    "scalarChecks": 76,
+    "sourceManifest": 70,
+    "selectedCoreManifest": 42,
+    "dependencyRecords": 109,
+    "csvValues": 1186
+  },
+  "checks": {
+    "ZIPIntegrity": true,
+    "sourceManifestAllMatch": true,
+    "selectedCoreManifestAllMatch": true,
+    "all42CoreFilesCovered": true,
+    "sourceIdentityComplete": true,
+    "dependenciesUnchanged": true,
+    "publicModeAndVersion": true,
+    "nativeMATLABAcceptance": true,
+    "allTenCasesPassed": true,
+    "all76ChecksPassed": true,
+    "noInternalObjectViewsRequested": true,
+    "allCSVsMatch": true,
+    "exportReceipt": true,
+    "fivePNGsAndPDFsReadable": true,
+    "allRequestedPlotsCreated": true,
+    "MATJSONEquivalent": true
+  },
+  "allChecksPassed": true,
+  "caseSummary": [
+    {
+      "id": "E01",
+      "passed": true,
+      "scalarChecks": 10,
+      "csvMatchesSavedTable": true,
+      "csvValues": 27,
+      "plotStatus": "created"
+    },
+    {
+      "id": "E02",
+      "passed": true,
+      "scalarChecks": 7,
+      "csvMatchesSavedTable": true,
+      "csvValues": 363,
+      "plotStatus": "created"
+    },
+    {
+      "id": "E03",
+      "passed": true,
+      "scalarChecks": 5,
+      "csvMatchesSavedTable": true,
+      "csvValues": 12,
+      "plotStatus": "notApplicable"
+    },
+    {
+      "id": "E04",
+      "passed": true,
+      "scalarChecks": 10,
+      "csvMatchesSavedTable": true,
+      "csvValues": 24,
+      "plotStatus": "created"
+    },
+    {
+      "id": "E05",
+      "passed": true,
+      "scalarChecks": 6,
+      "csvMatchesSavedTable": true,
+      "csvValues": 7,
+      "plotStatus": "notApplicable"
+    },
+    {
+      "id": "E06",
+      "passed": true,
+      "scalarChecks": 9,
+      "csvMatchesSavedTable": true,
+      "csvValues": 35,
+      "plotStatus": "created"
+    },
+    {
+      "id": "E07",
+      "passed": true,
+      "scalarChecks": 8,
+      "csvMatchesSavedTable": true,
+      "csvValues": 75,
+      "plotStatus": "notApplicable"
+    },
+    {
+      "id": "E08",
+      "passed": true,
+      "scalarChecks": 10,
+      "csvMatchesSavedTable": true,
+      "csvValues": 605,
+      "plotStatus": "created"
+    },
+    {
+      "id": "E09",
+      "passed": true,
+      "scalarChecks": 6,
+      "csvMatchesSavedTable": true,
+      "csvValues": 10,
+      "plotStatus": "notApplicable"
+    },
+    {
+      "id": "E10",
+      "passed": true,
+      "scalarChecks": 5,
+      "csvMatchesSavedTable": true,
+      "csvValues": 28,
+      "plotStatus": "notApplicable"
+    }
+  ],
+  "sourceComparison": {
+    "sourceManifest": [
+      {
+        "name": "+qellipsoid/+internal/angularRecover.m",
+        "sha256": "59099a73c00e2ba35ebf1d38e22d2cbc9dcb8f89273f0c68f999c6ca24adb524",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/angularValue.m",
+        "sha256": "d5dd8c55953e200540f309b9efe2b37e48a2bbf538a96042ebaaed764456ed3b",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/boundaryEvaluation.m",
+        "sha256": "c432627fad68db489c462aa60db243d7a3e84902c7933028c4dda5f4298e28d4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/buildFamily.m",
+        "sha256": "cfd5702cca874a4dcefa58b1fe1b0d845ae3d3331468797586e8945d3fe05bb0",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/direction.m",
+        "sha256": "12c1554ef0d558b999796ff77f6ec368e7bbe9b2a54fd3a7c2840b05e37a7163",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/dirichletWeights.m",
+        "sha256": "51d062432fd192e43bcb6149c8494ebdd3043904a07e4614255d7f49efe493c3",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/jsonRestore.m",
+        "sha256": "6ecc5893da2bf57b8b36e0b34de3a96ef6ad208d1ebd33f91d89bb891d2f8028",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/jsonSafe.m",
+        "sha256": "ce937a2b9fd3466c5eba6e5de99c863ae620d917c2ed6cb147ede34857bab2d4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/leftMatrix.m",
+        "sha256": "a3b65e0e39a335f3eac878c71d6df720771d8059314796284b3f68630c6174e7",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/minnorm.m",
+        "sha256": "6ab71bbd398cf6440b79885837e09986ff6ab07440d6f0e1dd16b103b3de81f8",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/observationMap.m",
+        "sha256": "24d282ca0b83e90d6a50f9f6746b9be3ff6edfa588d40e36306dc2de1a037834",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/options.m",
+        "sha256": "9e1b8354e080cd06cbbf79de1040a55e05796a8a022f05fe7595c33d1bcea789",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/polycomponents.m",
+        "sha256": "fe4282938548546d66875ae2768784580323b16f4ec0c6d30bbe563e99419207",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/qmul.m",
+        "sha256": "252762a141e350d5dd773075f2aa62bad754bc8d59a9869a66dad8ba1b7da765",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/recoverBuild.m",
+        "sha256": "76d6c27d73af46e90e923830f92a7f0044d329559c0e1932f29d7602af0f9436",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/rightMatrix.m",
+        "sha256": "1fa91457831e8579e38d0c04387fc72895393f2efd60cf45efe2f20b9a7f9208",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeAtPhi.m",
+        "sha256": "47f03b97e28cf8731a159e2afb1503f1919162cdbd0ecb08e903c998701e33cd",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeBasis.m",
+        "sha256": "665bfb1d75bfc5c629b0bc0ff622bf9901d6a175bbf18c810de3243b2809f156",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeConsistency.m",
+        "sha256": "2b415bda365694ba4d696d1e152730a3b0b7ce61cb50f4d83aad257b7b085d7d",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeCoordinates.m",
+        "sha256": "4981ecf0942b70e76b57f26573801ba5f6040a1010de7d1a4d4b5e78ea63f42e",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeEvalMatrix.m",
+        "sha256": "64a30ac494530021cac4a291e5c192f534bc60c13f230a54055148e65a7decf2",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeFromCoordinates.m",
+        "sha256": "28987c6e5aaea889b81a49e5fce01dcb44970b88655050d9129baf4e3305cfa6",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/toPolynomial.m",
+        "sha256": "8b2b3065759b13f30885d6592730a46eae87715fc83c202dc163e3431e6274f3",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/validateDesign.m",
+        "sha256": "aaf6f852dc95986b5a79fb919da65122bb88d9b493f1ab7913620ddf97b662b2",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/validateFamily.m",
+        "sha256": "59314feb7848f429c69c7394c9099c08b941db58a9d232b26637ba85ff8b4982",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/validateShape.m",
+        "sha256": "c78034954fc01338f82ceba1ae72e505e1216fb1e27ae0ba1f75b9f2cd3fa16b",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/Contents.m",
+        "sha256": "4d0d03103c3113071aa32f1719f0714c22af626cede2317774cddec6d335d732",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/about.m",
+        "sha256": "9a4044f5e882c3fdd6463617ca2116ca498b0432f8388d2bb66f5e3a5a0d7561",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/articlecertificate.m",
+        "sha256": "edd21c9f592dd3a68e6c6690fcde9f4707fd0cbf5b7c506d269f5deb2265051e",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/contact.m",
+        "sha256": "b70d147e7023c12dadc1da0ce68a68fa6e3c83d1a66ba2483b6785495fa54406",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/design.m",
+        "sha256": "32c14d8bbcf5bf179b475e74abce6fafab2d157e4a2454b17864d97f5d421dfd",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/example.m",
+        "sha256": "cc16fbb3d1c77b565814bcce1c75b5e39f47df9e960017f52983e5a1100112c3",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/family.m",
+        "sha256": "5071a0933f13533d18564790571bfdab94511fb77c0b058047051bdd9729a5f1",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/member.m",
+        "sha256": "3a1603c7fcfa3e2838e3d9cacd2eefc837d27b1f0c250245e3afbb2862ac0bca",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/noisebounds.m",
+        "sha256": "0968a568fb4174e509adaaa45263bab022e3a3b8c55bf4bd25f1e7ab317fc5d4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/observe.m",
+        "sha256": "b49d7dd97495085908277a94ef05a799969a696e796902f3a5e3f09fbccf4283",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/recover.m",
+        "sha256": "59e329ba58c89a23c55e21b6c4fcbfec1805fc10271f3c97307dcf03bc396542",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/robuststable.m",
+        "sha256": "0a864c63935e4d5c57a9b070da8454d0a612d71d355d6fcccf96ba2fd34c0629",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/sample.m",
+        "sha256": "2acc6b0699c2c4dd95d4af3676683c26b87c669573ea4d2fb71998c0ae6e2f50",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/shape.m",
+        "sha256": "719f930e5667e243ced172f00af61a5f4534bdc32d008cedcd1d12fbdaa7bcd9",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/stabilityradius.m",
+        "sha256": "5e4c1656f92cd15cfb77afee0094cd41bbad0db582519cdd6cb83acb4811ce16",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/valueellipsoid.m",
+        "sha256": "a79e6868a44f9531bba1be054c2d1c1c9a1d09daeeaaccbc695f5585ea902aff",
+        "matchesCandidate": true
+      },
+      {
+        "name": "Contents.m",
+        "sha256": "5a250ee06d1dbfbbff686fcdc43209ba2f01815a9656903e1d02d64e2aa089fc",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/example_qellipsoid_feedback.m",
+        "sha256": "8381397f461da35d1f991ad01c949962170f560346d60f8c324b7b869c5b78c7",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/example_qellipsoid_geometry.m",
+        "sha256": "7ba19bc1d2ae3eb49736797e5090a539174482aab283b3534249033239391379",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/example_qellipsoid_reconstruction.m",
+        "sha256": "1f5c9a063020194b4e99901a45d43490151f43c57beac6c2f29df9f325a030e4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E01.m",
+        "sha256": "1f6be5250b2e998c8b42fbf5c70b809707654e6f056d05275e1eabb87d2b16e1",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E02.m",
+        "sha256": "de588df6552faf6e53ff27323d09cd6df4aec54e1d85ee53e88f4cd0dbeb321b",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E03.m",
+        "sha256": "e03a6cededc58d9eaf88abc987260c6e3d33eb0787a1d21a7bd3cd720e5a1e4b",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E04.m",
+        "sha256": "d47f3980f3ebcaa1380825d51394019ef42aa690ec33d90e78fc0e706c50cc9a",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E05.m",
+        "sha256": "fe5562cefdc0aeccaa3fb5e8d8bc31a041950094bb6d718205b9d6db6797f146",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E06.m",
+        "sha256": "f044ca7624ea9cd4e54942239ad5cdb7d2a9591522691c88f8500fe1e01ac494",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E07.m",
+        "sha256": "2961964214a9c6ab41f840220f04b6a7472b01f1d09875d09970f1fe2950f5f4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E08.m",
+        "sha256": "e4d692cfb3376b977977c223f43161c5afe83defeb3d4f47377be769de769bf8",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E09.m",
+        "sha256": "ca3bfd3212ad537619c897e6efc3334553e58ed25887230603a96c33525c3e11",
+        "matchesCandidate": true
+      },
+      {
+        "name": "examples/paper/E10.m",
+        "sha256": "4bbab5bc386ced0466eb19e3be8138b44dae80f31388645a0c2252a7e21009da",
+        "matchesCandidate": true
+      },
+      {
+        "name": "export_qellipsoid_paper_results.m",
+        "sha256": "2eae21a8a6593ede3da3eef6ab4488756a038f3be5868d429cf3546554047b36",
+        "matchesCandidate": true
+      },
+      {
+        "name": "export_qellipsoid_results.m",
+        "sha256": "a961efd591373f6d8e05534809cb67c926907be1702fc7a2d9b0b23079cb6cf1",
+        "matchesCandidate": true
+      },
+      {
+        "name": "private/qellipsoid_paper_export.m",
+        "sha256": "bdc7534237ddfcdf2877e1245324d90e2fb911b8c4937259665358b139695f23",
+        "matchesCandidate": true
+      },
+      {
+        "name": "private/qellipsoid_paper_impl.m",
+        "sha256": "68b1ef635be796d49a4c04b271f47640dce6c465d655f754c4636da6f40adb4f",
+        "matchesCandidate": true
+      },
+      {
+        "name": "qellipsoid_check_installation.m",
+        "sha256": "edd6d17ad5dfd767e5a7237aca9a1b9c30ad57ca77cbbf0f92abbfb10bb3372d",
+        "matchesCandidate": true
+      },
+      {
+        "name": "qellipsoid_doc.m",
+        "sha256": "1550988675e82263e82ca7f897204745b6e7c6f75d9df3859e7987ebf681d45f",
+        "matchesCandidate": true
+      },
+      {
+        "name": "qellipsoid_setup.m",
+        "sha256": "cb3dc5d1e7f7122321242c40a819a0381e9ba1b83bb8a8cfbe77a461cd18a4e2",
+        "matchesCandidate": true
+      },
+      {
+        "name": "run_qellipsoid_article.m",
+        "sha256": "4884787c72753e6b9ffdb7bf3c726abc8f26ed40ef48da6cb8313ff51e70f038",
+        "matchesCandidate": true
+      },
+      {
+        "name": "run_qellipsoid_paper.m",
+        "sha256": "ec7ce528745972260f53cac3ea39d18197c59621eef9863080a5eb3c604666b9",
+        "matchesCandidate": true
+      },
+      {
+        "name": "run_qellipsoid_public.m",
+        "sha256": "d19143bc359f1c513163e619deec2fd49c0994f35b8dd6599e741729c8eebcb7",
+        "matchesCandidate": true
+      },
+      {
+        "name": "test_qellipsoid.m",
+        "sha256": "0647e2b5912f73ac0b96fca069dac264fc294405427385d975e009a8fd064cf3",
+        "matchesCandidate": true
+      },
+      {
+        "name": "test_qellipsoid_export.m",
+        "sha256": "409a0b42b8fa4927b7e8daee802426acb27c9baf142bbdc0c5db3b63b1c1d5be",
+        "matchesCandidate": true
+      },
+      {
+        "name": "test_qellipsoid_json.m",
+        "sha256": "2f9fc3ae56db8abb11bf48243c509a4556bfe48db59cf23a56ad1037c44fa506",
+        "matchesCandidate": true
+      },
+      {
+        "name": "tests/test_reconstruction_details.m",
+        "sha256": "567f4c31067eed8b150ed81285a9906004a78dceeeba8f01ec09c1d9e597d546",
+        "matchesCandidate": true
+      }
+    ],
+    "selectedCoreManifest": [
+      {
+        "name": "+qellipsoid/+internal/angularRecover.m",
+        "sha256": "59099a73c00e2ba35ebf1d38e22d2cbc9dcb8f89273f0c68f999c6ca24adb524",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/angularValue.m",
+        "sha256": "d5dd8c55953e200540f309b9efe2b37e48a2bbf538a96042ebaaed764456ed3b",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/boundaryEvaluation.m",
+        "sha256": "c432627fad68db489c462aa60db243d7a3e84902c7933028c4dda5f4298e28d4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/buildFamily.m",
+        "sha256": "cfd5702cca874a4dcefa58b1fe1b0d845ae3d3331468797586e8945d3fe05bb0",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/direction.m",
+        "sha256": "12c1554ef0d558b999796ff77f6ec368e7bbe9b2a54fd3a7c2840b05e37a7163",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/dirichletWeights.m",
+        "sha256": "51d062432fd192e43bcb6149c8494ebdd3043904a07e4614255d7f49efe493c3",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/jsonRestore.m",
+        "sha256": "6ecc5893da2bf57b8b36e0b34de3a96ef6ad208d1ebd33f91d89bb891d2f8028",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/jsonSafe.m",
+        "sha256": "ce937a2b9fd3466c5eba6e5de99c863ae620d917c2ed6cb147ede34857bab2d4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/leftMatrix.m",
+        "sha256": "a3b65e0e39a335f3eac878c71d6df720771d8059314796284b3f68630c6174e7",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/minnorm.m",
+        "sha256": "6ab71bbd398cf6440b79885837e09986ff6ab07440d6f0e1dd16b103b3de81f8",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/observationMap.m",
+        "sha256": "24d282ca0b83e90d6a50f9f6746b9be3ff6edfa588d40e36306dc2de1a037834",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/options.m",
+        "sha256": "9e1b8354e080cd06cbbf79de1040a55e05796a8a022f05fe7595c33d1bcea789",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/polycomponents.m",
+        "sha256": "fe4282938548546d66875ae2768784580323b16f4ec0c6d30bbe563e99419207",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/qmul.m",
+        "sha256": "252762a141e350d5dd773075f2aa62bad754bc8d59a9869a66dad8ba1b7da765",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/recoverBuild.m",
+        "sha256": "76d6c27d73af46e90e923830f92a7f0044d329559c0e1932f29d7602af0f9436",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/rightMatrix.m",
+        "sha256": "1fa91457831e8579e38d0c04387fc72895393f2efd60cf45efe2f20b9a7f9208",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeAtPhi.m",
+        "sha256": "47f03b97e28cf8731a159e2afb1503f1919162cdbd0ecb08e903c998701e33cd",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeBasis.m",
+        "sha256": "665bfb1d75bfc5c629b0bc0ff622bf9901d6a175bbf18c810de3243b2809f156",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeConsistency.m",
+        "sha256": "2b415bda365694ba4d696d1e152730a3b0b7ce61cb50f4d83aad257b7b085d7d",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeCoordinates.m",
+        "sha256": "4981ecf0942b70e76b57f26573801ba5f6040a1010de7d1a4d4b5e78ea63f42e",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeEvalMatrix.m",
+        "sha256": "64a30ac494530021cac4a291e5c192f534bc60c13f230a54055148e65a7decf2",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/shapeFromCoordinates.m",
+        "sha256": "28987c6e5aaea889b81a49e5fce01dcb44970b88655050d9129baf4e3305cfa6",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/toPolynomial.m",
+        "sha256": "8b2b3065759b13f30885d6592730a46eae87715fc83c202dc163e3431e6274f3",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/validateDesign.m",
+        "sha256": "aaf6f852dc95986b5a79fb919da65122bb88d9b493f1ab7913620ddf97b662b2",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/validateFamily.m",
+        "sha256": "59314feb7848f429c69c7394c9099c08b941db58a9d232b26637ba85ff8b4982",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/+internal/validateShape.m",
+        "sha256": "c78034954fc01338f82ceba1ae72e505e1216fb1e27ae0ba1f75b9f2cd3fa16b",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/Contents.m",
+        "sha256": "4d0d03103c3113071aa32f1719f0714c22af626cede2317774cddec6d335d732",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/about.m",
+        "sha256": "9a4044f5e882c3fdd6463617ca2116ca498b0432f8388d2bb66f5e3a5a0d7561",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/articlecertificate.m",
+        "sha256": "edd21c9f592dd3a68e6c6690fcde9f4707fd0cbf5b7c506d269f5deb2265051e",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/contact.m",
+        "sha256": "b70d147e7023c12dadc1da0ce68a68fa6e3c83d1a66ba2483b6785495fa54406",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/design.m",
+        "sha256": "32c14d8bbcf5bf179b475e74abce6fafab2d157e4a2454b17864d97f5d421dfd",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/example.m",
+        "sha256": "cc16fbb3d1c77b565814bcce1c75b5e39f47df9e960017f52983e5a1100112c3",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/family.m",
+        "sha256": "5071a0933f13533d18564790571bfdab94511fb77c0b058047051bdd9729a5f1",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/member.m",
+        "sha256": "3a1603c7fcfa3e2838e3d9cacd2eefc837d27b1f0c250245e3afbb2862ac0bca",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/noisebounds.m",
+        "sha256": "0968a568fb4174e509adaaa45263bab022e3a3b8c55bf4bd25f1e7ab317fc5d4",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/observe.m",
+        "sha256": "b49d7dd97495085908277a94ef05a799969a696e796902f3a5e3f09fbccf4283",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/recover.m",
+        "sha256": "59e329ba58c89a23c55e21b6c4fcbfec1805fc10271f3c97307dcf03bc396542",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/robuststable.m",
+        "sha256": "0a864c63935e4d5c57a9b070da8454d0a612d71d355d6fcccf96ba2fd34c0629",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/sample.m",
+        "sha256": "2acc6b0699c2c4dd95d4af3676683c26b87c669573ea4d2fb71998c0ae6e2f50",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/shape.m",
+        "sha256": "719f930e5667e243ced172f00af61a5f4534bdc32d008cedcd1d12fbdaa7bcd9",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/stabilityradius.m",
+        "sha256": "5e4c1656f92cd15cfb77afee0094cd41bbad0db582519cdd6cb83acb4811ce16",
+        "matchesCandidate": true
+      },
+      {
+        "name": "+qellipsoid/valueellipsoid.m",
+        "sha256": "a79e6868a44f9531bba1be054c2d1c1c9a1d09daeeaaccbc695f5585ea902aff",
+        "matchesCandidate": true
+      }
+    ]
+  },
+  "shippedMFilesOutsideRuntimeManifest": [
+    "docs/examples/P01.m",
+    "docs/examples/P02.m",
+    "docs/examples/P03.m",
+    "docs/examples/P04.m",
+    "docs/examples/P05.m",
+    "docs/examples/P06.m",
+    "docs/examples/P07.m",
+    "docs/examples/P08.m"
+  ],
+  "matJsonComparison": {
+    "counts": {
+      "nodes": 7079,
+      "scalar_struct": 751,
+      "strings": 2828,
+      "ordinary_numeric": 2284,
+      "numeric_values": 32298,
+      "struct_array": 6,
+      "cell": 116,
+      "tagged_numeric": 1094,
+      "compact_storage_dtype_differences": 72,
+      "numeric_matlab_classes_checked": 1094,
+      "mismatches": 0
+    },
+    "issues": []
+  },
+  "figures": [
+    {
+      "id": "E01",
+      "pngPixels": [
+        1440,
+        896
+      ],
+      "pngSHA256": "c15b4cb2a241ee78553f83cb8d9a11004c4921ea805d17ecd71dc1c216d7c938",
+      "pdfPages": 1,
+      "pdfSHA256": "84c682a1a2705894388702fafa1cf7798d8ab8fe1157759bb6eea09b3d0ef42f",
+      "pdfPagePoints": [
+        648.0,
+        403.0
+      ],
+      "pdfText": "-2\n-1\n0\n1\n2\n3\n4\ni component of the right-evaluated quaternion\nu = -i\nu = +i\nArticle Figure 1: a reachable segment and an unreachable point\n",
+      "renderPath": "/workspace/scratch/20e0ca5260eb/qellipsoid_release_20261207/verification/paper/E01_pdf.png"
+    },
+    {
+      "id": "E02",
+      "pngPixels": [
+        1440,
+        896
+      ],
+      "pngSHA256": "bf6dcc40b8d84b31665d95fca390bccaf28728ecb00d1cd1f6af699e3827aa72",
+      "pdfPages": 1,
+      "pdfSHA256": "1075e45b5ef61b83ced6308bebb48ea4966b25e1504f2033a8cebcd914352e9d",
+      "pdfPagePoints": [
+        648.0,
+        403.0
+      ],
+      "pdfText": "0\n0.5\n1\n1.5\n2\n2.5\n3\nFrequency omega\n0.3\n0.4\n0.5\n0.6\n0.7\n0.8\n0.9\n1\nSquared coefficient budget\nUnit coefficient ball about s2+s+1\nComputed contacts\nAnalytic minimum 1/3\nAttaining frequency 1\n",
+      "renderPath": "/workspace/scratch/20e0ca5260eb/qellipsoid_release_20261207/verification/paper/E02_pdf.png"
+    },
+    {
+      "id": "E04",
+      "pngPixels": [
+        1440,
+        896
+      ],
+      "pngSHA256": "b5dcd6adb83b9d15cb2eea0d461b850db1306aad438a94ff186200fe210c899b",
+      "pdfPages": 1,
+      "pdfSHA256": "7aefbb533c151ae08cbbe20fbe32c9fd23e05e7afc4afc62bf2753114f5aa7f8",
+      "pdfPagePoints": [
+        648.0,
+        403.0
+      ],
+      "pdfText": "",
+      "renderPath": "/workspace/scratch/20e0ca5260eb/qellipsoid_release_20261207/verification/paper/E04_pdf.png"
+    },
+    {
+      "id": "E06",
+      "pngPixels": [
+        1440,
+        896
+      ],
+      "pngSHA256": "e6752a363cabe0f5d399aaa05952164f988317e7dc5e9706be0aaed64be2c846",
+      "pdfPages": 1,
+      "pdfSHA256": "d546034cf37c7d5bb81dd72e9a785ad42d37ae367851cc93283357ae69068968",
+      "pdfPagePoints": [
+        648.0,
+        403.0
+      ],
+      "pdfText": "0\n0.01\n0.02\n0.03\n0.04\n0.05\n0.06\n0.07\n0.08\n0.09\n0.1\nalpha\n1\n1.2\n1.4\n1.6\n1.8\n2\n2.2\nFixed-degree radius\nWithout a positive floor: r(0)=1, but limit r(alpha)=2\nalpha > 0\nalpha = 0\npositive-alpha limit\n",
+      "renderPath": "/workspace/scratch/20e0ca5260eb/qellipsoid_release_20261207/verification/paper/E06_pdf.png"
+    },
+    {
+      "id": "E08",
+      "pngPixels": [
+        1440,
+        896
+      ],
+      "pngSHA256": "7e868bbea85c0044ab73fb49bdc38bfba11cae2b83a84211a39893fdda37e581",
+      "pdfPages": 1,
+      "pdfSHA256": "dea4b8e6dac77dff9856eef512fed2024e62d7810b101d16c46cc8601e14fdba",
+      "pdfPagePoints": [
+        648.0,
+        403.0
+      ],
+      "pdfText": "0\n0.1\n0.2\n0.3\n0.4\n0.5\n0.6\nFrequency omega\n0.45\n0.5\n0.55\n0.6\n0.65\n0.7\n0.75\nSquared gain cost\nArticle Figure 3: feedback contact curves and operating budget\nu = i\nu = j\nOperating r2\nAnalytic optimum\n",
+      "renderPath": "/workspace/scratch/20e0ca5260eb/qellipsoid_release_20261207/verification/paper/E08_pdf.png"
+    }
+  ],
+  "visualReview": {
+    "status": "completed",
+    "date": "2026-12-07",
+    "contactSheet": "paper_figures_contact_sheet.png",
+    "inspectedRenderedPDFs": [
+      "E01",
+      "E02",
+      "E04",
+      "E06",
+      "E08"
+    ],
+    "detailInspection": [
+      "E04",
+      "E08"
+    ],
+    "materialIssue": false,
+    "notes": [
+      "All five saved native PDF figures were rendered and visually inspected; expected panels, curves, legends, axis scales and key markers are present.",
+      "Minor existing cosmetic issue: the central tetrahedral vertex sign label in E04 partly overlaps its point/edge. Geometry and stored numerical values remain clear. No plot regeneration is required for numerical acceptance."
+    ]
+  },
+  "scope": "Actual new native public article run on candidate 0.1.1-rc.2. Audit reads saved outputs; no MATLAB, solver, case, or export rerun. Native object view counters correctly remain zero in public mode."
+}

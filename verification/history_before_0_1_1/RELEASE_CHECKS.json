@@ -1,0 +1,37 @@
+{
+  "schema": "qellipsoid.release-checks.1",
+  "releaseVersion": "0.1.0",
+  "preparedDate": "2026-12-05",
+  "status": "passed",
+  "matlabSourceCounts": {
+    "baseline": 52,
+    "identicalExisting": 51,
+    "modifiedMetadata": 1,
+    "addedDocumentationIndexes": 2,
+    "addedGeometryExample": 1,
+    "total": 55
+  },
+  "sourceComparison": "RELEASE_COMPARISON.json",
+  "nativeEvidencePreservedByteForByte": true,
+  "historicalOctaveFixturesAndAssetsPreservedByteForByte": true,
+  "licenseUnchanged": true,
+  "metadataParsedAsYamlAndJson": true,
+  "titleVersionAuthorLicenseConsistent": true,
+  "unassignedOwnDOIAndRepositoryOmitted": true,
+  "metadataValidationScope": "Parsed and checked required identity/value consistency against official format documentation; no online publication or deposit validation is claimed.",
+  "localMarkdownLinksResolved": true,
+  "missingLocalMarkdownLinks": [],
+  "geometryExample": "geometry_example_octave.json",
+  "coreNumericalTestsRerunForPackaging": false,
+  "nativeMatlabRunOfFinalLabelClaimed": false,
+  "zipPackagingRequirements": {
+    "singleRoot": "qellipsoid_public",
+    "manifest": "MANIFEST.sha256",
+    "manifestExcludesItself": true,
+    "productionResultDirectoriesIncluded": false
+  },
+  "notes": [
+    "The source archive is verified against the manifest and staged file bytes by the external build check.",
+    "The final ZIP hash is supplied alongside the deliverable to avoid a self-referential archive hash."
+  ]
+}

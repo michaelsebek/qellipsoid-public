@@ -1,0 +1,326 @@
+[
+  {
+    "api": "qellipsoid.about",
+    "file": "+qellipsoid/about.m",
+    "syntax": [
+      "I = qellipsoid.about()"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.family",
+    "file": "+qellipsoid/family.m",
+    "syntax": [
+      "F = qellipsoid.family(P0,{G1,...,Gd},Name,Value,...)",
+      "F = qellipsoid.family(P0,'Factor',B,Name,Value,...)",
+      "F = qellipsoid.family(P0,'Shape',Sigma,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.valueellipsoid",
+    "file": "+qellipsoid/valueellipsoid.m",
+    "syntax": [
+      "[E,Info] = qellipsoid.valueellipsoid(F,omega,u,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.contact",
+    "file": "+qellipsoid/contact.m",
+    "syntax": [
+      "[rho,Info] = qellipsoid.contact(F,omega,u,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.member",
+    "file": "+qellipsoid/member.m",
+    "syntax": [
+      "[P,Info] = qellipsoid.member(F,x,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.sample",
+    "file": "+qellipsoid/sample.m",
+    "syntax": [
+      "[P,Info] = qellipsoid.sample(F,count,Name,Value,...)",
+      "[P,Info] = qellipsoid.sample(F)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.design",
+    "file": "+qellipsoid/design.m",
+    "syntax": [
+      "D = qellipsoid.design(m)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.observe",
+    "file": "+qellipsoid/observe.m",
+    "syntax": [
+      "[K,D] = qellipsoid.observe(F)",
+      "[K,D] = qellipsoid.observe(F,D)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.recover",
+    "file": "+qellipsoid/recover.m",
+    "syntax": [
+      "[S,Info] = qellipsoid.recover(D,K,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.shape",
+    "file": "+qellipsoid/shape.m",
+    "syntax": [
+      "[K,Info] = qellipsoid.shape(S,omega,u)",
+      "[K,Info] = qellipsoid.shape(S,omega,u,'Normalized',true)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.noisebounds",
+    "file": "+qellipsoid/noisebounds.m",
+    "syntax": [
+      "[R,Info] = qellipsoid.noisebounds(S,rhoBounds,kappa)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.stabilityradius",
+    "file": "+qellipsoid/stabilityradius.m",
+    "syntax": [
+      "[bounds,Info] = qellipsoid.stabilityradius(F,Name,Value,...)",
+      "[bounds,Info] = qellipsoid.stabilityradius(P0,S,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.robuststable",
+    "file": "+qellipsoid/robuststable.m",
+    "syntax": [
+      "[tf,Info] = qellipsoid.robuststable(F,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.articlecertificate",
+    "file": "+qellipsoid/articlecertificate.m",
+    "syntax": [
+      "[bounds,Info] = qellipsoid.articlecertificate('feedback')",
+      "[bounds,Info] = qellipsoid.articlecertificate('unitball')",
+      "[bounds,Info] = qellipsoid.articlecertificate(name,F)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoid.example",
+    "file": "+qellipsoid/example.m",
+    "syntax": [
+      "X = qellipsoid.example(name)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.about",
+    "file": "+qellipsoidtbx/about.m",
+    "syntax": [
+      "I = qellipsoidtbx.about()"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.articlecertificate",
+    "file": "+qellipsoidtbx/articlecertificate.m",
+    "syntax": [
+      "[bounds,Info] = qellipsoidtbx.articlecertificate('feedback')",
+      "[bounds,Info] = qellipsoidtbx.articlecertificate('unitball')",
+      "[bounds,Info] = qellipsoidtbx.articlecertificate(name,F)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.checkwitness",
+    "file": "+qellipsoidtbx/checkwitness.m",
+    "syntax": [
+      "[ok,Check] = qellipsoidtbx.checkwitness(F,report,Name,Value,...)",
+      "[ok,Check,P,Q] = qellipsoidtbx.checkwitness(F,report,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.components",
+    "file": "+qellipsoidtbx/components.m",
+    "syntax": [
+      "[C,Info,Context] = qellipsoidtbx.components(P,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.contact",
+    "file": "+qellipsoidtbx/contact.m",
+    "syntax": [
+      "[rho,Info,P,Qboundary] = qellipsoidtbx.contact(F,omega,U,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.contactsweep",
+    "file": "+qellipsoidtbx/contactsweep.m",
+    "syntax": [
+      "[S,Pmin,Qmin] = qellipsoidtbx.contactsweep(F,omega,U,Name,Value,...)",
+      "S = qellipsoidtbx.contactsweep(F,omega)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.design",
+    "file": "+qellipsoidtbx/design.m",
+    "syntax": [
+      "D = qellipsoidtbx.design(m)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.direction",
+    "file": "+qellipsoidtbx/direction.m",
+    "syntax": [
+      "u = qellipsoidtbx.direction(U)",
+      "u = qellipsoidtbx.direction(U,tol)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.example",
+    "file": "+qellipsoidtbx/example.m",
+    "syntax": [
+      "[X,Objects] = qellipsoidtbx.example(name)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.family",
+    "file": "+qellipsoidtbx/family.m",
+    "syntax": [
+      "[F,Context] = qellipsoidtbx.family(P0,{G1,...,Gd},Name,Value,...)",
+      "[F,Context] = qellipsoidtbx.family(P0,'Factor',B,Name,Value,...)",
+      "[F,Context] = qellipsoidtbx.family(P0,'Shape',Sigma,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.member",
+    "file": "+qellipsoidtbx/member.m",
+    "syntax": [
+      "[P,Info] = qellipsoidtbx.member(F,x,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.noisebounds",
+    "file": "+qellipsoidtbx/noisebounds.m",
+    "syntax": [
+      "[R,Info] = qellipsoidtbx.noisebounds(S,rhoBounds,kappa)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.observe",
+    "file": "+qellipsoidtbx/observe.m",
+    "syntax": [
+      "[K,D] = qellipsoidtbx.observe(F)",
+      "[K,D] = qellipsoidtbx.observe(F,D)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.plotvalues",
+    "file": "+qellipsoidtbx/plotvalues.m",
+    "syntax": [
+      "[V,H] = qellipsoidtbx.plotvalues(F,omega,U,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.recover",
+    "file": "+qellipsoidtbx/recover.m",
+    "syntax": [
+      "[S,Info] = qellipsoidtbx.recover(D,K,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.robuststable",
+    "file": "+qellipsoidtbx/robuststable.m",
+    "syntax": [
+      "[tf,Info,P,Qboundary] = qellipsoidtbx.robuststable(F,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.sample",
+    "file": "+qellipsoidtbx/sample.m",
+    "syntax": [
+      "[P,Info] = qellipsoidtbx.sample(F,count,Name,Value,...)",
+      "[P,Info] = qellipsoidtbx.sample(F)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.shape",
+    "file": "+qellipsoidtbx/shape.m",
+    "syntax": [
+      "[K,Info] = qellipsoidtbx.shape(S,omega,u)",
+      "[K,Info] = qellipsoidtbx.shape(S,omega,u,'Normalized',true)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.stabilityradius",
+    "file": "+qellipsoidtbx/stabilityradius.m",
+    "syntax": [
+      "[bounds,Info,P,Qboundary] = qellipsoidtbx.stabilityradius(F,Name,Value,...)",
+      "[bounds,Info,P,Qboundary] = qellipsoidtbx.stabilityradius(P0,S,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.topolynomial",
+    "file": "+qellipsoidtbx/topolynomial.m",
+    "syntax": [
+      "P = qellipsoidtbx.topolynomial(C)",
+      "P = qellipsoidtbx.topolynomial(C,Context)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.toquaternion",
+    "file": "+qellipsoidtbx/toquaternion.m",
+    "syntax": [
+      "Q = qellipsoidtbx.toquaternion(C)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.valueellipsoid",
+    "file": "+qellipsoidtbx/valueellipsoid.m",
+    "syntax": [
+      "[E,Info,Qcenter,Qboundary] = qellipsoidtbx.valueellipsoid(F,omega,U,Name,Value,...)"
+    ],
+    "fullHelp": true
+  },
+  {
+    "api": "qellipsoidtbx.valueprojection",
+    "file": "+qellipsoidtbx/valueprojection.m",
+    "syntax": [
+      "V = qellipsoidtbx.valueprojection(F,omega,U,Name,Value,...)"
+    ],
+    "fullHelp": true
+  }
+]

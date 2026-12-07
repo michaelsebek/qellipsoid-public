@@ -1,0 +1,96 @@
+{
+  "schema": "qellipsoid.paper-development-audit.1",
+  "validation": "Auxiliary GNU Octave 10.3.0 only; native MATLAB rc.4 article acceptance pending.",
+  "article_source": {
+    "file": "qB04_TAC_v4.tex",
+    "bytes": 60289,
+    "sha256": "2161a69813fece16d9fe35f32c352fcab1bcd606401d76723735c02f6e162450"
+  },
+  "cases": 10,
+  "scalar_numeric_checks": 76,
+  "failed_cases": 0,
+  "skipped_native_family_views": 17,
+  "expected_native_nominals": 17,
+  "expected_native_generators": 110,
+  "case_check_counts": {
+    "E01": 10,
+    "E02": 7,
+    "E03": 5,
+    "E04": 10,
+    "E05": 6,
+    "E06": 9,
+    "E07": 8,
+    "E08": 10,
+    "E09": 6,
+    "E10": 5
+  },
+  "launcher_contract_checks": {
+    "catalogueHasTen": true,
+    "catalogueDidNotCreateOutput": true,
+    "invalidSelection": true,
+    "badSelectionDidNotCreateOutput": true,
+    "duplicateSelection": true,
+    "duplicateOption": true,
+    "allCasesAndChecks": true,
+    "sourceIdentity": true,
+    "pathRngCurrentFolderUnchanged": true,
+    "taggedJsonSpecials": true,
+    "explicitExistingOutputRejected": true,
+    "threeDefaultDestinationsDistinct": true,
+    "firstCheckpointUnchanged": true
+  },
+  "saved_reexport_checks": {
+    "completeWithoutNumericalDependency": true,
+    "sourceBytePreserved": true,
+    "targetByteIdentical": true,
+    "sourceIdentityRetained": true,
+    "environmentUnchanged": true,
+    "missingPlotDiagnosed": true,
+    "partialArchiveCreated": true
+  },
+  "final_zip": {
+    "files": 24,
+    "bytes": 381220,
+    "sha256": "1c9cb5606ce93af77748c51169bf591f39897b8b6562baa9f1e95f0bec718c99"
+  },
+  "source_manifest_entries_at_auxiliary_run": {
+    "package": 103,
+    "selected_core": 42,
+    "qstab_dependencies": 109
+  },
+  "source_code": {
+    "qellipsoid_paper_impl.m": "ff815224775ad48d6b9bca9cb2acddd65aabda9efc2230010282fbe0f5c12cd8",
+    "qellipsoid_paper_export.m": "25cb78bca4c8f3bb89dc18dede8781cf8424ec16e255c9b2324fc5dac75c64b9"
+  },
+  "figures_visually_reviewed": [
+    "E01",
+    "E02",
+    "E04",
+    "E06",
+    "E08"
+  ],
+  "scope": "All concrete manuscript examples, all three article figures and the literal feedback table. E09-E10 additionally demonstrate appendix sharp error factors. New floating-point runs are not general exact theorem proofs. Numerical core unchanged.",
+  "source_code_at_full_numerical_run": {
+    "qellipsoid_paper_impl.m": "341a8a105051b29ae90b778a885b34dc39240b23b22335eba5163c7e208ea2ee",
+    "qellipsoid_paper_export.m": "9598ee7d03e392f1ee7c1f27e6f35c0bd0bfb2b0706fe6d43491739398881a2f"
+  },
+  "post_run_recovery_edge_checks": {
+    "zipDirectoryRejectedByExporter": true,
+    "zipDirectoryRejectedByLauncher": true,
+    "zipDirectorySentinelPreserved": true,
+    "defaultReexportSkipsZipDirectory": true,
+    "windowsRecordedPathsRecovered": true,
+    "windowsRecordSourceBytePreserved": true,
+    "windowsRecordCopyByteIdentical": true,
+    "recoveryDoesNotRerunNumerics": true,
+    "environmentUnchanged": true
+  },
+  "post_run_recovery_zip": {
+    "files": 24,
+    "bytes": 380762,
+    "sha256": "1bdca50355943210889235b55bf13e989528d6fb72d262a503bfb8cba6151823",
+    "crc": "passed",
+    "source": "A copy of the full numerical checkpoint with Windows plot paths and colocated PNG/PDF assets; saved values unchanged."
+  },
+  "post_run_changes": "After the full 76-check numerical run, only destination guards (including directory at .zip path), archive file postcondition, and portable Windows path leaf parsing changed in the two paper helpers. Nine targeted recovery checks passed without qstab. No numerical case implementation changed."
+}

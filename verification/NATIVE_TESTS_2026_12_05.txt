@@ -1,0 +1,22 @@
+Source: user-pasted MATLAB console transcript received 5 December 2026.
+Package under test: qellipsoid 0.1.0-rc.1.
+Public qstab reported by installation check: 0.20.0-rc.2.
+Package root: C:\Users\Michael\Documents\MATLAB\PublicQuaternionSite\qellipsoid_public
+personalClassesVisible: 0.
+Main test result: 44 passed, 0 failed, 0 skipped.
+The native MathWorks quaternion input test passed (case 44).
+The test function printed NATIVE_MATLAB_PUBLIC_OK.
+
+The enclosing run then failed:
+Error using jsonencode
+Unable to encode complex-valued objects of class double as JSON-formatted text.
+Error in run_qellipsoid_public (line 78)
+writeText(R.files.json,jsonencode(R));
+
+Interpretation:
+The main numerical test suite passed natively. This is not a completed
+article/export acceptance record. The original source saves the MAT checkpoint
+before this statement. Its article status can be inspected after recovery.
+No MATLAB release, hardware, complete native MAT report or completed output ZIP
+has been supplied in this transcript. Native execution of the corrected rc.2
+exporter remains pending. No new native numerical run is inferred.

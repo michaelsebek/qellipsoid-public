@@ -1,0 +1,45 @@
+[
+  {
+    "edition": "public",
+    "pdf": "qellipsoid_manual.pdf",
+    "pages": 57,
+    "pdfBytes": 404546,
+    "pdfSha256": "cf81cbe722f2f2992096e7dc8707107cb6b03fd35408d31dc4f81aef9ae7d9f2",
+    "bookmarks": 93,
+    "searchableTextCharacters": 138902,
+    "htmlLocalTargetsChecked": 345,
+    "markdownLocalFileLinksChecked": 27,
+    "htmlMathMLFormulas": 14,
+    "htmlExternalScriptDependencies": 0,
+    "namespaceReferenceCounts": {
+      "qellipsoid": 15
+    },
+    "classConstructorAndMethodEntries": 0,
+    "administrativeReferences": 11,
+    "pdfTextOutsideSafetyMargin": [],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "edition": "internal",
+    "pdf": "qellipsoid_toolbox_manual.pdf",
+    "pages": 84,
+    "pdfBytes": 487148,
+    "pdfSha256": "295bc10f428f98f54822af406eb3f08c50b545e00c60b4ece083d18b22d70ce4",
+    "bookmarks": 142,
+    "searchableTextCharacters": 219931,
+    "htmlLocalTargetsChecked": 435,
+    "markdownLocalFileLinksChecked": 24,
+    "htmlMathMLFormulas": 13,
+    "htmlExternalScriptDependencies": 0,
+    "namespaceReferenceCounts": {
+      "qellipsoid": 15,
+      "qellipsoidtbx": 23
+    },
+    "classConstructorAndMethodEntries": 18,
+    "administrativeReferences": 9,
+    "pdfTextOutsideSafetyMargin": [],
+    "errors": [],
+    "passed": true
+  }
+]

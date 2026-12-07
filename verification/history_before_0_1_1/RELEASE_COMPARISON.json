@@ -1,0 +1,413 @@
+{
+  "schema": "qellipsoid.release-source-comparison.1",
+  "releaseVersion": "0.1.0",
+  "nativeBaselineVersion": "0.1.0-rc.2",
+  "nativeResultsArchiveSHA256": "9b28937c8ff5ee9cdb432869cceb5b4e52f92c48e167510ba193d32e427c0a62",
+  "nativeBaselineSourceFiles": 52,
+  "releaseSourceFiles": 55,
+  "unchangedExistingFiles": 51,
+  "changedExistingFiles": [
+    "+qellipsoid/about.m"
+  ],
+  "addedFiles": [
+    "+qellipsoid/Contents.m",
+    "Contents.m",
+    "examples/example_qellipsoid_geometry.m"
+  ],
+  "removedFiles": [],
+  "nativeManifestMatchesBaseline": true,
+  "existingNumericalImplementationRunnersAndTestsUnchanged": true,
+  "changeDescription": {
+    "+qellipsoid/about.m": "Version, dependency and completed-native-validation metadata only",
+    "Contents.m": "Documentation-only MATLAB help index",
+    "+qellipsoid/Contents.m": "Documentation-only namespace help index",
+    "examples/example_qellipsoid_geometry.m": "New standalone public usage example; auxiliary execution recorded separately"
+  },
+  "files": [
+    {
+      "path": "+qellipsoid/+internal/angularRecover.m",
+      "status": "unchanged",
+      "releaseBytes": 498,
+      "releaseSHA256": "fc2b2135106a6711c454b6547394fb863c13cedf29853e607b8ff5cd666ce92d",
+      "nativeBaselineSHA256": "fc2b2135106a6711c454b6547394fb863c13cedf29853e607b8ff5cd666ce92d"
+    },
+    {
+      "path": "+qellipsoid/+internal/angularValue.m",
+      "status": "unchanged",
+      "releaseBytes": 307,
+      "releaseSHA256": "fb783c4d3de1a7ec697eeed6a1010518749f1e803a67c110ccc6d4d5e10e29ce",
+      "nativeBaselineSHA256": "fb783c4d3de1a7ec697eeed6a1010518749f1e803a67c110ccc6d4d5e10e29ce"
+    },
+    {
+      "path": "+qellipsoid/+internal/boundaryEvaluation.m",
+      "status": "unchanged",
+      "releaseBytes": 2131,
+      "releaseSHA256": "73073cd7f1d8492d179343f1ff495fe557e9f6e3bb57dc4bc6aa3211f5d121bc",
+      "nativeBaselineSHA256": "73073cd7f1d8492d179343f1ff495fe557e9f6e3bb57dc4bc6aa3211f5d121bc"
+    },
+    {
+      "path": "+qellipsoid/+internal/buildFamily.m",
+      "status": "unchanged",
+      "releaseBytes": 5935,
+      "releaseSHA256": "fbc62a4b26797d18cec80bbca8f1008742ed86a54b6396e0828a33497ac26d3e",
+      "nativeBaselineSHA256": "fbc62a4b26797d18cec80bbca8f1008742ed86a54b6396e0828a33497ac26d3e"
+    },
+    {
+      "path": "+qellipsoid/+internal/direction.m",
+      "status": "unchanged",
+      "releaseBytes": 643,
+      "releaseSHA256": "e1ae9bd71c67bddca8a9039c79d8bc0a1787c559d80ccbfb5fedbff00c221061",
+      "nativeBaselineSHA256": "e1ae9bd71c67bddca8a9039c79d8bc0a1787c559d80ccbfb5fedbff00c221061"
+    },
+    {
+      "path": "+qellipsoid/+internal/dirichletWeights.m",
+      "status": "unchanged",
+      "releaseBytes": 316,
+      "releaseSHA256": "5bc6c19fb9481e74168b7e1605742ba907402209589b4f23a62d12fd943638d6",
+      "nativeBaselineSHA256": "5bc6c19fb9481e74168b7e1605742ba907402209589b4f23a62d12fd943638d6"
+    },
+    {
+      "path": "+qellipsoid/+internal/jsonRestore.m",
+      "status": "unchanged",
+      "releaseBytes": 6642,
+      "releaseSHA256": "2fe9eea2141146c63f6d295e942547b45bc3e085d77f73d4e60daefda46563ad",
+      "nativeBaselineSHA256": "2fe9eea2141146c63f6d295e942547b45bc3e085d77f73d4e60daefda46563ad"
+    },
+    {
+      "path": "+qellipsoid/+internal/jsonSafe.m",
+      "status": "unchanged",
+      "releaseBytes": 4265,
+      "releaseSHA256": "960451dae71efba0c60e3f408d298d51542b26479cc44c67bbe76381b14cf577",
+      "nativeBaselineSHA256": "960451dae71efba0c60e3f408d298d51542b26479cc44c67bbe76381b14cf577"
+    },
+    {
+      "path": "+qellipsoid/+internal/leftMatrix.m",
+      "status": "unchanged",
+      "releaseBytes": 358,
+      "releaseSHA256": "ebb96deaa1f804bf10742707c9e11c2324e156531470b066e1306bfd663708f6",
+      "nativeBaselineSHA256": "ebb96deaa1f804bf10742707c9e11c2324e156531470b066e1306bfd663708f6"
+    },
+    {
+      "path": "+qellipsoid/+internal/minnorm.m",
+      "status": "unchanged",
+      "releaseBytes": 2770,
+      "releaseSHA256": "359a9191863c810a05571991e16b4cb9c00b021f40064c7d039ff6ef268e95f9",
+      "nativeBaselineSHA256": "359a9191863c810a05571991e16b4cb9c00b021f40064c7d039ff6ef268e95f9"
+    },
+    {
+      "path": "+qellipsoid/+internal/observationMap.m",
+      "status": "unchanged",
+      "releaseBytes": 1507,
+      "releaseSHA256": "9dd9fedf2c663f3b92fed8c2678993016f302c235702d923b7ee56034999a8b1",
+      "nativeBaselineSHA256": "9dd9fedf2c663f3b92fed8c2678993016f302c235702d923b7ee56034999a8b1"
+    },
+    {
+      "path": "+qellipsoid/+internal/options.m",
+      "status": "unchanged",
+      "releaseBytes": 741,
+      "releaseSHA256": "55ef87262ce308d13eca87c470d81dd09310c826223e3d717f5e044af330f798",
+      "nativeBaselineSHA256": "55ef87262ce308d13eca87c470d81dd09310c826223e3d717f5e044af330f798"
+    },
+    {
+      "path": "+qellipsoid/+internal/polycomponents.m",
+      "status": "unchanged",
+      "releaseBytes": 2535,
+      "releaseSHA256": "25b7967b733c41ac33197f51049449034a13761a6dd85772ad079ab8cdc96fcb",
+      "nativeBaselineSHA256": "25b7967b733c41ac33197f51049449034a13761a6dd85772ad079ab8cdc96fcb"
+    },
+    {
+      "path": "+qellipsoid/+internal/qmul.m",
+      "status": "unchanged",
+      "releaseBytes": 987,
+      "releaseSHA256": "4503d4efe253f7ef79db0a6a188e48341b00fc08e653d84d8f1300798dfa9b52",
+      "nativeBaselineSHA256": "4503d4efe253f7ef79db0a6a188e48341b00fc08e653d84d8f1300798dfa9b52"
+    },
+    {
+      "path": "+qellipsoid/+internal/recoverBuild.m",
+      "status": "unchanged",
+      "releaseBytes": 4907,
+      "releaseSHA256": "7d02a09034006693b461a06e3f302ff5271290bc450eb51bb4cfe1a825d827b9",
+      "nativeBaselineSHA256": "7d02a09034006693b461a06e3f302ff5271290bc450eb51bb4cfe1a825d827b9"
+    },
+    {
+      "path": "+qellipsoid/+internal/rightMatrix.m",
+      "status": "unchanged",
+      "releaseBytes": 360,
+      "releaseSHA256": "d88bd233f7c82e80448b228102d7af47f91778b80ace37840357226f0d4f7202",
+      "nativeBaselineSHA256": "d88bd233f7c82e80448b228102d7af47f91778b80ace37840357226f0d4f7202"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeAtPhi.m",
+      "status": "unchanged",
+      "releaseBytes": 566,
+      "releaseSHA256": "546db1de7277c2abad1627f39eb7810198a6348336a8a2378b4c7016a67843f1",
+      "nativeBaselineSHA256": "546db1de7277c2abad1627f39eb7810198a6348336a8a2378b4c7016a67843f1"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeBasis.m",
+      "status": "unchanged",
+      "releaseBytes": 447,
+      "releaseSHA256": "d7edc9039f23172523502fe93f8b37a4ed39c7e41b63eb2b7e0a39fa5ab6667c",
+      "nativeBaselineSHA256": "d7edc9039f23172523502fe93f8b37a4ed39c7e41b63eb2b7e0a39fa5ab6667c"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeConsistency.m",
+      "status": "unchanged",
+      "releaseBytes": 1835,
+      "releaseSHA256": "50913d8df17e92d07fc93fa8265b91148105a01e1eab68c863858422524f67a3",
+      "nativeBaselineSHA256": "50913d8df17e92d07fc93fa8265b91148105a01e1eab68c863858422524f67a3"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeCoordinates.m",
+      "status": "unchanged",
+      "releaseBytes": 269,
+      "releaseSHA256": "0dd6fb5f1146c052c445a6b3b15d132129d651388c86b597a482db221ee588b6",
+      "nativeBaselineSHA256": "0dd6fb5f1146c052c445a6b3b15d132129d651388c86b597a482db221ee588b6"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeEvalMatrix.m",
+      "status": "unchanged",
+      "releaseBytes": 409,
+      "releaseSHA256": "929a959315680d9c081040cfac0e90616bf06c750c7f778cfaa8f9bea66c84d1",
+      "nativeBaselineSHA256": "929a959315680d9c081040cfac0e90616bf06c750c7f778cfaa8f9bea66c84d1"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeFromCoordinates.m",
+      "status": "unchanged",
+      "releaseBytes": 303,
+      "releaseSHA256": "04445e7527af4942359289c02c5c8056b063fb5fbbd6846f2ee413128c66348e",
+      "nativeBaselineSHA256": "04445e7527af4942359289c02c5c8056b063fb5fbbd6846f2ee413128c66348e"
+    },
+    {
+      "path": "+qellipsoid/+internal/toPolynomial.m",
+      "status": "unchanged",
+      "releaseBytes": 146,
+      "releaseSHA256": "8efc281801eb52682f5025667577931bdeee1b63f9561b5546aec92f669f4ec7",
+      "nativeBaselineSHA256": "8efc281801eb52682f5025667577931bdeee1b63f9561b5546aec92f669f4ec7"
+    },
+    {
+      "path": "+qellipsoid/+internal/validateDesign.m",
+      "status": "unchanged",
+      "releaseBytes": 685,
+      "releaseSHA256": "6f38cbedcc8e32cf24322785948fa8ae747ac8cb187a2fc10747029d1cd2845d",
+      "nativeBaselineSHA256": "6f38cbedcc8e32cf24322785948fa8ae747ac8cb187a2fc10747029d1cd2845d"
+    },
+    {
+      "path": "+qellipsoid/+internal/validateFamily.m",
+      "status": "unchanged",
+      "releaseBytes": 3351,
+      "releaseSHA256": "80fb587511f643bae5fc92d7948907bea6d2886d22858d8c3ba0a2e2ad9d9c25",
+      "nativeBaselineSHA256": "80fb587511f643bae5fc92d7948907bea6d2886d22858d8c3ba0a2e2ad9d9c25"
+    },
+    {
+      "path": "+qellipsoid/+internal/validateShape.m",
+      "status": "unchanged",
+      "releaseBytes": 2390,
+      "releaseSHA256": "e76ca791f74ab729557207becccfc5b71a6591a6f49b60dd961891387ea836b2",
+      "nativeBaselineSHA256": "e76ca791f74ab729557207becccfc5b71a6591a6f49b60dd961891387ea836b2"
+    },
+    {
+      "path": "+qellipsoid/Contents.m",
+      "status": "added",
+      "releaseBytes": 1464,
+      "releaseSHA256": "cc0e30be3ab159878df9a5c15db522ef85b4b246ccc7a1610b690f8d887b8639",
+      "nativeBaselineSHA256": null
+    },
+    {
+      "path": "+qellipsoid/about.m",
+      "status": "changedMetadataOnly",
+      "releaseBytes": 1784,
+      "releaseSHA256": "c786e28c743bc68beb1d6f511fe3bf2cd151b937df66a512142040b37e9d31a9",
+      "nativeBaselineSHA256": "4aab3eadd62afb3c25138263824bed978db0ca34460f743ab249da80e550576b"
+    },
+    {
+      "path": "+qellipsoid/articlecertificate.m",
+      "status": "unchanged",
+      "releaseBytes": 6732,
+      "releaseSHA256": "cbcc3ed12f48f07f21f3c7c4c3c7cc3c4f2b21a7e0313b8c4589f4b12b2a21f2",
+      "nativeBaselineSHA256": "cbcc3ed12f48f07f21f3c7c4c3c7cc3c4f2b21a7e0313b8c4589f4b12b2a21f2"
+    },
+    {
+      "path": "+qellipsoid/contact.m",
+      "status": "unchanged",
+      "releaseBytes": 3345,
+      "releaseSHA256": "6144691486e0b24b79e0fea3521c328e1f7e2a4c627c164496ef42b9c8233e21",
+      "nativeBaselineSHA256": "6144691486e0b24b79e0fea3521c328e1f7e2a4c627c164496ef42b9c8233e21"
+    },
+    {
+      "path": "+qellipsoid/design.m",
+      "status": "unchanged",
+      "releaseBytes": 1878,
+      "releaseSHA256": "5d65d44f89decf86e41fcaf52a7a40b2a618af48ba2957d4d88cd411782e28c4",
+      "nativeBaselineSHA256": "5d65d44f89decf86e41fcaf52a7a40b2a618af48ba2957d4d88cd411782e28c4"
+    },
+    {
+      "path": "+qellipsoid/example.m",
+      "status": "unchanged",
+      "releaseBytes": 3348,
+      "releaseSHA256": "a8ea4bf1c52b050dbfad46edd6c9dd6768fcb46547bdfd551375b8f9e71454f4",
+      "nativeBaselineSHA256": "a8ea4bf1c52b050dbfad46edd6c9dd6768fcb46547bdfd551375b8f9e71454f4"
+    },
+    {
+      "path": "+qellipsoid/family.m",
+      "status": "unchanged",
+      "releaseBytes": 5756,
+      "releaseSHA256": "fa05c9b2e93b51a41e322173753c7bcfde4aae1245b89f07d7fa5c1f646aaedd",
+      "nativeBaselineSHA256": "fa05c9b2e93b51a41e322173753c7bcfde4aae1245b89f07d7fa5c1f646aaedd"
+    },
+    {
+      "path": "+qellipsoid/member.m",
+      "status": "unchanged",
+      "releaseBytes": 3727,
+      "releaseSHA256": "bed719dbf710311e3bf7ba8a3e4426163387bf0ea93dd03118eb9d8f23026803",
+      "nativeBaselineSHA256": "bed719dbf710311e3bf7ba8a3e4426163387bf0ea93dd03118eb9d8f23026803"
+    },
+    {
+      "path": "+qellipsoid/noisebounds.m",
+      "status": "unchanged",
+      "releaseBytes": 4447,
+      "releaseSHA256": "93f66e0d319058dc881a8312f1366498a2490e4cceac92ac354ca918fe8b6f7f",
+      "nativeBaselineSHA256": "93f66e0d319058dc881a8312f1366498a2490e4cceac92ac354ca918fe8b6f7f"
+    },
+    {
+      "path": "+qellipsoid/observe.m",
+      "status": "unchanged",
+      "releaseBytes": 992,
+      "releaseSHA256": "d7fd0c791e0580ffc445b94bbdc80c297f4eea16e434032f798fc10360a1bd7e",
+      "nativeBaselineSHA256": "d7fd0c791e0580ffc445b94bbdc80c297f4eea16e434032f798fc10360a1bd7e"
+    },
+    {
+      "path": "+qellipsoid/recover.m",
+      "status": "unchanged",
+      "releaseBytes": 3856,
+      "releaseSHA256": "f212e3d4aae6973ca8e399633b2125aa596f116a4f5a99f3477055877336a86c",
+      "nativeBaselineSHA256": "f212e3d4aae6973ca8e399633b2125aa596f116a4f5a99f3477055877336a86c"
+    },
+    {
+      "path": "+qellipsoid/robuststable.m",
+      "status": "unchanged",
+      "releaseBytes": 2576,
+      "releaseSHA256": "07f1d2ccf1a123471904e0f835fd023cd2e140de1a1488eb5255bd1ef36d9fd3",
+      "nativeBaselineSHA256": "07f1d2ccf1a123471904e0f835fd023cd2e140de1a1488eb5255bd1ef36d9fd3"
+    },
+    {
+      "path": "+qellipsoid/sample.m",
+      "status": "unchanged",
+      "releaseBytes": 2939,
+      "releaseSHA256": "e232c69a6bd3eb7fb27ac5f457e406bbfab3d54291bcdeac2b58c9d937fcaeb2",
+      "nativeBaselineSHA256": "e232c69a6bd3eb7fb27ac5f457e406bbfab3d54291bcdeac2b58c9d937fcaeb2"
+    },
+    {
+      "path": "+qellipsoid/shape.m",
+      "status": "unchanged",
+      "releaseBytes": 3400,
+      "releaseSHA256": "4db19e0b55c9f6dfd975083175cdf5d0846008c4adfebc090ac04818c7886c8e",
+      "nativeBaselineSHA256": "4db19e0b55c9f6dfd975083175cdf5d0846008c4adfebc090ac04818c7886c8e"
+    },
+    {
+      "path": "+qellipsoid/stabilityradius.m",
+      "status": "unchanged",
+      "releaseBytes": 28129,
+      "releaseSHA256": "c876fd61c9cc729ef9ca3f3e88e6a2ee8dc9b52b39db379b9a0b62ed063307b6",
+      "nativeBaselineSHA256": "c876fd61c9cc729ef9ca3f3e88e6a2ee8dc9b52b39db379b9a0b62ed063307b6"
+    },
+    {
+      "path": "+qellipsoid/valueellipsoid.m",
+      "status": "unchanged",
+      "releaseBytes": 2730,
+      "releaseSHA256": "2e392ad8317017f4a35412d0c1e452621d62b5c3505cac0482ed1f751e71a19c",
+      "nativeBaselineSHA256": "2e392ad8317017f4a35412d0c1e452621d62b5c3505cac0482ed1f751e71a19c"
+    },
+    {
+      "path": "Contents.m",
+      "status": "added",
+      "releaseBytes": 1066,
+      "releaseSHA256": "010faa5cc46f06b7b5159d31d49143eabde4d95f5a52abd842f4190e33f26151",
+      "nativeBaselineSHA256": null
+    },
+    {
+      "path": "examples/example_qellipsoid_feedback.m",
+      "status": "unchanged",
+      "releaseBytes": 980,
+      "releaseSHA256": "7de8b03e77c3c8c491e36228463960634dd5d1b4442a0c3ba6219488b53f1226",
+      "nativeBaselineSHA256": "7de8b03e77c3c8c491e36228463960634dd5d1b4442a0c3ba6219488b53f1226"
+    },
+    {
+      "path": "examples/example_qellipsoid_geometry.m",
+      "status": "added",
+      "releaseBytes": 2620,
+      "releaseSHA256": "c174b89a5d7d2a5c7648c6cd72aa82eeed03a183b10c33d482691f62faf237db",
+      "nativeBaselineSHA256": null
+    },
+    {
+      "path": "examples/example_qellipsoid_reconstruction.m",
+      "status": "unchanged",
+      "releaseBytes": 837,
+      "releaseSHA256": "315805aca5b3b98f31719943d5f71845a83bbdd7c54b10cdf6c7940964efb930",
+      "nativeBaselineSHA256": "315805aca5b3b98f31719943d5f71845a83bbdd7c54b10cdf6c7940964efb930"
+    },
+    {
+      "path": "export_qellipsoid_results.m",
+      "status": "unchanged",
+      "releaseBytes": 13303,
+      "releaseSHA256": "5b0c01a221521923422e11ae3bced614680a23c58a7704599623007ae1798758",
+      "nativeBaselineSHA256": "5b0c01a221521923422e11ae3bced614680a23c58a7704599623007ae1798758"
+    },
+    {
+      "path": "qellipsoid_check_installation.m",
+      "status": "unchanged",
+      "releaseBytes": 1658,
+      "releaseSHA256": "45c8187ab0d305ff70d2fedf8325c3b1b53755f3c58bea89ffc7f3e229f9c35a",
+      "nativeBaselineSHA256": "45c8187ab0d305ff70d2fedf8325c3b1b53755f3c58bea89ffc7f3e229f9c35a"
+    },
+    {
+      "path": "qellipsoid_setup.m",
+      "status": "unchanged",
+      "releaseBytes": 611,
+      "releaseSHA256": "e64ffebae86f1a639fd037e9a145ef35ae28fbddd65838b44f3dba13d7c1bb70",
+      "nativeBaselineSHA256": "e64ffebae86f1a639fd037e9a145ef35ae28fbddd65838b44f3dba13d7c1bb70"
+    },
+    {
+      "path": "run_qellipsoid_article.m",
+      "status": "unchanged",
+      "releaseBytes": 6733,
+      "releaseSHA256": "95ac37ec4a22c82d62c58c02c8ea86d42586e97a34a15ed07baf1dc9dbdeab0e",
+      "nativeBaselineSHA256": "95ac37ec4a22c82d62c58c02c8ea86d42586e97a34a15ed07baf1dc9dbdeab0e"
+    },
+    {
+      "path": "run_qellipsoid_public.m",
+      "status": "unchanged",
+      "releaseBytes": 6332,
+      "releaseSHA256": "3d2ed3868fc57bc4ec204b986066a4fd1ffaabca279913cad9f25b08dce3e142",
+      "nativeBaselineSHA256": "3d2ed3868fc57bc4ec204b986066a4fd1ffaabca279913cad9f25b08dce3e142"
+    },
+    {
+      "path": "test_qellipsoid.m",
+      "status": "unchanged",
+      "releaseBytes": 24504,
+      "releaseSHA256": "8f4562bdbcf6b73aaaef367ad1b8b5d886482494152ca1f0c93fbf3faf6a94c8",
+      "nativeBaselineSHA256": "8f4562bdbcf6b73aaaef367ad1b8b5d886482494152ca1f0c93fbf3faf6a94c8"
+    },
+    {
+      "path": "test_qellipsoid_export.m",
+      "status": "unchanged",
+      "releaseBytes": 6783,
+      "releaseSHA256": "8ad17fd6e3db7ad2ea67884b48f15c30eaaeed8c057f3bfde834e3c9a2ee0948",
+      "nativeBaselineSHA256": "8ad17fd6e3db7ad2ea67884b48f15c30eaaeed8c057f3bfde834e3c9a2ee0948"
+    },
+    {
+      "path": "test_qellipsoid_json.m",
+      "status": "unchanged",
+      "releaseBytes": 9245,
+      "releaseSHA256": "a4441fdd83049f7b0bfecd8eeff5769ee05479ca50af5ce13f01ccd6256c0e11",
+      "nativeBaselineSHA256": "a4441fdd83049f7b0bfecd8eeff5769ee05479ca50af5ce13f01ccd6256c0e11"
+    },
+    {
+      "path": "tests/test_reconstruction_details.m",
+      "status": "unchanged",
+      "releaseBytes": 5669,
+      "releaseSHA256": "d68eb20ba8cfb7e7ddb34ea92bb2bcd234c365e9ee6cf8de1fff3311714c6a31",
+      "nativeBaselineSHA256": "d68eb20ba8cfb7e7ddb34ea92bb2bcd234c365e9ee6cf8de1fff3311714c6a31"
+    }
+  ]
+}

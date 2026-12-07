@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "package": "qellipsoid 0.1.0-rc.2",
+  "installation": "fresh directory extracted from full ZIP; no pre-existing results",
+  "runtime": {
+    "version": "10.3.0",
+    "computer": "x86_64-conda-linux-gnu",
+    "isOctave": true,
+    "isNativeMATLAB": false,
+    "name": "GNU Octave"
+  },
+  "qstabVersion": "0.20.0",
+  "tests": {
+    "passed": 43,
+    "failed": 0,
+    "skipped": 1
+  },
+  "articleOK": true,
+  "plotsCreated": true,
+  "runnerResultOK": true,
+  "exportResultOK": true,
+  "exportStatus": "EXPORTED_SAVED_RESULTS",
+  "resultsZIPCreated": true,
+  "resultsZIPEntries": [
+    "article_contact_curves.csv",
+    "article_contact_curves.pdf",
+    "article_contact_curves.png",
+    "qellipsoid_export.json",
+    "qellipsoid_report.json",
+    "qellipsoid_report.mat",
+    "qellipsoid_report.txt"
+  ],
+  "testedMatlabSourceFiles": 52,
+  "allTestedSourcesMatchDistribution": true,
+  "nativeExecutionOfCorrectedExporter": "pending"
+}

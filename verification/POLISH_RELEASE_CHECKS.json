@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "issues": [],
+  "helpEntries": 48,
+  "helpSourceHashesCurrent": true,
+  "pdf": {
+    "pages": 71,
+    "bookmarks": 104,
+    "sha256": "987a52dd60d099a26897389f92fa8ddd2c434141cf673327f1267cd00c340a9d",
+    "bytes": 415739
+  },
+  "coreMatchesPublic": true,
+  "reviewDate": "2026-12-07",
+  "visualReview": "Representative pages and whole-document contact sheets checked; revised reference/JSON transition pages checked after final build."
+}

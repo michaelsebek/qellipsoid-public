@@ -1,0 +1,703 @@
+{
+  "schema": "qellipsoid.release-code-scope-audit.1",
+  "date": "2026-12-07",
+  "testedCandidateVersion": "0.1.1-rc.2",
+  "releaseVersion": "0.1.1",
+  "candidateZIP": {
+    "name": "qellipsoid_public_0_1_1_rc2.zip",
+    "bytes": 1406512,
+    "sha256": "cf34910fac33794ca6ae7ed03c1d3af900fe973a7c047c03b4f0d993c79995f5"
+  },
+  "packageDirectory": "/workspace/scratch/20e0ca5260eb/qellipsoid_release_20261207/package/qellipsoid_public",
+  "counts": {
+    "byteIdentical": 75,
+    "commentsOnly": 2,
+    "releaseMetadataOnly": 1,
+    "unexpectedExecutableChange": 0
+  },
+  "checks": {
+    "candidateZIPIdentity": true,
+    "78MATLABFilesBeforeAndAfter": true,
+    "noMATLABFilesAddedOrRemoved": true,
+    "75FilesByteIdentical": true,
+    "twoContentsFilesCommentsOnly": true,
+    "oneAboutFileAllowedMetadataOnly": true,
+    "exactExpectedChangeSet": true,
+    "noUnexpectedExecutableChange": true,
+    "finalVersionCorrect": true,
+    "nativeBaselineRemainsTestedCandidate": true,
+    "bothOriginalNativeArchivesPreservedByteForByte": true
+  },
+  "ok": true,
+  "addedMATLABFiles": [],
+  "removedMATLABFiles": [],
+  "metadataChanges": {
+    "version": {
+      "beforeMATLABLiteral": [
+        "'0.1.1-rc.2'"
+      ],
+      "afterMATLABLiteral": [
+        "'0.1.1'"
+      ]
+    },
+    "nativeMATLABValidation": {
+      "beforeMATLABLiteral": [
+        "'Historical public 0.1.0-rc.2: 44/44 native MATLAB R2024b Update 2 checks with public qstab 0.20.0-rc.2 on 2026-12-05. Common article implementation passed internal native E01-E10, 76 scalar checks on 2026-12-06. This 0.1.1-rc.2 edition changes help/documentation/metadata; it is not labelled as a fresh native public run. See verification/RELEASE_STATUS.md for source-specific evidence.'"
+      ],
+      "afterMATLABLiteral": [
+        "'Candidate 0.1.1-rc.2 accepted in native MATLAB R2024b Update 2 / PCWIN64 with public qstab 0.20.0-rc.2 on 2026-12-07: 44 regression cases passed, no failures or skips; focused article and exports passed; separate E01-E10 run passed 76 scalar checks, plots and export. Final 0.1.1 changes release metadata and documentation, not numerical algorithms. Original reports retain their tested candidate identity. See verification/RELEASE_STATUS.md.'"
+      ]
+    },
+    "nativeMATLABBaseline": {
+      "beforeMATLABLiteral": [
+        "'0.1.0-rc.2'"
+      ],
+      "afterMATLABLiteral": [
+        "'0.1.1-rc.2'"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "+qellipsoid/+internal/angularRecover.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1298,
+      "releaseBytes": 1298,
+      "candidateSHA256": "59099a73c00e2ba35ebf1d38e22d2cbc9dcb8f89273f0c68f999c6ca24adb524",
+      "releaseSHA256": "59099a73c00e2ba35ebf1d38e22d2cbc9dcb8f89273f0c68f999c6ca24adb524"
+    },
+    {
+      "path": "+qellipsoid/+internal/angularValue.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1049,
+      "releaseBytes": 1049,
+      "candidateSHA256": "d5dd8c55953e200540f309b9efe2b37e48a2bbf538a96042ebaaed764456ed3b",
+      "releaseSHA256": "d5dd8c55953e200540f309b9efe2b37e48a2bbf538a96042ebaaed764456ed3b"
+    },
+    {
+      "path": "+qellipsoid/+internal/boundaryEvaluation.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3094,
+      "releaseBytes": 3094,
+      "candidateSHA256": "c432627fad68db489c462aa60db243d7a3e84902c7933028c4dda5f4298e28d4",
+      "releaseSHA256": "c432627fad68db489c462aa60db243d7a3e84902c7933028c4dda5f4298e28d4"
+    },
+    {
+      "path": "+qellipsoid/+internal/buildFamily.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 6869,
+      "releaseBytes": 6869,
+      "candidateSHA256": "cfd5702cca874a4dcefa58b1fe1b0d845ae3d3331468797586e8945d3fe05bb0",
+      "releaseSHA256": "cfd5702cca874a4dcefa58b1fe1b0d845ae3d3331468797586e8945d3fe05bb0"
+    },
+    {
+      "path": "+qellipsoid/+internal/direction.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1466,
+      "releaseBytes": 1466,
+      "candidateSHA256": "12c1554ef0d558b999796ff77f6ec368e7bbe9b2a54fd3a7c2840b05e37a7163",
+      "releaseSHA256": "12c1554ef0d558b999796ff77f6ec368e7bbe9b2a54fd3a7c2840b05e37a7163"
+    },
+    {
+      "path": "+qellipsoid/+internal/dirichletWeights.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1132,
+      "releaseBytes": 1132,
+      "candidateSHA256": "51d062432fd192e43bcb6149c8494ebdd3043904a07e4614255d7f49efe493c3",
+      "releaseSHA256": "51d062432fd192e43bcb6149c8494ebdd3043904a07e4614255d7f49efe493c3"
+    },
+    {
+      "path": "+qellipsoid/+internal/jsonRestore.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 7365,
+      "releaseBytes": 7365,
+      "candidateSHA256": "6ecc5893da2bf57b8b36e0b34de3a96ef6ad208d1ebd33f91d89bb891d2f8028",
+      "releaseSHA256": "6ecc5893da2bf57b8b36e0b34de3a96ef6ad208d1ebd33f91d89bb891d2f8028"
+    },
+    {
+      "path": "+qellipsoid/+internal/jsonSafe.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 5083,
+      "releaseBytes": 5083,
+      "candidateSHA256": "ce937a2b9fd3466c5eba6e5de99c863ae620d917c2ed6cb147ede34857bab2d4",
+      "releaseSHA256": "ce937a2b9fd3466c5eba6e5de99c863ae620d917c2ed6cb147ede34857bab2d4"
+    },
+    {
+      "path": "+qellipsoid/+internal/leftMatrix.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1006,
+      "releaseBytes": 1006,
+      "candidateSHA256": "a3b65e0e39a335f3eac878c71d6df720771d8059314796284b3f68630c6174e7",
+      "releaseSHA256": "a3b65e0e39a335f3eac878c71d6df720771d8059314796284b3f68630c6174e7"
+    },
+    {
+      "path": "+qellipsoid/+internal/minnorm.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3411,
+      "releaseBytes": 3411,
+      "candidateSHA256": "6ab71bbd398cf6440b79885837e09986ff6ab07440d6f0e1dd16b103b3de81f8",
+      "releaseSHA256": "6ab71bbd398cf6440b79885837e09986ff6ab07440d6f0e1dd16b103b3de81f8"
+    },
+    {
+      "path": "+qellipsoid/+internal/observationMap.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 2179,
+      "releaseBytes": 2179,
+      "candidateSHA256": "24d282ca0b83e90d6a50f9f6746b9be3ff6edfa588d40e36306dc2de1a037834",
+      "releaseSHA256": "24d282ca0b83e90d6a50f9f6746b9be3ff6edfa588d40e36306dc2de1a037834"
+    },
+    {
+      "path": "+qellipsoid/+internal/options.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1610,
+      "releaseBytes": 1610,
+      "candidateSHA256": "9e1b8354e080cd06cbbf79de1040a55e05796a8a022f05fe7595c33d1bcea789",
+      "releaseSHA256": "9e1b8354e080cd06cbbf79de1040a55e05796a8a022f05fe7595c33d1bcea789"
+    },
+    {
+      "path": "+qellipsoid/+internal/polycomponents.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3278,
+      "releaseBytes": 3278,
+      "candidateSHA256": "fe4282938548546d66875ae2768784580323b16f4ec0c6d30bbe563e99419207",
+      "releaseSHA256": "fe4282938548546d66875ae2768784580323b16f4ec0c6d30bbe563e99419207"
+    },
+    {
+      "path": "+qellipsoid/+internal/qmul.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1592,
+      "releaseBytes": 1592,
+      "candidateSHA256": "252762a141e350d5dd773075f2aa62bad754bc8d59a9869a66dad8ba1b7da765",
+      "releaseSHA256": "252762a141e350d5dd773075f2aa62bad754bc8d59a9869a66dad8ba1b7da765"
+    },
+    {
+      "path": "+qellipsoid/+internal/recoverBuild.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 6150,
+      "releaseBytes": 6150,
+      "candidateSHA256": "76d6c27d73af46e90e923830f92a7f0044d329559c0e1932f29d7602af0f9436",
+      "releaseSHA256": "76d6c27d73af46e90e923830f92a7f0044d329559c0e1932f29d7602af0f9436"
+    },
+    {
+      "path": "+qellipsoid/+internal/rightMatrix.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1010,
+      "releaseBytes": 1010,
+      "candidateSHA256": "1fa91457831e8579e38d0c04387fc72895393f2efd60cf45efe2f20b9a7f9208",
+      "releaseSHA256": "1fa91457831e8579e38d0c04387fc72895393f2efd60cf45efe2f20b9a7f9208"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeAtPhi.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1418,
+      "releaseBytes": 1418,
+      "candidateSHA256": "47f03b97e28cf8731a159e2afb1503f1919162cdbd0ecb08e903c998701e33cd",
+      "releaseSHA256": "47f03b97e28cf8731a159e2afb1503f1919162cdbd0ecb08e903c998701e33cd"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeBasis.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1189,
+      "releaseBytes": 1189,
+      "candidateSHA256": "665bfb1d75bfc5c629b0bc0ff622bf9901d6a175bbf18c810de3243b2809f156",
+      "releaseSHA256": "665bfb1d75bfc5c629b0bc0ff622bf9901d6a175bbf18c810de3243b2809f156"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeConsistency.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 2891,
+      "releaseBytes": 2891,
+      "candidateSHA256": "2b415bda365694ba4d696d1e152730a3b0b7ce61cb50f4d83aad257b7b085d7d",
+      "releaseSHA256": "2b415bda365694ba4d696d1e152730a3b0b7ce61cb50f4d83aad257b7b085d7d"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeCoordinates.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1000,
+      "releaseBytes": 1000,
+      "candidateSHA256": "4981ecf0942b70e76b57f26573801ba5f6040a1010de7d1a4d4b5e78ea63f42e",
+      "releaseSHA256": "4981ecf0942b70e76b57f26573801ba5f6040a1010de7d1a4d4b5e78ea63f42e"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeEvalMatrix.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1288,
+      "releaseBytes": 1288,
+      "candidateSHA256": "64a30ac494530021cac4a291e5c192f534bc60c13f230a54055148e65a7decf2",
+      "releaseSHA256": "64a30ac494530021cac4a291e5c192f534bc60c13f230a54055148e65a7decf2"
+    },
+    {
+      "path": "+qellipsoid/+internal/shapeFromCoordinates.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1101,
+      "releaseBytes": 1101,
+      "candidateSHA256": "28987c6e5aaea889b81a49e5fce01dcb44970b88655050d9129baf4e3305cfa6",
+      "releaseSHA256": "28987c6e5aaea889b81a49e5fce01dcb44970b88655050d9129baf4e3305cfa6"
+    },
+    {
+      "path": "+qellipsoid/+internal/toPolynomial.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 914,
+      "releaseBytes": 914,
+      "candidateSHA256": "8b2b3065759b13f30885d6592730a46eae87715fc83c202dc163e3431e6274f3",
+      "releaseSHA256": "8b2b3065759b13f30885d6592730a46eae87715fc83c202dc163e3431e6274f3"
+    },
+    {
+      "path": "+qellipsoid/+internal/validateDesign.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1394,
+      "releaseBytes": 1394,
+      "candidateSHA256": "aaf6f852dc95986b5a79fb919da65122bb88d9b493f1ab7913620ddf97b662b2",
+      "releaseSHA256": "aaf6f852dc95986b5a79fb919da65122bb88d9b493f1ab7913620ddf97b662b2"
+    },
+    {
+      "path": "+qellipsoid/+internal/validateFamily.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 4252,
+      "releaseBytes": 4252,
+      "candidateSHA256": "59314feb7848f429c69c7394c9099c08b941db58a9d232b26637ba85ff8b4982",
+      "releaseSHA256": "59314feb7848f429c69c7394c9099c08b941db58a9d232b26637ba85ff8b4982"
+    },
+    {
+      "path": "+qellipsoid/+internal/validateShape.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3293,
+      "releaseBytes": 3293,
+      "candidateSHA256": "c78034954fc01338f82ceba1ae72e505e1216fb1e27ae0ba1f75b9f2cd3fa16b",
+      "releaseSHA256": "c78034954fc01338f82ceba1ae72e505e1216fb1e27ae0ba1f75b9f2cd3fa16b"
+    },
+    {
+      "path": "+qellipsoid/Contents.m",
+      "classification": "commentsOnly",
+      "candidateBytes": 1469,
+      "releaseBytes": 1464,
+      "candidateSHA256": "4d0d03103c3113071aa32f1719f0714c22af626cede2317774cddec6d335d732",
+      "releaseSHA256": "34c61146010305de2ab3a202a182f6cf056f5bb2985e90545ce86dc2910556f8"
+    },
+    {
+      "path": "+qellipsoid/about.m",
+      "classification": "releaseMetadataOnly",
+      "candidateBytes": 2708,
+      "releaseBytes": 2759,
+      "candidateSHA256": "9a4044f5e882c3fdd6463617ca2116ca498b0432f8388d2bb66f5e3a5a0d7561",
+      "releaseSHA256": "a289ca268f08b3cd6dc1a42c12cfe24dde8f642b79f00b6057b558819d16df37"
+    },
+    {
+      "path": "+qellipsoid/articlecertificate.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 7795,
+      "releaseBytes": 7795,
+      "candidateSHA256": "edd21c9f592dd3a68e6c6690fcde9f4707fd0cbf5b7c506d269f5deb2265051e",
+      "releaseSHA256": "edd21c9f592dd3a68e6c6690fcde9f4707fd0cbf5b7c506d269f5deb2265051e"
+    },
+    {
+      "path": "+qellipsoid/contact.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 4344,
+      "releaseBytes": 4344,
+      "candidateSHA256": "b70d147e7023c12dadc1da0ce68a68fa6e3c83d1a66ba2483b6785495fa54406",
+      "releaseSHA256": "b70d147e7023c12dadc1da0ce68a68fa6e3c83d1a66ba2483b6785495fa54406"
+    },
+    {
+      "path": "+qellipsoid/design.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 2510,
+      "releaseBytes": 2510,
+      "candidateSHA256": "32c14d8bbcf5bf179b475e74abce6fafab2d157e4a2454b17864d97f5d421dfd",
+      "releaseSHA256": "32c14d8bbcf5bf179b475e74abce6fafab2d157e4a2454b17864d97f5d421dfd"
+    },
+    {
+      "path": "+qellipsoid/example.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 4157,
+      "releaseBytes": 4157,
+      "candidateSHA256": "cc16fbb3d1c77b565814bcce1c75b5e39f47df9e960017f52983e5a1100112c3",
+      "releaseSHA256": "cc16fbb3d1c77b565814bcce1c75b5e39f47df9e960017f52983e5a1100112c3"
+    },
+    {
+      "path": "+qellipsoid/family.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 6915,
+      "releaseBytes": 6915,
+      "candidateSHA256": "5071a0933f13533d18564790571bfdab94511fb77c0b058047051bdd9729a5f1",
+      "releaseSHA256": "5071a0933f13533d18564790571bfdab94511fb77c0b058047051bdd9729a5f1"
+    },
+    {
+      "path": "+qellipsoid/member.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 4663,
+      "releaseBytes": 4663,
+      "candidateSHA256": "3a1603c7fcfa3e2838e3d9cacd2eefc837d27b1f0c250245e3afbb2862ac0bca",
+      "releaseSHA256": "3a1603c7fcfa3e2838e3d9cacd2eefc837d27b1f0c250245e3afbb2862ac0bca"
+    },
+    {
+      "path": "+qellipsoid/noisebounds.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 5383,
+      "releaseBytes": 5383,
+      "candidateSHA256": "0968a568fb4174e509adaaa45263bab022e3a3b8c55bf4bd25f1e7ab317fc5d4",
+      "releaseSHA256": "0968a568fb4174e509adaaa45263bab022e3a3b8c55bf4bd25f1e7ab317fc5d4"
+    },
+    {
+      "path": "+qellipsoid/observe.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1655,
+      "releaseBytes": 1655,
+      "candidateSHA256": "b49d7dd97495085908277a94ef05a799969a696e796902f3a5e3f09fbccf4283",
+      "releaseSHA256": "b49d7dd97495085908277a94ef05a799969a696e796902f3a5e3f09fbccf4283"
+    },
+    {
+      "path": "+qellipsoid/recover.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 4941,
+      "releaseBytes": 4941,
+      "candidateSHA256": "59e329ba58c89a23c55e21b6c4fcbfec1805fc10271f3c97307dcf03bc396542",
+      "releaseSHA256": "59e329ba58c89a23c55e21b6c4fcbfec1805fc10271f3c97307dcf03bc396542"
+    },
+    {
+      "path": "+qellipsoid/robuststable.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3600,
+      "releaseBytes": 3600,
+      "candidateSHA256": "0a864c63935e4d5c57a9b070da8454d0a612d71d355d6fcccf96ba2fd34c0629",
+      "releaseSHA256": "0a864c63935e4d5c57a9b070da8454d0a612d71d355d6fcccf96ba2fd34c0629"
+    },
+    {
+      "path": "+qellipsoid/sample.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3768,
+      "releaseBytes": 3768,
+      "candidateSHA256": "2acc6b0699c2c4dd95d4af3676683c26b87c669573ea4d2fb71998c0ae6e2f50",
+      "releaseSHA256": "2acc6b0699c2c4dd95d4af3676683c26b87c669573ea4d2fb71998c0ae6e2f50"
+    },
+    {
+      "path": "+qellipsoid/shape.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 4290,
+      "releaseBytes": 4290,
+      "candidateSHA256": "719f930e5667e243ced172f00af61a5f4534bdc32d008cedcd1d12fbdaa7bcd9",
+      "releaseSHA256": "719f930e5667e243ced172f00af61a5f4534bdc32d008cedcd1d12fbdaa7bcd9"
+    },
+    {
+      "path": "+qellipsoid/stabilityradius.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 29299,
+      "releaseBytes": 29299,
+      "candidateSHA256": "5e4c1656f92cd15cfb77afee0094cd41bbad0db582519cdd6cb83acb4811ce16",
+      "releaseSHA256": "5e4c1656f92cd15cfb77afee0094cd41bbad0db582519cdd6cb83acb4811ce16"
+    },
+    {
+      "path": "+qellipsoid/valueellipsoid.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3636,
+      "releaseBytes": 3636,
+      "candidateSHA256": "a79e6868a44f9531bba1be054c2d1c1c9a1d09daeeaaccbc695f5585ea902aff",
+      "releaseSHA256": "a79e6868a44f9531bba1be054c2d1c1c9a1d09daeeaaccbc695f5585ea902aff"
+    },
+    {
+      "path": "Contents.m",
+      "classification": "commentsOnly",
+      "candidateBytes": 1321,
+      "releaseBytes": 1320,
+      "candidateSHA256": "5a250ee06d1dbfbbff686fcdc43209ba2f01815a9656903e1d02d64e2aa089fc",
+      "releaseSHA256": "38dc51ff6907e426e609846f5983a6a25c59500d04124e7fb5b61d6265351142"
+    },
+    {
+      "path": "docs/examples/P01.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1150,
+      "releaseBytes": 1150,
+      "candidateSHA256": "ceee7ecbd81e4cfed4359089efec34fcc16b7425db6521694f3269e3015dfd37",
+      "releaseSHA256": "ceee7ecbd81e4cfed4359089efec34fcc16b7425db6521694f3269e3015dfd37"
+    },
+    {
+      "path": "docs/examples/P02.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1103,
+      "releaseBytes": 1103,
+      "candidateSHA256": "214e8022ac103a7a10aa73ec3f9efa421b5c99ba64a063b6a2b37236e34d7914",
+      "releaseSHA256": "214e8022ac103a7a10aa73ec3f9efa421b5c99ba64a063b6a2b37236e34d7914"
+    },
+    {
+      "path": "docs/examples/P03.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1200,
+      "releaseBytes": 1200,
+      "candidateSHA256": "41526aab70ad647a1c83a0d39f0e1e969d65fbcaa6967d2ba62e85e4c9324704",
+      "releaseSHA256": "41526aab70ad647a1c83a0d39f0e1e969d65fbcaa6967d2ba62e85e4c9324704"
+    },
+    {
+      "path": "docs/examples/P04.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1261,
+      "releaseBytes": 1261,
+      "candidateSHA256": "edd1bc89e7e299e5f94ff85e5efce10bcc023b1808e01b3c3d65f2f9cd6b6023",
+      "releaseSHA256": "edd1bc89e7e299e5f94ff85e5efce10bcc023b1808e01b3c3d65f2f9cd6b6023"
+    },
+    {
+      "path": "docs/examples/P05.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1173,
+      "releaseBytes": 1173,
+      "candidateSHA256": "7b3cb02b97e46702b333eff1c30ec66db2a37895073ef1f6b66dd8f8683abaa7",
+      "releaseSHA256": "7b3cb02b97e46702b333eff1c30ec66db2a37895073ef1f6b66dd8f8683abaa7"
+    },
+    {
+      "path": "docs/examples/P06.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1238,
+      "releaseBytes": 1238,
+      "candidateSHA256": "39715eb32d2aa698883dfc9e8d3c5e598134115b93459586a6abacd94af62514",
+      "releaseSHA256": "39715eb32d2aa698883dfc9e8d3c5e598134115b93459586a6abacd94af62514"
+    },
+    {
+      "path": "docs/examples/P07.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1269,
+      "releaseBytes": 1269,
+      "candidateSHA256": "6bf953e4a8d4e7037a55a9d65d428d425e6ba0d7074809bc887e1319beb90d96",
+      "releaseSHA256": "6bf953e4a8d4e7037a55a9d65d428d425e6ba0d7074809bc887e1319beb90d96"
+    },
+    {
+      "path": "docs/examples/P08.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1242,
+      "releaseBytes": 1242,
+      "candidateSHA256": "3a1a67dbdc9ea774f316a8c3caf0d72c60389c78f9f0c768e1d13f22f45aba6f",
+      "releaseSHA256": "3a1a67dbdc9ea774f316a8c3caf0d72c60389c78f9f0c768e1d13f22f45aba6f"
+    },
+    {
+      "path": "examples/example_qellipsoid_feedback.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1706,
+      "releaseBytes": 1706,
+      "candidateSHA256": "8381397f461da35d1f991ad01c949962170f560346d60f8c324b7b869c5b78c7",
+      "releaseSHA256": "8381397f461da35d1f991ad01c949962170f560346d60f8c324b7b869c5b78c7"
+    },
+    {
+      "path": "examples/example_qellipsoid_geometry.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3408,
+      "releaseBytes": 3408,
+      "candidateSHA256": "7ba19bc1d2ae3eb49736797e5090a539174482aab283b3534249033239391379",
+      "releaseSHA256": "7ba19bc1d2ae3eb49736797e5090a539174482aab283b3534249033239391379"
+    },
+    {
+      "path": "examples/example_qellipsoid_reconstruction.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1645,
+      "releaseBytes": 1645,
+      "candidateSHA256": "1f5c9a063020194b4e99901a45d43490151f43c57beac6c2f29df9f325a030e4",
+      "releaseSHA256": "1f5c9a063020194b4e99901a45d43490151f43c57beac6c2f29df9f325a030e4"
+    },
+    {
+      "path": "examples/paper/E01.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1264,
+      "releaseBytes": 1264,
+      "candidateSHA256": "1f6be5250b2e998c8b42fbf5c70b809707654e6f056d05275e1eabb87d2b16e1",
+      "releaseSHA256": "1f6be5250b2e998c8b42fbf5c70b809707654e6f056d05275e1eabb87d2b16e1"
+    },
+    {
+      "path": "examples/paper/E02.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1245,
+      "releaseBytes": 1245,
+      "candidateSHA256": "de588df6552faf6e53ff27323d09cd6df4aec54e1d85ee53e88f4cd0dbeb321b",
+      "releaseSHA256": "de588df6552faf6e53ff27323d09cd6df4aec54e1d85ee53e88f4cd0dbeb321b"
+    },
+    {
+      "path": "examples/paper/E03.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1263,
+      "releaseBytes": 1263,
+      "candidateSHA256": "e03a6cededc58d9eaf88abc987260c6e3d33eb0787a1d21a7bd3cd720e5a1e4b",
+      "releaseSHA256": "e03a6cededc58d9eaf88abc987260c6e3d33eb0787a1d21a7bd3cd720e5a1e4b"
+    },
+    {
+      "path": "examples/paper/E04.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1272,
+      "releaseBytes": 1272,
+      "candidateSHA256": "d47f3980f3ebcaa1380825d51394019ef42aa690ec33d90e78fc0e706c50cc9a",
+      "releaseSHA256": "d47f3980f3ebcaa1380825d51394019ef42aa690ec33d90e78fc0e706c50cc9a"
+    },
+    {
+      "path": "examples/paper/E05.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1272,
+      "releaseBytes": 1272,
+      "candidateSHA256": "fe5562cefdc0aeccaa3fb5e8d8bc31a041950094bb6d718205b9d6db6797f146",
+      "releaseSHA256": "fe5562cefdc0aeccaa3fb5e8d8bc31a041950094bb6d718205b9d6db6797f146"
+    },
+    {
+      "path": "examples/paper/E06.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1261,
+      "releaseBytes": 1261,
+      "candidateSHA256": "f044ca7624ea9cd4e54942239ad5cdb7d2a9591522691c88f8500fe1e01ac494",
+      "releaseSHA256": "f044ca7624ea9cd4e54942239ad5cdb7d2a9591522691c88f8500fe1e01ac494"
+    },
+    {
+      "path": "examples/paper/E07.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1263,
+      "releaseBytes": 1263,
+      "candidateSHA256": "2961964214a9c6ab41f840220f04b6a7472b01f1d09875d09970f1fe2950f5f4",
+      "releaseSHA256": "2961964214a9c6ab41f840220f04b6a7472b01f1d09875d09970f1fe2950f5f4"
+    },
+    {
+      "path": "examples/paper/E08.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1252,
+      "releaseBytes": 1252,
+      "candidateSHA256": "e4d692cfb3376b977977c223f43161c5afe83defeb3d4f47377be769de769bf8",
+      "releaseSHA256": "e4d692cfb3376b977977c223f43161c5afe83defeb3d4f47377be769de769bf8"
+    },
+    {
+      "path": "examples/paper/E09.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1263,
+      "releaseBytes": 1263,
+      "candidateSHA256": "ca3bfd3212ad537619c897e6efc3334553e58ed25887230603a96c33525c3e11",
+      "releaseSHA256": "ca3bfd3212ad537619c897e6efc3334553e58ed25887230603a96c33525c3e11"
+    },
+    {
+      "path": "examples/paper/E10.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 1278,
+      "releaseBytes": 1278,
+      "candidateSHA256": "4bbab5bc386ced0466eb19e3be8138b44dae80f31388645a0c2252a7e21009da",
+      "releaseSHA256": "4bbab5bc386ced0466eb19e3be8138b44dae80f31388645a0c2252a7e21009da"
+    },
+    {
+      "path": "export_qellipsoid_paper_results.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 2631,
+      "releaseBytes": 2631,
+      "candidateSHA256": "2eae21a8a6593ede3da3eef6ab4488756a038f3be5868d429cf3546554047b36",
+      "releaseSHA256": "2eae21a8a6593ede3da3eef6ab4488756a038f3be5868d429cf3546554047b36"
+    },
+    {
+      "path": "export_qellipsoid_results.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 16041,
+      "releaseBytes": 16041,
+      "candidateSHA256": "a961efd591373f6d8e05534809cb67c926907be1702fc7a2d9b0b23079cb6cf1",
+      "releaseSHA256": "a961efd591373f6d8e05534809cb67c926907be1702fc7a2d9b0b23079cb6cf1"
+    },
+    {
+      "path": "private/qellipsoid_paper_export.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 9804,
+      "releaseBytes": 9804,
+      "candidateSHA256": "bdc7534237ddfcdf2877e1245324d90e2fb911b8c4937259665358b139695f23",
+      "releaseSHA256": "bdc7534237ddfcdf2877e1245324d90e2fb911b8c4937259665358b139695f23"
+    },
+    {
+      "path": "private/qellipsoid_paper_impl.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 45351,
+      "releaseBytes": 45351,
+      "candidateSHA256": "68b1ef635be796d49a4c04b271f47640dce6c465d655f754c4636da6f40adb4f",
+      "releaseSHA256": "68b1ef635be796d49a4c04b271f47640dce6c465d655f754c4636da6f40adb4f"
+    },
+    {
+      "path": "qellipsoid_check_installation.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3118,
+      "releaseBytes": 3118,
+      "candidateSHA256": "edd6d17ad5dfd767e5a7237aca9a1b9c30ad57ca77cbbf0f92abbfb10bb3372d",
+      "releaseSHA256": "edd6d17ad5dfd767e5a7237aca9a1b9c30ad57ca77cbbf0f92abbfb10bb3372d"
+    },
+    {
+      "path": "qellipsoid_doc.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 2084,
+      "releaseBytes": 2084,
+      "candidateSHA256": "1550988675e82263e82ca7f897204745b6e7c6f75d9df3859e7987ebf681d45f",
+      "releaseSHA256": "1550988675e82263e82ca7f897204745b6e7c6f75d9df3859e7987ebf681d45f"
+    },
+    {
+      "path": "qellipsoid_setup.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 2040,
+      "releaseBytes": 2040,
+      "candidateSHA256": "cb3dc5d1e7f7122321242c40a819a0381e9ba1b83bb8a8cfbe77a461cd18a4e2",
+      "releaseSHA256": "cb3dc5d1e7f7122321242c40a819a0381e9ba1b83bb8a8cfbe77a461cd18a4e2"
+    },
+    {
+      "path": "run_qellipsoid_article.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 9539,
+      "releaseBytes": 9539,
+      "candidateSHA256": "4884787c72753e6b9ffdb7bf3c726abc8f26ed40ef48da6cb8313ff51e70f038",
+      "releaseSHA256": "4884787c72753e6b9ffdb7bf3c726abc8f26ed40ef48da6cb8313ff51e70f038"
+    },
+    {
+      "path": "run_qellipsoid_paper.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 3968,
+      "releaseBytes": 3968,
+      "candidateSHA256": "ec7ce528745972260f53cac3ea39d18197c59621eef9863080a5eb3c604666b9",
+      "releaseSHA256": "ec7ce528745972260f53cac3ea39d18197c59621eef9863080a5eb3c604666b9"
+    },
+    {
+      "path": "run_qellipsoid_public.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 8966,
+      "releaseBytes": 8966,
+      "candidateSHA256": "d19143bc359f1c513163e619deec2fd49c0994f35b8dd6599e741729c8eebcb7",
+      "releaseSHA256": "d19143bc359f1c513163e619deec2fd49c0994f35b8dd6599e741729c8eebcb7"
+    },
+    {
+      "path": "test_qellipsoid.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 26785,
+      "releaseBytes": 26785,
+      "candidateSHA256": "0647e2b5912f73ac0b96fca069dac264fc294405427385d975e009a8fd064cf3",
+      "releaseSHA256": "0647e2b5912f73ac0b96fca069dac264fc294405427385d975e009a8fd064cf3"
+    },
+    {
+      "path": "test_qellipsoid_export.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 8744,
+      "releaseBytes": 8744,
+      "candidateSHA256": "409a0b42b8fa4927b7e8daee802426acb27c9baf142bbdc0c5db3b63b1c1d5be",
+      "releaseSHA256": "409a0b42b8fa4927b7e8daee802426acb27c9baf142bbdc0c5db3b63b1c1d5be"
+    },
+    {
+      "path": "test_qellipsoid_json.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 11531,
+      "releaseBytes": 11531,
+      "candidateSHA256": "2f9fc3ae56db8abb11bf48243c509a4556bfe48db59cf23a56ad1037c44fa506",
+      "releaseSHA256": "2f9fc3ae56db8abb11bf48243c509a4556bfe48db59cf23a56ad1037c44fa506"
+    },
+    {
+      "path": "tests/test_reconstruction_details.m",
+      "classification": "byteIdentical",
+      "candidateBytes": 6360,
+      "releaseBytes": 6360,
+      "candidateSHA256": "567f4c31067eed8b150ed81285a9906004a78dceeeba8f01ec09c1d9e597d546",
+      "releaseSHA256": "567f4c31067eed8b150ed81285a9906004a78dceeeba8f01ec09c1d9e597d546"
+    }
+  ],
+  "nativeEvidence": [
+    {
+      "originalUploadedName": "qellipsoid_test_results(2).zip",
+      "packagePath": "verification/native_20261207/qellipsoid_test_results.zip",
+      "bytes": 143800,
+      "sha256": "949e6bd9e81c8db9103045ae2005a1bf2228dbc4601d923b4165d11a82d6acbb",
+      "byteIdentical": true
+    },
+    {
+      "originalUploadedName": "qellipsoid_paper_results.zip",
+      "packagePath": "verification/native_20261207/qellipsoid_paper_results.zip",
+      "bytes": 485484,
+      "sha256": "255f80b9e150d3a04afd6c1f912c9c88c3e7741dab14edc3ccdbff2ced6c402b",
+      "byteIdentical": true
+    }
+  ],
+  "scope": "Read-only exact byte comparison of all MATLAB source files and the two native result ZIPs. Numerical algorithms, tests, tolerances, options and exporters are byte-identical to the natively tested candidate. Final version metadata promotion is not a new native MATLAB run. Documentation/publication files are outside this source-code scope audit."
+}

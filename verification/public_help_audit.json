@@ -1,0 +1,2222 @@
+{
+  "schema": "qellipsoid.public-help-audit.1",
+  "root": "/workspace/scratch/20e0ca5260eb/qellipsoid_polish_20261207/work/public/qellipsoid_public",
+  "before": [
+    {
+      "file": "+qellipsoid/+internal/angularRecover.m",
+      "kind": "implementation",
+      "helpLines": 2,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/angularValue.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/boundaryEvaluation.m",
+      "kind": "implementation",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/buildFamily.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/direction.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/dirichletWeights.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/jsonRestore.m",
+      "kind": "implementation",
+      "helpLines": 6,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/jsonSafe.m",
+      "kind": "implementation",
+      "helpLines": 19,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/leftMatrix.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/minnorm.m",
+      "kind": "implementation",
+      "helpLines": 6,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/observationMap.m",
+      "kind": "implementation",
+      "helpLines": 6,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": true,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/options.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/polycomponents.m",
+      "kind": "implementation",
+      "helpLines": 6,
+      "h1": true,
+      "syntax": false,
+      "inputs": true,
+      "outputs": false,
+      "example": true,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/qmul.m",
+      "kind": "implementation",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/recoverBuild.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/rightMatrix.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeAtPhi.m",
+      "kind": "implementation",
+      "helpLines": 2,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeBasis.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeConsistency.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeCoordinates.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeEvalMatrix.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeFromCoordinates.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/toPolynomial.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/validateDesign.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/validateFamily.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/+internal/validateShape.m",
+      "kind": "implementation",
+      "helpLines": 1,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/Contents.m",
+      "kind": "index",
+      "helpLines": 26,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/about.m",
+      "kind": "supported_function",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/articlecertificate.m",
+      "kind": "supported_function",
+      "helpLines": 50,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/contact.m",
+      "kind": "supported_function",
+      "helpLines": 42,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/design.m",
+      "kind": "supported_function",
+      "helpLines": 38,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/example.m",
+      "kind": "supported_function",
+      "helpLines": 34,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/family.m",
+      "kind": "supported_function",
+      "helpLines": 64,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/member.m",
+      "kind": "supported_function",
+      "helpLines": 40,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/noisebounds.m",
+      "kind": "supported_function",
+      "helpLines": 64,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/observe.m",
+      "kind": "supported_function",
+      "helpLines": 29,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/recover.m",
+      "kind": "supported_function",
+      "helpLines": 60,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/robuststable.m",
+      "kind": "supported_function",
+      "helpLines": 35,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/sample.m",
+      "kind": "supported_function",
+      "helpLines": 37,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/shape.m",
+      "kind": "supported_function",
+      "helpLines": 41,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/stabilityradius.m",
+      "kind": "supported_function",
+      "helpLines": 67,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/valueellipsoid.m",
+      "kind": "supported_function",
+      "helpLines": 47,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "Contents.m",
+      "kind": "index",
+      "helpLines": 22,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": false
+    },
+    {
+      "file": "docs/examples/P01.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P02.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P03.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P04.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P05.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P06.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P07.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P08.m",
+      "kind": "example_script",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/example_qellipsoid_feedback.m",
+      "kind": "supported_function",
+      "helpLines": 18,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/example_qellipsoid_geometry.m",
+      "kind": "supported_function",
+      "helpLines": 30,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/example_qellipsoid_reconstruction.m",
+      "kind": "supported_function",
+      "helpLines": 17,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E01.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E02.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E03.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E04.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E05.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E06.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E07.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E08.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E09.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E10.m",
+      "kind": "example_script",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "export_qellipsoid_paper_results.m",
+      "kind": "supported_function",
+      "helpLines": 34,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "export_qellipsoid_results.m",
+      "kind": "supported_function",
+      "helpLines": 50,
+      "h1": true,
+      "syntax": false,
+      "inputs": true,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "private/qellipsoid_paper_export.m",
+      "kind": "implementation",
+      "helpLines": 3,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": true,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "private/qellipsoid_paper_impl.m",
+      "kind": "implementation",
+      "helpLines": 4,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    },
+    {
+      "file": "qellipsoid_check_installation.m",
+      "kind": "supported_function",
+      "helpLines": 27,
+      "h1": true,
+      "syntax": false,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "qellipsoid_doc.m",
+      "kind": "supported_function",
+      "helpLines": 28,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "qellipsoid_setup.m",
+      "kind": "supported_function",
+      "helpLines": 21,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "run_qellipsoid_article.m",
+      "kind": "supported_function",
+      "helpLines": 50,
+      "h1": true,
+      "syntax": false,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "run_qellipsoid_paper.m",
+      "kind": "supported_function",
+      "helpLines": 52,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "run_qellipsoid_public.m",
+      "kind": "supported_function",
+      "helpLines": 51,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "test_qellipsoid.m",
+      "kind": "supported_function",
+      "helpLines": 41,
+      "h1": true,
+      "syntax": false,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "test_qellipsoid_export.m",
+      "kind": "supported_function",
+      "helpLines": 36,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "test_qellipsoid_json.m",
+      "kind": "supported_function",
+      "helpLines": 41,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "tests/test_reconstruction_details.m",
+      "kind": "supported_function",
+      "helpLines": 7,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": false,
+      "seeAlso": false
+    }
+  ],
+  "after": [
+    {
+      "file": "+qellipsoid/+internal/angularRecover.m",
+      "kind": "implementation",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/angularValue.m",
+      "kind": "implementation",
+      "helpLines": 21,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/boundaryEvaluation.m",
+      "kind": "implementation",
+      "helpLines": 27,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/buildFamily.m",
+      "kind": "implementation",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/direction.m",
+      "kind": "implementation",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/dirichletWeights.m",
+      "kind": "implementation",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/jsonRestore.m",
+      "kind": "implementation",
+      "helpLines": 26,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/jsonSafe.m",
+      "kind": "implementation",
+      "helpLines": 41,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/leftMatrix.m",
+      "kind": "implementation",
+      "helpLines": 20,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/minnorm.m",
+      "kind": "implementation",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/observationMap.m",
+      "kind": "implementation",
+      "helpLines": 26,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/options.m",
+      "kind": "implementation",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/polycomponents.m",
+      "kind": "implementation",
+      "helpLines": 26,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/qmul.m",
+      "kind": "implementation",
+      "helpLines": 22,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/recoverBuild.m",
+      "kind": "implementation",
+      "helpLines": 29,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/rightMatrix.m",
+      "kind": "implementation",
+      "helpLines": 20,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeAtPhi.m",
+      "kind": "implementation",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeBasis.m",
+      "kind": "implementation",
+      "helpLines": 22,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeConsistency.m",
+      "kind": "implementation",
+      "helpLines": 26,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeCoordinates.m",
+      "kind": "implementation",
+      "helpLines": 21,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeEvalMatrix.m",
+      "kind": "implementation",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/shapeFromCoordinates.m",
+      "kind": "implementation",
+      "helpLines": 22,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/toPolynomial.m",
+      "kind": "implementation",
+      "helpLines": 22,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/validateDesign.m",
+      "kind": "implementation",
+      "helpLines": 21,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/validateFamily.m",
+      "kind": "implementation",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/+internal/validateShape.m",
+      "kind": "implementation",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/Contents.m",
+      "kind": "index",
+      "helpLines": 26,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": false
+    },
+    {
+      "file": "+qellipsoid/about.m",
+      "kind": "supported_function",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/articlecertificate.m",
+      "kind": "supported_function",
+      "helpLines": 50,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/contact.m",
+      "kind": "supported_function",
+      "helpLines": 41,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/design.m",
+      "kind": "supported_function",
+      "helpLines": 37,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/example.m",
+      "kind": "supported_function",
+      "helpLines": 34,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/family.m",
+      "kind": "supported_function",
+      "helpLines": 65,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/member.m",
+      "kind": "supported_function",
+      "helpLines": 39,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/noisebounds.m",
+      "kind": "supported_function",
+      "helpLines": 63,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/observe.m",
+      "kind": "supported_function",
+      "helpLines": 28,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/recover.m",
+      "kind": "supported_function",
+      "helpLines": 60,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/robuststable.m",
+      "kind": "supported_function",
+      "helpLines": 35,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/sample.m",
+      "kind": "supported_function",
+      "helpLines": 36,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/shape.m",
+      "kind": "supported_function",
+      "helpLines": 41,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/stabilityradius.m",
+      "kind": "supported_function",
+      "helpLines": 66,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "+qellipsoid/valueellipsoid.m",
+      "kind": "supported_function",
+      "helpLines": 46,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "Contents.m",
+      "kind": "index",
+      "helpLines": 22,
+      "h1": true,
+      "syntax": false,
+      "inputs": false,
+      "outputs": false,
+      "example": true,
+      "seeAlso": false
+    },
+    {
+      "file": "docs/examples/P01.m",
+      "kind": "example_script",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P02.m",
+      "kind": "example_script",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P03.m",
+      "kind": "example_script",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P04.m",
+      "kind": "example_script",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P05.m",
+      "kind": "example_script",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P06.m",
+      "kind": "example_script",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P07.m",
+      "kind": "example_script",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "docs/examples/P08.m",
+      "kind": "example_script",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/example_qellipsoid_feedback.m",
+      "kind": "supported_function",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/example_qellipsoid_geometry.m",
+      "kind": "supported_function",
+      "helpLines": 37,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/example_qellipsoid_reconstruction.m",
+      "kind": "supported_function",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E01.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E02.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E03.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E04.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E05.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E06.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E07.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E08.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E09.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "examples/paper/E10.m",
+      "kind": "example_script",
+      "helpLines": 25,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "export_qellipsoid_paper_results.m",
+      "kind": "supported_function",
+      "helpLines": 48,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "export_qellipsoid_results.m",
+      "kind": "supported_function",
+      "helpLines": 64,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "private/qellipsoid_paper_export.m",
+      "kind": "implementation",
+      "helpLines": 24,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "private/qellipsoid_paper_impl.m",
+      "kind": "implementation",
+      "helpLines": 23,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "qellipsoid_check_installation.m",
+      "kind": "supported_function",
+      "helpLines": 38,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "qellipsoid_doc.m",
+      "kind": "supported_function",
+      "helpLines": 28,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "qellipsoid_setup.m",
+      "kind": "supported_function",
+      "helpLines": 34,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "run_qellipsoid_article.m",
+      "kind": "supported_function",
+      "helpLines": 61,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "run_qellipsoid_paper.m",
+      "kind": "supported_function",
+      "helpLines": 68,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "run_qellipsoid_public.m",
+      "kind": "supported_function",
+      "helpLines": 62,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "test_qellipsoid.m",
+      "kind": "supported_function",
+      "helpLines": 52,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "test_qellipsoid_export.m",
+      "kind": "supported_function",
+      "helpLines": 47,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "test_qellipsoid_json.m",
+      "kind": "supported_function",
+      "helpLines": 52,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    },
+    {
+      "file": "tests/test_reconstruction_details.m",
+      "kind": "supported_function",
+      "helpLines": 27,
+      "h1": true,
+      "syntax": true,
+      "inputs": true,
+      "outputs": true,
+      "example": true,
+      "seeAlso": true
+    }
+  ],
+  "changedFiles": [
+    "qellipsoid_setup.m",
+    "qellipsoid_check_installation.m",
+    "test_qellipsoid.m",
+    "export_qellipsoid_paper_results.m",
+    "export_qellipsoid_results.m",
+    "test_qellipsoid_json.m",
+    "run_qellipsoid_public.m",
+    "test_qellipsoid_export.m",
+    "run_qellipsoid_paper.m",
+    "run_qellipsoid_article.m",
+    "examples/example_qellipsoid_geometry.m",
+    "examples/example_qellipsoid_reconstruction.m",
+    "examples/example_qellipsoid_feedback.m",
+    "tests/test_reconstruction_details.m",
+    "private/qellipsoid_paper_export.m",
+    "private/qellipsoid_paper_impl.m",
+    "+qellipsoid/member.m",
+    "+qellipsoid/shape.m",
+    "+qellipsoid/contact.m",
+    "+qellipsoid/stabilityradius.m",
+    "+qellipsoid/design.m",
+    "+qellipsoid/family.m",
+    "+qellipsoid/observe.m",
+    "+qellipsoid/noisebounds.m",
+    "+qellipsoid/valueellipsoid.m",
+    "+qellipsoid/recover.m",
+    "+qellipsoid/sample.m",
+    "examples/paper/E05.m",
+    "examples/paper/E08.m",
+    "examples/paper/E01.m",
+    "examples/paper/E03.m",
+    "examples/paper/E06.m",
+    "examples/paper/E07.m",
+    "examples/paper/E02.m",
+    "examples/paper/E09.m",
+    "examples/paper/E04.m",
+    "examples/paper/E10.m",
+    "docs/examples/P05.m",
+    "docs/examples/P02.m",
+    "docs/examples/P07.m",
+    "docs/examples/P04.m",
+    "docs/examples/P08.m",
+    "docs/examples/P01.m",
+    "docs/examples/P03.m",
+    "docs/examples/P06.m",
+    "+qellipsoid/+internal/leftMatrix.m",
+    "+qellipsoid/+internal/options.m",
+    "+qellipsoid/+internal/boundaryEvaluation.m",
+    "+qellipsoid/+internal/shapeEvalMatrix.m",
+    "+qellipsoid/+internal/direction.m",
+    "+qellipsoid/+internal/angularValue.m",
+    "+qellipsoid/+internal/toPolynomial.m",
+    "+qellipsoid/+internal/shapeCoordinates.m",
+    "+qellipsoid/+internal/jsonSafe.m",
+    "+qellipsoid/+internal/shapeBasis.m",
+    "+qellipsoid/+internal/qmul.m",
+    "+qellipsoid/+internal/shapeConsistency.m",
+    "+qellipsoid/+internal/validateDesign.m",
+    "+qellipsoid/+internal/jsonRestore.m",
+    "+qellipsoid/+internal/polycomponents.m",
+    "+qellipsoid/+internal/validateShape.m",
+    "+qellipsoid/+internal/validateFamily.m",
+    "+qellipsoid/+internal/buildFamily.m",
+    "+qellipsoid/+internal/observationMap.m",
+    "+qellipsoid/+internal/shapeAtPhi.m",
+    "+qellipsoid/+internal/minnorm.m",
+    "+qellipsoid/+internal/angularRecover.m",
+    "+qellipsoid/+internal/recoverBuild.m",
+    "+qellipsoid/+internal/shapeFromCoordinates.m",
+    "+qellipsoid/+internal/dirichletWeights.m",
+    "+qellipsoid/+internal/rightMatrix.m"
+  ],
+  "nonCommentLinesIdentical": true,
+  "sourceHashes": {
+    "qellipsoid_setup.m": "cb3dc5d1e7f7122321242c40a819a0381e9ba1b83bb8a8cfbe77a461cd18a4e2",
+    "qellipsoid_check_installation.m": "edd6d17ad5dfd767e5a7237aca9a1b9c30ad57ca77cbbf0f92abbfb10bb3372d",
+    "test_qellipsoid.m": "0647e2b5912f73ac0b96fca069dac264fc294405427385d975e009a8fd064cf3",
+    "qellipsoid_doc.m": "1550988675e82263e82ca7f897204745b6e7c6f75d9df3859e7987ebf681d45f",
+    "Contents.m": "e363194425dfd17cc754cd86826a485a2d01139665d0e409bd14e7425fecda48",
+    "export_qellipsoid_paper_results.m": "2eae21a8a6593ede3da3eef6ab4488756a038f3be5868d429cf3546554047b36",
+    "export_qellipsoid_results.m": "a961efd591373f6d8e05534809cb67c926907be1702fc7a2d9b0b23079cb6cf1",
+    "test_qellipsoid_json.m": "2f9fc3ae56db8abb11bf48243c509a4556bfe48db59cf23a56ad1037c44fa506",
+    "run_qellipsoid_public.m": "d19143bc359f1c513163e619deec2fd49c0994f35b8dd6599e741729c8eebcb7",
+    "test_qellipsoid_export.m": "409a0b42b8fa4927b7e8daee802426acb27c9baf142bbdc0c5db3b63b1c1d5be",
+    "run_qellipsoid_paper.m": "ec7ce528745972260f53cac3ea39d18197c59621eef9863080a5eb3c604666b9",
+    "run_qellipsoid_article.m": "4884787c72753e6b9ffdb7bf3c726abc8f26ed40ef48da6cb8313ff51e70f038",
+    "examples/example_qellipsoid_geometry.m": "7ba19bc1d2ae3eb49736797e5090a539174482aab283b3534249033239391379",
+    "examples/example_qellipsoid_reconstruction.m": "1f5c9a063020194b4e99901a45d43490151f43c57beac6c2f29df9f325a030e4",
+    "examples/example_qellipsoid_feedback.m": "8381397f461da35d1f991ad01c949962170f560346d60f8c324b7b869c5b78c7",
+    "tests/test_reconstruction_details.m": "567f4c31067eed8b150ed81285a9906004a78dceeeba8f01ec09c1d9e597d546",
+    "private/qellipsoid_paper_export.m": "bdc7534237ddfcdf2877e1245324d90e2fb911b8c4937259665358b139695f23",
+    "private/qellipsoid_paper_impl.m": "68b1ef635be796d49a4c04b271f47640dce6c465d655f754c4636da6f40adb4f",
+    "+qellipsoid/member.m": "3a1603c7fcfa3e2838e3d9cacd2eefc837d27b1f0c250245e3afbb2862ac0bca",
+    "+qellipsoid/robuststable.m": "0a864c63935e4d5c57a9b070da8454d0a612d71d355d6fcccf96ba2fd34c0629",
+    "+qellipsoid/shape.m": "719f930e5667e243ced172f00af61a5f4534bdc32d008cedcd1d12fbdaa7bcd9",
+    "+qellipsoid/contact.m": "b70d147e7023c12dadc1da0ce68a68fa6e3c83d1a66ba2483b6785495fa54406",
+    "+qellipsoid/stabilityradius.m": "5e4c1656f92cd15cfb77afee0094cd41bbad0db582519cdd6cb83acb4811ce16",
+    "+qellipsoid/design.m": "32c14d8bbcf5bf179b475e74abce6fafab2d157e4a2454b17864d97f5d421dfd",
+    "+qellipsoid/Contents.m": "9bb5f5c17f6a9ed31c5a1fea607dbfb1f0f43777cc0b9ed89bc397789b5da351",
+    "+qellipsoid/family.m": "5071a0933f13533d18564790571bfdab94511fb77c0b058047051bdd9729a5f1",
+    "+qellipsoid/observe.m": "b49d7dd97495085908277a94ef05a799969a696e796902f3a5e3f09fbccf4283",
+    "+qellipsoid/example.m": "cc16fbb3d1c77b565814bcce1c75b5e39f47df9e960017f52983e5a1100112c3",
+    "+qellipsoid/noisebounds.m": "0968a568fb4174e509adaaa45263bab022e3a3b8c55bf4bd25f1e7ab317fc5d4",
+    "+qellipsoid/valueellipsoid.m": "a79e6868a44f9531bba1be054c2d1c1c9a1d09daeeaaccbc695f5585ea902aff",
+    "+qellipsoid/recover.m": "59e329ba58c89a23c55e21b6c4fcbfec1805fc10271f3c97307dcf03bc396542",
+    "+qellipsoid/sample.m": "2acc6b0699c2c4dd95d4af3676683c26b87c669573ea4d2fb71998c0ae6e2f50",
+    "+qellipsoid/articlecertificate.m": "edd21c9f592dd3a68e6c6690fcde9f4707fd0cbf5b7c506d269f5deb2265051e",
+    "+qellipsoid/about.m": "fbdb1aca322905016668a71e0fbcec42faa48104d298004ab27cbfe1a73d643f",
+    "examples/paper/E05.m": "fe5562cefdc0aeccaa3fb5e8d8bc31a041950094bb6d718205b9d6db6797f146",
+    "examples/paper/E08.m": "e4d692cfb3376b977977c223f43161c5afe83defeb3d4f47377be769de769bf8",
+    "examples/paper/E01.m": "1f6be5250b2e998c8b42fbf5c70b809707654e6f056d05275e1eabb87d2b16e1",
+    "examples/paper/E03.m": "e03a6cededc58d9eaf88abc987260c6e3d33eb0787a1d21a7bd3cd720e5a1e4b",
+    "examples/paper/E06.m": "f044ca7624ea9cd4e54942239ad5cdb7d2a9591522691c88f8500fe1e01ac494",
+    "examples/paper/E07.m": "2961964214a9c6ab41f840220f04b6a7472b01f1d09875d09970f1fe2950f5f4",
+    "examples/paper/E02.m": "de588df6552faf6e53ff27323d09cd6df4aec54e1d85ee53e88f4cd0dbeb321b",
+    "examples/paper/E09.m": "ca3bfd3212ad537619c897e6efc3334553e58ed25887230603a96c33525c3e11",
+    "examples/paper/E04.m": "d47f3980f3ebcaa1380825d51394019ef42aa690ec33d90e78fc0e706c50cc9a",
+    "examples/paper/E10.m": "4bbab5bc386ced0466eb19e3be8138b44dae80f31388645a0c2252a7e21009da",
+    "docs/examples/P05.m": "7b3cb02b97e46702b333eff1c30ec66db2a37895073ef1f6b66dd8f8683abaa7",
+    "docs/examples/P02.m": "214e8022ac103a7a10aa73ec3f9efa421b5c99ba64a063b6a2b37236e34d7914",
+    "docs/examples/P07.m": "6bf953e4a8d4e7037a55a9d65d428d425e6ba0d7074809bc887e1319beb90d96",
+    "docs/examples/P04.m": "edd1bc89e7e299e5f94ff85e5efce10bcc023b1808e01b3c3d65f2f9cd6b6023",
+    "docs/examples/P08.m": "3a1a67dbdc9ea774f316a8c3caf0d72c60389c78f9f0c768e1d13f22f45aba6f",
+    "docs/examples/P01.m": "ceee7ecbd81e4cfed4359089efec34fcc16b7425db6521694f3269e3015dfd37",
+    "docs/examples/P03.m": "41526aab70ad647a1c83a0d39f0e1e969d65fbcaa6967d2ba62e85e4c9324704",
+    "docs/examples/P06.m": "39715eb32d2aa698883dfc9e8d3c5e598134115b93459586a6abacd94af62514",
+    "+qellipsoid/+internal/leftMatrix.m": "a3b65e0e39a335f3eac878c71d6df720771d8059314796284b3f68630c6174e7",
+    "+qellipsoid/+internal/options.m": "9e1b8354e080cd06cbbf79de1040a55e05796a8a022f05fe7595c33d1bcea789",
+    "+qellipsoid/+internal/boundaryEvaluation.m": "c432627fad68db489c462aa60db243d7a3e84902c7933028c4dda5f4298e28d4",
+    "+qellipsoid/+internal/shapeEvalMatrix.m": "64a30ac494530021cac4a291e5c192f534bc60c13f230a54055148e65a7decf2",
+    "+qellipsoid/+internal/direction.m": "12c1554ef0d558b999796ff77f6ec368e7bbe9b2a54fd3a7c2840b05e37a7163",
+    "+qellipsoid/+internal/angularValue.m": "d5dd8c55953e200540f309b9efe2b37e48a2bbf538a96042ebaaed764456ed3b",
+    "+qellipsoid/+internal/toPolynomial.m": "8b2b3065759b13f30885d6592730a46eae87715fc83c202dc163e3431e6274f3",
+    "+qellipsoid/+internal/shapeCoordinates.m": "4981ecf0942b70e76b57f26573801ba5f6040a1010de7d1a4d4b5e78ea63f42e",
+    "+qellipsoid/+internal/jsonSafe.m": "ce937a2b9fd3466c5eba6e5de99c863ae620d917c2ed6cb147ede34857bab2d4",
+    "+qellipsoid/+internal/shapeBasis.m": "665bfb1d75bfc5c629b0bc0ff622bf9901d6a175bbf18c810de3243b2809f156",
+    "+qellipsoid/+internal/qmul.m": "252762a141e350d5dd773075f2aa62bad754bc8d59a9869a66dad8ba1b7da765",
+    "+qellipsoid/+internal/shapeConsistency.m": "2b415bda365694ba4d696d1e152730a3b0b7ce61cb50f4d83aad257b7b085d7d",
+    "+qellipsoid/+internal/validateDesign.m": "aaf6f852dc95986b5a79fb919da65122bb88d9b493f1ab7913620ddf97b662b2",
+    "+qellipsoid/+internal/jsonRestore.m": "6ecc5893da2bf57b8b36e0b34de3a96ef6ad208d1ebd33f91d89bb891d2f8028",
+    "+qellipsoid/+internal/polycomponents.m": "fe4282938548546d66875ae2768784580323b16f4ec0c6d30bbe563e99419207",
+    "+qellipsoid/+internal/validateShape.m": "c78034954fc01338f82ceba1ae72e505e1216fb1e27ae0ba1f75b9f2cd3fa16b",
+    "+qellipsoid/+internal/validateFamily.m": "59314feb7848f429c69c7394c9099c08b941db58a9d232b26637ba85ff8b4982",
+    "+qellipsoid/+internal/buildFamily.m": "cfd5702cca874a4dcefa58b1fe1b0d845ae3d3331468797586e8945d3fe05bb0",
+    "+qellipsoid/+internal/observationMap.m": "24d282ca0b83e90d6a50f9f6746b9be3ff6edfa588d40e36306dc2de1a037834",
+    "+qellipsoid/+internal/shapeAtPhi.m": "47f03b97e28cf8731a159e2afb1503f1919162cdbd0ecb08e903c998701e33cd",
+    "+qellipsoid/+internal/minnorm.m": "6ab71bbd398cf6440b79885837e09986ff6ab07440d6f0e1dd16b103b3de81f8",
+    "+qellipsoid/+internal/angularRecover.m": "59099a73c00e2ba35ebf1d38e22d2cbc9dcb8f89273f0c68f999c6ca24adb524",
+    "+qellipsoid/+internal/recoverBuild.m": "76d6c27d73af46e90e923830f92a7f0044d329559c0e1932f29d7602af0f9436",
+    "+qellipsoid/+internal/shapeFromCoordinates.m": "28987c6e5aaea889b81a49e5fce01dcb44970b88655050d9129baf4e3305cfa6",
+    "+qellipsoid/+internal/dirichletWeights.m": "51d062432fd192e43bcb6149c8494ebdd3043904a07e4614255d7f49efe493c3",
+    "+qellipsoid/+internal/rightMatrix.m": "1fa91457831e8579e38d0c04387fc72895393f2efd60cf45efe2f20b9a7f9208"
+  },
+  "scope": "File entrypoint help and shipped example scripts; local subfunctions remain implementation details.",
+  "verification": {
+    "schema": "qellipsoid.public-documentation-smoke.1",
+    "runtime": "10.3.0",
+    "nativeMATLAB": false,
+    "results": [
+      {
+        "name": "angularRecover",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "angularValue",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "boundaryEvaluation",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "buildFamily",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "direction",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "dirichletWeights",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "jsonRestore",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "jsonSafe",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "leftMatrix",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "minnorm",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "observationMap",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "options",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "polycomponents",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qmul",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "recoverBuild",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "rightMatrix",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "shapeAtPhi",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "shapeBasis",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "shapeConsistency",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "shapeCoordinates",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "shapeEvalMatrix",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "shapeFromCoordinates",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "toPolynomial",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "validateDesign",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "validateFamily",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "validateShape",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P01",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P02",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P03",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P04",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P05",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P06",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P07",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "P08",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "example_qellipsoid_geometry",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "example_qellipsoid_reconstruction",
+        "ok": true,
+        "message": ""
+      }
+    ],
+    "helpChecks": [
+      {
+        "name": "qellipsoid.about",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.articlecertificate",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.contact",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.design",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.example",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.family",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.member",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.noisebounds",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.observe",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.recover",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.robuststable",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.sample",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.shape",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.stabilityradius",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid.valueellipsoid",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "example_qellipsoid_feedback",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "example_qellipsoid_geometry",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "example_qellipsoid_reconstruction",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "export_qellipsoid_paper_results",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "export_qellipsoid_results",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid_check_installation",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid_doc",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "qellipsoid_setup",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "run_qellipsoid_article",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "run_qellipsoid_paper",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "run_qellipsoid_public",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "test_qellipsoid",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "test_qellipsoid_export",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "test_qellipsoid_json",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "name": "test_reconstruction_details",
+        "ok": true,
+        "message": ""
+      }
+    ],
+    "passed": 36,
+    "failed": 0,
+    "helpPassed": 30,
+    "helpFailed": 0
+  }
+}
