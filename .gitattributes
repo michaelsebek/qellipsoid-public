@@ -1,0 +1,14 @@
+# Keep released source bytes stable across Windows and Unix checkouts.
+*.m text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+LICENSE text eol=lf
+MANIFEST.sha256 text eol=lf
+# Historical and native evidence retain their original bytes.
+verification/** -text
+*.mat binary
+*.png binary
+*.pdf binary
+*.zip binary

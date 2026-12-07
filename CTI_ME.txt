@@ -1,0 +1,59 @@
+# qellipsoid public 0.1.1
+
+Rozbalte úplný adresář `qellipsoid_public` vedle `qstab_public`.
+Použijte prostředí PUBLIC a pro tuto instalaci nový MATLAB se správně vybranou
+větví startupu. Interní qellipsoid_toolbox je samostatná instalace.
+
+```matlab
+publicRoot = ...
+    'C:\Users\Michael\Documents\MATLAB\PublicQuaternionSite';
+qellRoot = fullfile(publicRoot,'qellipsoid_public');
+qstabRoot = fullfile(publicRoot,'qstab_public');
+assert(isfile(fullfile(qellRoot,'qellipsoid_setup.m')));
+assert(isfile(fullfile(qstabRoot,'src','+qstab','isstable.m')));
+addpath(fullfile(qstabRoot,'src'));
+addpath(qellRoot);
+qellipsoid_setup;
+qellipsoid_check_installation
+versionInfo = qellipsoid.about;
+assert(strcmp(versionInfo.version,'0.1.1'));
+
+docInfo = qellipsoid_doc;
+assert(isfile(docInfo.html) && isfile(docInfo.pdf));
+help qellipsoid.family
+help qellipsoid.stabilityradius
+
+F = qellipsoid.family([1 2 1],{[1i 1],1}, ...
+    'Weight',[2 .25;.25 1],'Radius',.25);
+[P,memberInfo] = qellipsoid.member(F,[.10;-.05]);
+assert(memberInfo.admissible);
+assert(abs(memberInfo.cost-sqrt(.02))<1e-12);
+qellipsoid_doc('pdf');
+```
+
+P je obyčejná struktura koeficientů a,b,c,d, nikoli soukromý qpol. Public
+balíček nevyžaduje soukromé třídy; stabilitní výpočty používají public qstab.
+P01-P08 jsou samostatné výukové skripty:
+
+```matlab
+docInfo = qellipsoid_doc;
+run(fullfile(docInfo.root,'examples','P01.m'));
+catalogue = run_qellipsoid_paper();
+```
+
+Makro E01-E10 a hlavní regrese jsou připravené pro další reprodukci:
+
+```matlab
+R = run_qellipsoid_public('Plots',true);
+A = run_qellipsoid_paper('all','Plots',true);
+assert(R.ok && R.export.ok);
+assert(A.ok && A.export.ok);
+```
+
+Nativní kandidát 0.1.1-rc.2 byl ověřen 7. prosince 2026: 44/44 regresních
+testů, úplné E01-E10 se 76 dílčími kontrolami, obrázky a oba exporty prošly.
+Finální 0.1.1 zachovává výpočtové funkce, testy i exportéry a aktualizuje
+metadata a public dokumentaci. Uložené původní reporty zůstávají beze změny.
+Kvůli tomuto zabalení není nutné znovu opakovat obě úspěšné sady.
+Po výměně adresáře stačí výše uvedená kontrola verze a krátký příklad.
+Detaily: verification/RELEASE_STATUS.md.

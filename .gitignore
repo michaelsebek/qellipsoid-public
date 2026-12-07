@@ -1,0 +1,15 @@
+# Default outputs from a new public run
+/qellipsoid_test_results*/
+/qellipsoid_test_results*.zip
+/article_results/
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
+/qellipsoid_geometry_results/
+/qellipsoid_geometry_results.zip
+/qellipsoid_article_results/
+
+/qellipsoid_paper_results*/
+
+/qellipsoid_paper_results*.zip

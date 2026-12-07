@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<productinfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="optional">
+  <matlabrelease>R2024b</matlabrelease>
+  <name>qellipsoid public</name>
+  <type>package</type>
+  <icon />
+  <help_location>docs</help_location>
+  <help_contents_icon />
+</productinfo>

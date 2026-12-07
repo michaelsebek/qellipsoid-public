@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Please cite qstab Ellipsoids with its version, and cite the public qstab dependency when using stability calculations."
+type: software
+title: "qstab Ellipsoids: correlated quaternionic polynomial families and boundary reconstruction"
+authors:
+  - family-names: "Šebek"
+    given-names: "Michael"
+    orcid: "https://orcid.org/0000-0003-0927-2988"
+    affiliation: "Czech Technical University in Prague, Faculty of Electrical Engineering, Department of Control Engineering"
+version: "0.1.1"
+license: MIT
+abstract: >-
+  Public MATLAB add-on for scalar continuous-time quaternionic polynomials
+  with correlated ellipsoidal coefficient uncertainty. Provides weighted
+  coefficient families, complete four-dimensional value ellipsoids,
+  range-sensitive contact calculations, finite imaginary-boundary
+  reconstruction, conditional observation-error propagation, numerical
+  Hurwitz robustness bounds and separately scoped canonical analytic
+  certificates. Geometry and reconstruction use ordinary MATLAB data;
+  stability calculations use the public qstab package. Namespace qellipsoid.
+keywords:
+  - quaternionic polynomials
+  - ellipsoidal uncertainty
+  - robust stability
+  - Hurwitz stability
+  - value ellipsoids
+  - boundary reconstruction
+  - MATLAB
+references:
+  - type: software
+    title: "qstab: Quaternion Stability Toolbox"
+    authors:
+      - family-names: "Šebek"
+        given-names: "Michael"
+        orcid: "https://orcid.org/0000-0003-0927-2988"
+    repository-code: "https://github.com/michaelsebek/qstab-public"
+    notes: "Public dependency of the stability layer. Native validation used qstab 0.20.0-rc.2; cite the qstab version actually used."
+  - type: unpublished
+    title: "Robust Hurwitz Stability of Quaternionic Polynomial Families from Finitely Many Value Ellipsoids"
+    authors:
+      - family-names: "Šebek"
+        given-names: "Michael"
+        orcid: "https://orcid.org/0000-0003-0927-2988"
+    notes: "Companion manuscript; implementation coverage follows the supplied qB04 TAC source revision 4. No publication status or DOI is implied."
